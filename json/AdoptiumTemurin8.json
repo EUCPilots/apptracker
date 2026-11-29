@@ -1,23 +1,23 @@
 [
   {
-    "Version": "1.8.0_512-b09",
-    "Date": "2026-11-23",
+    "Version": "1.8.0_514-b01",
+    "Date": "2026-11-29",
     "ImageType": "jdk",
-    "Checksum": "77a730e65149c4cc426209672c7bd1b996ba6423e04c563c381ba083278cf165",
-    "Size": 88891392,
+    "Checksum": "6ac94e5559cda472e867800a18d56afbfb24d9f1220bed1d16bafe1849fa25ca",
+    "Size": 88911872,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.msi"
+    "URI": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi"
   },
   {
-    "Version": "1.8.0_512-b09",
-    "Date": "2026-11-23",
+    "Version": "1.8.0_514-b01",
+    "Date": "2026-11-29",
     "ImageType": "jre",
-    "Checksum": "c60f51ed33d483cebae883d22cba42fb956c79a42150b22fe42341967973c129",
+    "Checksum": "595e113a6e208b032c092c23c5527fc811ba9cf7e7d5fe61184ec7a163a305bc",
     "Size": 32038912,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_windows_hotspot_8u512b09.msi"
+    "URI": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.msi"
   },
   {
     "Version": "1.8.0_472-b08",

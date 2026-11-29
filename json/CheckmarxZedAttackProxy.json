@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.17.0",
-    "Date": "2025-12-15",
-    "Size": 255836672,
-    "Sha256": "125fc89c73d440141ce859109e23258700b863b94475d5461926ec757d99e94a",
+    "Version": "2.17.1",
+    "Date": "2026-11-20",
+    "Size": 264907584,
+    "Sha256": "d815091c4e32b4c30ab5da77423bd3c1bf5f7dd0caf3fd8f4941c98d1adb5709",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_windows-x32.exe"
+    "URI": "https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2_17_1_windows-x32.exe"
   },
   {
-    "Version": "2.17.0",
-    "Date": "2025-12-15",
-    "Size": 256013312,
-    "Sha256": "ebdaf6f00ffd9c21891d29360196e13a14091f84dde2bfa1e0b61213a93bc5ca",
+    "Version": "2.17.1",
+    "Date": "2026-11-20",
+    "Size": 265084224,
+    "Sha256": "4032b5ce37e660bc54319d940ba91135482746035601eafee3dc718a91b2a29a",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_windows.exe"
+    "URI": "https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2_17_1_windows.exe"
   }
 ]
