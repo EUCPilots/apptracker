@@ -1,72 +1,72 @@
 [
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 146032952,
-    "Sha256": "451ab5af1e82c4ce12952c329877e70bbdca80a04b0653db391fd16de850c084",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 145175384,
+    "Sha256": "d21e65b4ab528b33b5c9c684a83465a81350d6d16443e27470f615f8c4b7c851",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-win_arm64.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_arm64.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 146032952,
-    "Sha256": "451ab5af1e82c4ce12952c329877e70bbdca80a04b0653db391fd16de850c084",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 145175384,
+    "Sha256": "d21e65b4ab528b33b5c9c684a83465a81350d6d16443e27470f615f8c4b7c851",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-windows-latest-arm64.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-windows-latest-arm64.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 151964888,
-    "Sha256": "f89d92e3c7cacf7dfc63211a14f87b64a5bc61321fa75ad0dbe40a3ee1be76f8",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 151113088,
+    "Sha256": "68dcf0e4b10aad2b2337c12a10c44056ba8887cf6a46da87161b701852d60060",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-win_x64.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 166379000,
-    "Sha256": "c48a113a54ac0726fd48f2f4cfb65a7a38f6de38ad15081f302b8c54abbde7fd",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 165661416,
+    "Sha256": "b160f97b7309c761198a3a6a1c4640068ae718c0de8fc33e2f35bcfda17e3581",
     "Architecture": "x64",
     "InstallerType": "Premium",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-premium-7.3.6-win_x64.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-win_x64.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 297198032,
-    "Sha256": "b633f811f5fa402a7353328b9a61e2ce356298130253e22be5d082f4243af8e9",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 295488640,
+    "Sha256": "a1929f16048fce6d6f7d44a7a4e0fab90bec8c1b0e1b6157679a25fdf570c4f0",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-win.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 297198032,
-    "Sha256": "b633f811f5fa402a7353328b9a61e2ce356298130253e22be5d082f4243af8e9",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 295488640,
+    "Sha256": "a1929f16048fce6d6f7d44a7a4e0fab90bec8c1b0e1b6157679a25fdf570c4f0",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-latest.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.exe"
   },
   {
-    "Version": "7.3.6",
-    "Date": "2026-11-12",
-    "Size": 166379000,
-    "Sha256": "c48a113a54ac0726fd48f2f4cfb65a7a38f6de38ad15081f302b8c54abbde7fd",
+    "Version": "7.3.7",
+    "Date": "2026-11-30",
+    "Size": 165661416,
+    "Sha256": "b160f97b7309c761198a3a6a1c4640068ae718c0de8fc33e2f35bcfda17e3581",
     "Architecture": "x86",
     "InstallerType": "Premium",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-premium-latest.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest.exe"
   }
 ]

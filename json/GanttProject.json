@@ -1,22 +1,22 @@
 [
   {
-    "Version": "3.3.3330",
-    "Date": "2026-11-19",
-    "Size": 143188577,
-    "Sha256": "2703be8b50e568d931412d2168258910ec6bdce8ee9882d32a099a7627769e36",
+    "Version": "3.4.3400",
+    "Date": "2026-11-29",
+    "Size": 174908077,
+    "Sha256": "831c91d4141bd29f1c37dc41ee4ac16785aecebab5ddbd629d13aeab9011ddc5",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.3.3330/ganttproject-3.3.3330.exe"
+    "URI": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.4.3400/ganttproject-3.4.3400.exe"
   },
   {
-    "Version": "3.3.3330",
-    "Date": "2026-11-19",
-    "Size": 144514119,
-    "Sha256": "b4ac76bbfcfec8434478cf93a12dbd58536bf88a16e2f63c19d56415fcf459cb",
+    "Version": "3.4.3400",
+    "Date": "2026-11-29",
+    "Size": 176370116,
+    "Sha256": "5e93d3fc8ac603867b197e932305bf885aec61dcc1025dee80c27f7a8ede9e69",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.3.3330/ganttproject-3.3.3330.msi"
+    "URI": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.4.3400/ganttproject-3.4.3400.msi"
   }
 ]

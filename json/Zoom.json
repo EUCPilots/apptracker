@@ -1,5 +1,23 @@
 [
   {
+    "Version": "7.2.6.8765",
+    "Platform": "Rooms",
+    "Installer": "User",
+    "Size": 459754984,
+    "Type": "exe",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.exe"
+  },
+  {
+    "Version": "7.2.6.8765",
+    "Platform": "Rooms",
+    "Installer": "Admin",
+    "Size": 464771584,
+    "Type": "msi",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.msi"
+  },
+  {
     "Version": "7.2.5.51704",
     "Platform": "Desktop",
     "Installer": "User",
@@ -34,24 +52,6 @@
     "Type": "msi",
     "Architecture": "x64",
     "URI": "https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi"
-  },
-  {
-    "Version": "7.2.5.8613",
-    "Platform": "Rooms",
-    "Installer": "User",
-    "Size": 459789448,
-    "Type": "exe",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.8613/x64/zoomrooms-7.2.5.8613-x64.exe"
-  },
-  {
-    "Version": "7.2.5.8613",
-    "Platform": "Rooms",
-    "Installer": "Admin",
-    "Size": 464747520,
-    "Type": "msi",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.8613/x64/zoomrooms-7.2.5.8613-x64.msi"
   },
   {
     "Version": "7.2.0.1283",

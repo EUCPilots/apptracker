@@ -1,22 +1,22 @@
 [
   {
-    "Version": "26.11.0",
+    "Version": "26.11.1",
     "Date": "2026-11-23",
-    "Size": 46182400,
-    "Sha256": "13f95222e32adc4fb5791cca4a0be28741bb81a0a437c5121bfa9b1c203b7da5",
+    "Size": 46186496,
+    "Sha256": "d083ebbb47ecf6db0b5710232b8c3bdfde4d8da70d39a5942b2acc8d889e1cca",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_SelfHost_win_x64.msi"
+    "URI": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_win_x64.msi"
   },
   {
-    "Version": "26.11.0",
+    "Version": "26.11.1",
     "Date": "2026-11-23",
-    "Size": 47554560,
-    "Sha256": "cf63c18a5cd1467a3437b4410eca5bcd3ba04eba552f26c628754f6cbb31a13b",
+    "Size": 47558656,
+    "Sha256": "240617ef304b2808fba495f69f0e8878a457ab20559d2367ca75629304cc5ac8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_win_x64.msi"
+    "URI": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi"
   }
 ]

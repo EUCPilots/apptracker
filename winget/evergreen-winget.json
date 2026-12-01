@@ -4008,8 +4008,7 @@
       "application": "Git for Windows",
       "architectures": [
         "arm64",
-        "x64",
-        "x86"
+        "x64"
       ],
       "match": "medium",
       "winget": [
