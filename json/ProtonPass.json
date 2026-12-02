@@ -1,19 +1,19 @@
 [
   {
+    "Version": "1.45.0",
+    "Date": "2026-12-01",
+    "Release": "Beta",
+    "Sha512": "6f4a58b0d38d4f3b622c73d1fd392057ef6e446fbf0a3cdab5054da63cf2bbe7c9e6c628875bf052547fbd46601898de1a660cdf077f1bbf75110fe7a68fe463",
+    "Type": "msix",
+    "URI": "https://proton.me/download/pass/windows/ProtonPass_1.45.0.msix"
+  },
+  {
     "Version": "1.44.1",
     "Date": "2026-11-20",
     "Release": "Stable",
     "Sha512": "43b5c270d3c7890e8042b7110795c40daae7583f6dd18cd3a93be82791a3dc8e71b6d47b055b1c59a111981e2dea4c42ebcc010188d3f19d09aa8891fd6c78aa",
     "Type": "msix",
     "URI": "https://proton.me/download/pass/windows/ProtonPass_1.44.1.msix"
-  },
-  {
-    "Version": "1.41.0",
-    "Date": "2026-09-23",
-    "Release": "Beta",
-    "Sha512": "47da86c72252a5042ddd98c1afa350528e5cedf6f178f2c604001eab974998673353e8ddfb0a3eace4e4fbcc9ec3d18fa61f59342415735e656871ed8df6ec94",
-    "Type": "msix",
-    "URI": "https://proton.me/download/pass/windows/ProtonPass_1.41.0.msix"
   },
   {
     "Version": "1.14.0",

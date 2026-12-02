@@ -8,5 +8,15 @@
     "InstallerType": "Default",
     "Type": "exe",
     "URI": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.exe"
+  },
+  {
+    "Version": "02.09.02.62",
+    "Date": "2026-11-24",
+    "Size": 391354112,
+    "Sha256": "38df5b8c47a352ba577416ef4079545d6d33a59af4e7eb3659003b7ffcdbec70",
+    "Architecture": "x86",
+    "InstallerType": "Default",
+    "Type": "exe",
+    "URI": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.63.exe"
   }
 ]

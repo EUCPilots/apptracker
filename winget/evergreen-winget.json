@@ -177,8 +177,16 @@
       "match": "high",
       "winget": [
         {
-          "id": "Adobe.Acrobat.Pro",
-          "name": "Adobe Acrobat Pro",
+          "id": "Adobe.Acrobat.Reader.32-bit",
+          "name": "Adobe Acrobat Reader (32-bit)",
+          "publisher": "Adobe Systems Incorporated",
+          "architectures": [
+            "x86"
+          ]
+        },
+        {
+          "id": "Adobe.Acrobat.Reader.64-bit",
+          "name": "Adobe Acrobat Reader (64-bit)",
           "publisher": "Adobe",
           "architectures": [
             "x64"
@@ -187,7 +195,10 @@
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Adobe.Acrobat.Pro"
+          "Adobe.Acrobat.Reader.64-bit"
+        ],
+        "x86": [
+          "Adobe.Acrobat.Reader.32-bit"
         ]
       }
     },

@@ -1,32 +1,32 @@
 [
   {
-    "Version": "3.0.5",
-    "Date": "2026-11-12",
-    "Size": 72657984,
-    "Sha256": "a761b4a9a87240a366592f5da0037f7ce1d1895a0763a74ddc9d3e35506b86cb",
+    "Version": "3.0.6",
+    "Date": "2026-12-01",
+    "Size": 72701760,
+    "Sha256": "832f9990c97217571821ae5136c73b6aee77f0f8f44a1d4007d4d5ab34f6ecf7",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.5/MusicBrainz-Picard-3.0.5.exe"
+    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.6/MusicBrainz-Picard-3.0.6.exe"
   },
   {
-    "Version": "3.0.5",
-    "Date": "2026-11-12",
-    "Size": 64793976,
-    "Sha256": "9af6baa80c39d59bf8f1c0759d0b4d015256963bd7e44437a4eda8221b37fe3c",
+    "Version": "3.0.6",
+    "Date": "2026-12-01",
+    "Size": 64953120,
+    "Sha256": "fda9c393df094fb65b8224ca668f5f437460985a9d23706ff85ba83116c285d6",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.5/picard-setup-3.0.5.exe"
+    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.6/picard-setup-3.0.6.exe"
   },
   {
-    "Version": "3.0.5",
-    "Date": "2026-11-12",
-    "Size": 75555565,
-    "Sha256": "a5d42c860b641f4989ddf3d55392673340071c55758ec96ee10a270465f47cfe",
+    "Version": "3.0.6",
+    "Date": "2026-12-01",
+    "Size": 75599108,
+    "Sha256": "afa67f98632d6674400b6e22d02e0329b0798c563d84e64f4e903612a3e199f5",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.5/MusicBrainz-Picard-3.0.5.msix"
+    "URI": "https://github.com/metabrainz/picard/releases/download/release-3.0.6/MusicBrainz-Picard-3.0.6.msix"
   }
 ]

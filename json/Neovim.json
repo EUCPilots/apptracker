@@ -1,22 +1,22 @@
 [
   {
-    "Version": "0.12.6",
-    "Date": "2026-10-09",
-    "Size": 13017148,
-    "Sha256": "02cd0d617da680f76b503b5b636d36c75c38a3fbd05147ab0d2810f2dec13840",
+    "Version": "0.12.7",
+    "Date": "2026-12-01",
+    "Size": 13021244,
+    "Sha256": "791903e890e8c7f7787ecdcf2f67461032d3fa249bfed0108636320223786811",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win-arm64.msi"
+    "URI": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.msi"
   },
   {
-    "Version": "0.12.6",
-    "Date": "2026-10-09",
+    "Version": "0.12.7",
+    "Date": "2026-12-01",
     "Size": 12460092,
-    "Sha256": "72ec7df85655528952e086858ca6b3add8498f60977108ba8e7f3ede34a7cca5",
+    "Sha256": "b5fed1b8c478602eb83fab2c6cdfaf796a0d9d0d8dfee83abec5cc92961b1ad9",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.msi"
+    "URI": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi"
   }
 ]

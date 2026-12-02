@@ -1,18 +1,18 @@
 [
   {
     "Version": "2.94.0",
-    "Date": "2026-11-11",
-    "Size": 71012352,
+    "Date": "2026-11-26",
+    "Size": 71041024,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://azcliprod.blob.core.windows.net/msi/azure-cli-2.93.0-x64.msi"
+    "URI": "https://azcliprod.blob.core.windows.net/msi/azure-cli-2.94.0-x64.msi"
   },
   {
     "Version": "2.94.0",
-    "Date": "2026-11-11",
-    "Size": 68509696,
+    "Date": "2026-11-26",
+    "Size": 68542464,
     "Architecture": "x86",
     "Type": "msi",
-    "URI": "https://azcliprod.blob.core.windows.net/msi/azure-cli-2.93.0.msi"
+    "URI": "https://azcliprod.blob.core.windows.net/msi/azure-cli-2.94.0.msi"
   }
 ]

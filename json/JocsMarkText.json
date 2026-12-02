@@ -1,22 +1,22 @@
 [
   {
-    "Version": "0.23.0",
-    "Date": "2026-10-21",
-    "Size": 126033364,
-    "Sha256": "215fe896f23498a6c4e1e1e159d825d69582ba31288feaa64067a26e4c787509",
+    "Version": "0.24.0",
+    "Date": "2026-12-01",
+    "Size": 149793100,
+    "Sha256": "5931d99780453fec410b4513e63ad6668652994425a43931bd2714e8e5733c5b",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-arm64-0.23.0-setup.exe"
+    "URI": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0-setup.exe"
   },
   {
-    "Version": "0.23.0",
-    "Date": "2026-10-21",
-    "Size": 132435617,
-    "Sha256": "49bf66035f92072ce7dd8fa2f88b91f7036d674c05f872355a2d6e366fc53964",
+    "Version": "0.24.0",
+    "Date": "2026-12-01",
+    "Size": 155848059,
+    "Sha256": "5570fb9158e05c81ac7903ce5e8a8e9eac11b33ea0e834c9f10ba1fdfe3d8fec",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe"
+    "URI": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe"
   }
 ]

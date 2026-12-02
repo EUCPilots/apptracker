@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.32.1",
-    "Date": "2026-10-29",
-    "Size": 30694840,
-    "Sha256": "686e204d169c25d1060d3197bfd11478bfe7ce667d9c0910ee90ceb6271dc58d",
+    "Version": "0.32.2",
+    "Date": "2026-11-30",
+    "Size": 30340528,
+    "Sha256": "8879daaeb45dacf1a66f22b6eab469192e5803f2c302016542e1a7a4283f782a",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-arm64.exe"
+    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-arm64.exe"
   },
   {
-    "Version": "0.32.1",
-    "Date": "2026-10-29",
-    "Size": 33450928,
-    "Sha256": "da0e3d3bd45a32feed3ae966225a2892cf3fdbc0918cf6ea4971befa17295dea",
+    "Version": "0.32.2",
+    "Date": "2026-11-30",
+    "Size": 33087920,
+    "Sha256": "e2f758a1f5a320986aecc80acbe8ae29e7cfd6c177d41c431ba48bb2cc9fa04f",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-amd64.exe"
+    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.exe"
   },
   {
-    "Version": "0.32.1",
-    "Date": "2026-10-29",
-    "Size": 13623296,
-    "Sha256": "fb5fe27adee598d38015b7e5d619da75a805114c58af5946cdcc7151b5ff0e09",
+    "Version": "0.32.2",
+    "Date": "2026-11-30",
+    "Size": 13467648,
+    "Sha256": "7e1de639ffb23023c7a5b03c2f4f7d35ae16d2befd1890786f8bb7d7a05dd16b",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-arm64.msi"
+    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-arm64.msi"
   },
   {
-    "Version": "0.32.1",
-    "Date": "2026-10-29",
-    "Size": 14643200,
-    "Sha256": "8e1ade6a2fbcdeb4774c300b598667cd7888246be8fcc4b586d11b3680433981",
+    "Version": "0.32.2",
+    "Date": "2026-11-30",
+    "Size": 14471168,
+    "Sha256": "03978be4ba62fcc3577e8c30e7dedc6f97fdae0dc2d65cd09aba5b1db8b26719",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-amd64.msi"
+    "URI": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.msi"
   }
 ]

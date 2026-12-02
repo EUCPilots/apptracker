@@ -1,52 +1,52 @@
 [
   {
-    "Version": "2.27.1",
-    "Date": "2026-07-01",
-    "Size": 160858997,
-    "Sha256": "ca84248f85720cb3185726ef6520fe2b3f43847d353ad1bd86b27f40485aca06",
+    "Version": "2.27.2",
+    "Date": "2026-11-30",
+    "Size": 160991139,
+    "Sha256": "b22e97b20f0d0c52caf4c5867ca4d91dbe9a525cfa15d49c8736422b10acba33",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "appx",
-    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-store-2.27.1-x64.appx"
+    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-store-2.27.2-x64.appx"
   },
   {
-    "Version": "2.27.1",
-    "Date": "2026-07-01",
-    "Size": 152136948,
-    "Sha256": "4fce80162b798287336b6c45f83f98d827122dd142c8df2ad5b10075c4155267",
+    "Version": "2.27.2",
+    "Date": "2026-11-30",
+    "Size": 152268948,
+    "Sha256": "20ace2f2bdd3599f5dbbeb7b8523ebf7e226fbabbea6d57cf20efe4b00cb29ac",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "appx",
-    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-store-2.27.1-ia32.appx"
+    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-store-2.27.2-ia32.appx"
   },
   {
-    "Version": "2.27.1",
-    "Date": "2026-07-01",
-    "Size": 108244520,
-    "Sha256": "769f6df020a30f7a298d1aa062719c70f18a26bfe2473a6a6459ff7ca53feb08",
+    "Version": "2.27.2",
+    "Date": "2026-11-30",
+    "Size": 114063016,
+    "Sha256": "df8a62b921d87ba502fb7b2206a83272a8aeb76236ba9b8964f118253efb25b0",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-2.27.1-x64.exe"
+    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-2.27.2-x64.exe"
   },
   {
-    "Version": "2.27.1",
-    "Date": "2026-07-01",
-    "Size": 102497560,
-    "Sha256": "b64afbfdff8c4d18dd831945ffc5a462fdb745e363b137aca1bff671915b53fb",
+    "Version": "2.27.2",
+    "Date": "2026-11-30",
+    "Size": 108744232,
+    "Sha256": "e13a616e4beab1c90ccced16f384a84e674ffa12aacf0763af9d96e9e30d271e",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-2.27.1-ia32.exe"
+    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-2.27.2-ia32.exe"
   },
   {
-    "Version": "2.27.1",
-    "Date": "2026-07-01",
-    "Size": 209967104,
-    "Sha256": "d1418242db5c37accc62846797585234146f0e7320d31b0e6095b941e8b5d0d3",
+    "Version": "2.27.2",
+    "Date": "2026-11-30",
+    "Size": 222030016,
+    "Sha256": "32977e0a380807995e7ba22926a98c861c574a1484f503e9b7f3e43392aeddcd",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-2.27.1.exe"
+    "URI": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-2.27.2.exe"
   }
 ]
