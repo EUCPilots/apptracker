@@ -1,20 +1,20 @@
 [
   {
-    "Version": "6.28899.6",
-    "Date": "2026-11-20",
-    "Sha256": "da56cbef97fd93aeb1da338f7820fcd281380f696fa020b86d9489232ea9d3cc",
-    "Size": 303570982,
+    "Version": "18.19841.1",
+    "Date": "2026-12-01",
+    "Sha256": "9304a7e29cc98c20a5d5afe2e87ee27b7a856a5f1ebce11cd01a2f35452b6c5c",
+    "Size": 306550339,
     "Architecture": "arm64",
     "Type": "msix",
-    "URI": "https://downloads.claude.ai/releases/win32/arm64/6.28899.6/Claude-2f5fc59b2d1c672dd9dced86720c50f48cca0cf9.msix"
+    "URI": "https://downloads.claude.ai/releases/win32/arm64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.msix"
   },
   {
-    "Version": "6.28899.6",
-    "Date": "2026-11-20",
-    "Sha256": "d95045a5354f2058fc380b5f1400ad3b66c841692644cb4c0c70ca3d4b6ccd5a",
-    "Size": 312231751,
+    "Version": "18.19841.1",
+    "Date": "2026-12-01",
+    "Sha256": "48ad303e15ad2ac497a980b10752e457b4907fd79a607c4f2ee53da805941983",
+    "Size": 318658467,
     "Architecture": "x64",
     "Type": "msix",
-    "URI": "https://downloads.claude.ai/releases/win32/x64/6.28899.6/Claude-2f5fc59b2d1c672dd9dced86720c50f48cca0cf9.msix"
+    "URI": "https://downloads.claude.ai/releases/win32/x64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.msix"
   }
 ]
