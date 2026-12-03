@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2026.11.3",
-    "Date": "2026-11-16",
-    "Size": 151877664,
-    "Sha256": "7e780a84cf186ffd4e60ba9868ada9cde1ab3e5534898fd68ce25a7fe381f98a",
+    "Version": "2026.12.1",
+    "Date": "2026-12-03",
+    "Size": 158052496,
+    "Sha256": "3f64037fc3a13bf8545d6081ae5ad2298a7d65b1cc7587c27ac7d919f1ed2815",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/openclaw/openclaw-windows-node/releases/download/v2026.11.3/OpenClawCompanion-Setup-arm64.exe"
+    "URI": "https://github.com/openclaw/openclaw-windows-node/releases/download/v2026.12.1/OpenClawCompanion-Setup-arm64.exe"
   },
   {
-    "Version": "2026.11.3",
-    "Date": "2026-11-16",
-    "Size": 167779288,
-    "Sha256": "42d73eedf62dfe03228c0573f84ac353d21a08e6495e3f3485aaad60a9b123ef",
+    "Version": "2026.12.1",
+    "Date": "2026-12-03",
+    "Size": 174176736,
+    "Sha256": "aed0244c217945a354586161e6d349fe53da2acff4507a57820cfe335a4f19a8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/openclaw/openclaw-windows-node/releases/download/v2026.11.3/OpenClawCompanion-Setup-x64.exe"
+    "URI": "https://github.com/openclaw/openclaw-windows-node/releases/download/v2026.12.1/OpenClawCompanion-Setup-x64.exe"
   }
 ]

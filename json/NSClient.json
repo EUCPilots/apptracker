@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.28.0",
-    "Date": "2026-12-01",
-    "Size": 31391744,
-    "Sha256": "9e62f8b484fae3e03c482f37f24bd8417cc79b0200be3fd143eacff4eaa5588e",
+    "Version": "0.28.1",
+    "Date": "2026-12-02",
+    "Size": 31404032,
+    "Sha256": "621c25e473236d4f7d55129ce401c1819020b79b1754ff9fac60d15253398827",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.28.0/NSCP-0.28.0-ARM64.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-ARM64.msi"
   },
   {
-    "Version": "0.28.0",
-    "Date": "2026-12-01",
-    "Size": 38043648,
-    "Sha256": "9eb9608a38bd62ba9b4c0be2c4cd5f362fa6179cf16347ebe97382c1f3fd240f",
+    "Version": "0.28.1",
+    "Date": "2026-12-02",
+    "Size": 38039552,
+    "Sha256": "e6d97b39148e7cbc19b960a0b43091bf184477d774e24ad7f07d562fae9e92d7",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.28.0/NSCP-0.28.0-x64.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-x64.msi"
   },
   {
-    "Version": "0.28.0",
-    "Date": "2026-12-01",
-    "Size": 96989184,
-    "Sha256": "124fbcb3d6ddfd98c2295e28c911e9ab8c2322968dcb148cb20f93062d0ee78c",
+    "Version": "0.28.1",
+    "Date": "2026-12-02",
+    "Size": 97062912,
+    "Sha256": "4d358c82794244159490811ccd7dd43636b6ffd133ccd559cf8d5e2e13fb2abb",
     "Architecture": "x86",
     "InstallerType": "Legacy",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.28.0/NSCP-0.28.0-Win32-legacy-xp.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-Win32-legacy-xp.msi"
   },
   {
-    "Version": "0.28.0",
-    "Date": "2026-12-01",
-    "Size": 29667328,
-    "Sha256": "d0b172a2d74e7ec69c54d2ca15a123488b652841914e08ca21114bacea14be96",
+    "Version": "0.28.1",
+    "Date": "2026-12-02",
+    "Size": 29671424,
+    "Sha256": "a1ab27e3f3677c4306a44ed5d8aabf73addba5cb05736b6a2b98d5717448d8cc",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.28.0/NSCP-0.28.0-Win32.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-Win32.msi"
   }
 ]

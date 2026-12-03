@@ -1,102 +1,102 @@
 [
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 59508680,
-    "Sha256": "b395bd53bf36dacf88203aeb315006295f7b69dd0af5617cfb74695507d7cec7",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 60503440,
+    "Sha256": "b99f6ae42c6c650f87b8659eef165f489060cdf630a798da184d185cf318d305",
     "Architecture": "arm64",
     "InstallerType": "HybridCRT",
     "Type": "exe",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-arm64-hybridCRT-4.1.0.exe"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-arm64-hybridCRT-4.1.1.exe"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 64665768,
-    "Sha256": "73dc47fc68b07a47efbde143c14cba1df82a649fd5af8f5f34c10adbf65863cc",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 65445192,
+    "Sha256": "b31a125ec763e609d801948e1ce6fd402f4866df700850566e3f882d932ec489",
     "Architecture": "x64",
     "InstallerType": "HybridCRT",
     "Type": "exe",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x64-hybridCRT-4.1.0.exe"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x64-hybridCRT-4.1.1.exe"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 88738960,
-    "Sha256": "0fbd159c86e6bf120aa33a81edf7b8b6c4a7cab75a6b5f69045062bd3d82c203",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 89618576,
+    "Sha256": "5c83fb278120e5067e6f2dc38d2a6808e15526a181cf6bd845e98903100796fa",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x64-VS-4.1.0.exe"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x64-VS-4.1.1.exe"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 58199048,
-    "Sha256": "e6af52f263108c4219d415ea55770600e41009244865a279a8c38ed7c469f5f0",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 58932424,
+    "Sha256": "eca662cf7e61728d49199804e4d8618024dd23ba24933cf4138c2238cc4af9ff",
     "Architecture": "x86",
     "InstallerType": "HybridCRT",
     "Type": "exe",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x86-hybridCRT-4.1.0.exe"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x86-hybridCRT-4.1.1.exe"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 71139336,
-    "Sha256": "581c17aa961f1ea1356ac5f2faf1831a65ae8e81ba54e2f48cde153801c2d051",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 71913144,
+    "Sha256": "32b6cbd98581dc1d571f0a9487c45bfa7e316350d949daee4429e1d4550b4ff3",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x86-VS-4.1.0.exe"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x86-VS-4.1.1.exe"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 55188480,
-    "Sha256": "6239f365c8e95d6b7db8374bdb7cf945ac8ba2ef6ac8dbc7b0afaea2591b87d9",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 56190976,
+    "Sha256": "f1ab338d2b0efc875ef36cfd704e6de4f9ed64e6bb5160e847d23ba87720d875",
     "Architecture": "arm64",
     "InstallerType": "HybridCRT",
     "Type": "msi",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-arm64-hybridCRT-4.1.0.msi"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-arm64-hybridCRT-4.1.1.msi"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 60386816,
-    "Sha256": "59803cf501cf4e643a89310a143e964ec9c0432d83a92f3fc585a4fc5a15dff3",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 61172224,
+    "Sha256": "0b4f4ffaad3f7956e91a843b884760cd6e4b8d391eacca960f36b405af53696e",
     "Architecture": "x64",
     "InstallerType": "HybridCRT",
     "Type": "msi",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x64-hybridCRT-4.1.0.msi"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x64-hybridCRT-4.1.1.msi"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 84651520,
-    "Sha256": "766a68101cec1b863f37d70e3b156234001577354a2a52e3f087c279ac9884ba",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 85538304,
+    "Sha256": "79ba13c9e42560236114f2746aec1a3fbc9889fef6632022d6b7d4d32837922b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x64-VS-4.1.0.msi"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x64-VS-4.1.1.msi"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 53868032,
-    "Sha256": "287376fce63a1b900ca7fe5d90bd24f751cc7eb38e91311335c258443aadca59",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 54607872,
+    "Sha256": "f5d01e8f016af509484bb6bfc64e2d1e33b3cea667b4f9cc35f893894c716bd8",
     "Architecture": "x86",
     "InstallerType": "HybridCRT",
     "Type": "msi",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x86-hybridCRT-4.1.0.msi"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x86-hybridCRT-4.1.1.msi"
   },
   {
-    "Version": "4.1.0",
-    "Date": "2026-11-04",
-    "Size": 66911232,
-    "Sha256": "6cb672db68f23d0664309274f42bf788a7dc6797d56a1913a44fa8d748c99083",
+    "Version": "4.1.1",
+    "Date": "2026-12-03",
+    "Size": 67691520,
+    "Sha256": "c2408464aa75003273b0496043c1b22d2745e21c2aed7a22a923b544a736c368",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.0-2/OpenSSL-x86-VS-4.1.0.msi"
+    "URI": "https://github.com/openssl/installer/releases/download/publish/4.1.1-1/OpenSSL-x86-VS-4.1.1.msi"
   }
 ]

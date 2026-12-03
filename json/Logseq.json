@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.0.2",
-    "Date": "2026-10-07",
-    "Size": 147426600,
-    "Sha256": "44f60959e0d2bb71f573a8fabd3f5dc7abb3ec6bb0457aeb680e643a775424b4",
+    "Version": "2.0.3",
+    "Date": "2026-11-27",
+    "Size": 151907952,
+    "Sha256": "dd8c255102a0177a548c3588e2629ae67a2e89fdf7f9d1593a87c43f82ac90ee",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2-nsis.exe"
+    "URI": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3-nsis.exe"
   },
   {
-    "Version": "2.0.2",
-    "Date": "2026-10-07",
-    "Size": 152653328,
-    "Sha256": "5d7f52fa676a65cb91b88a688ff2705de629dd60a0530dc6c9119e97b463d853",
+    "Version": "2.0.3",
+    "Date": "2026-11-27",
+    "Size": 156778264,
+    "Sha256": "a0a8a801f57440467ff8a4135ad7492da8887c5cf4e2566180b1433ddf135ba8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe"
+    "URI": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3-nsis.exe"
   }
 ]

@@ -8681,10 +8681,11 @@
       "match": "medium",
       "winget": [
         {
-          "id": "Opera.OperaGX",
-          "name": "Opera GX Stable",
+          "id": "Opera.Opera",
+          "name": "Opera Stable",
           "publisher": "Opera Software",
           "architectures": [
+            "arm64",
             "x64",
             "x86"
           ]
@@ -8692,10 +8693,10 @@
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Opera.OperaGX"
+          "Opera.Opera"
         ],
         "x86": [
-          "Opera.OperaGX"
+          "Opera.Opera"
         ]
       }
     },

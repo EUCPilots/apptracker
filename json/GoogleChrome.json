@@ -1,11 +1,35 @@
 [
   {
-    "Version": "160.0.8195.8",
-    "StartDate": "2026-12-02",
+    "Version": "161.0.8198.0",
+    "StartDate": "2026-12-03",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://dl.google.com/update2/installers/chromesetup.exe"
+  },
+  {
+    "Version": "160.0.8195.7",
+    "StartDate": "2026-12-02",
+    "Channel": "Beta",
+    "Architecture": "arm64",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise_arm64.msi"
+  },
+  {
+    "Version": "160.0.8195.7",
+    "StartDate": "2026-12-02",
+    "Channel": "Beta",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise64.msi"
+  },
+  {
+    "Version": "160.0.8195.7",
+    "StartDate": "2026-12-02",
+    "Channel": "Beta",
+    "Architecture": "x86",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise.msi"
   },
   {
     "Version": "160.0.8171.0",
@@ -22,30 +46,6 @@
     "Architecture": "x86",
     "Type": "msi",
     "URI": "https://dl.google.com/dl/chrome/install/dev/googlechromedevstandaloneenterprise.msi"
-  },
-  {
-    "Version": "159.0.8154.33",
-    "StartDate": "2026-11-24",
-    "Channel": "Beta",
-    "Architecture": "arm64",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise_arm64.msi"
-  },
-  {
-    "Version": "159.0.8154.33",
-    "StartDate": "2026-11-24",
-    "Channel": "Beta",
-    "Architecture": "x64",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise64.msi"
-  },
-  {
-    "Version": "159.0.8154.33",
-    "StartDate": "2026-11-24",
-    "Channel": "Beta",
-    "Architecture": "x86",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/beta/googlechromebetastandaloneenterprise.msi"
   },
   {
     "Version": "158.0.8127.108",
