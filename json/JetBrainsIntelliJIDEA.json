@@ -1,36 +1,36 @@
 [
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.353",
+    "Version": "2026.3.1",
+    "Build": "263.8311.190",
     "Edition": "IntelliJ IDEA Ultimate",
-    "Date": "2026-11-24",
-    "Sha256": "9f280da02ce7dd3487f44de13e92c46bc60c83fd097f2622b653cf1cff197b8b",
-    "Size": 1213894056,
+    "Date": "2026-12-03",
+    "Sha256": "b7a4767e15f0dd830bc964970d58ea4179e88203768f9f8fffe87d020d16a3c8",
+    "Size": 1291602840,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/idea/idea-2026.3.0.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/idea/idea-2026.3.1-aarch64.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.353",
+    "Version": "2026.3.1",
+    "Build": "263.8311.190",
     "Edition": "IntelliJ IDEA Ultimate",
-    "Date": "2026-11-24",
-    "Sha256": "a6f1c65c83b5cea5d9c86635d24a80096aec9cc11b76ca60ad9951c0eda2d0c0",
-    "Size": 1216769256,
+    "Date": "2026-12-03",
+    "Sha256": "66e1822b957fe0b8114ae172e1f56c398340ac0c7ab344a877c4d29118a718a9",
+    "Size": 1294858304,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/idea/idea-2026.3.0.1.exe"
+    "URI": "https://download.jetbrains.com/idea/idea-2026.3.1.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.353",
+    "Version": "2026.3.1",
+    "Build": "263.8311.190",
     "Edition": "IntelliJ IDEA Ultimate",
-    "Date": "2026-11-24",
-    "Sha256": "8c44f8f179f5b5974fd4f597f45ae1cc648a0ee52020ae48a2a8b82b4ace1f1e",
-    "Size": 1681209310,
+    "Date": "2026-12-03",
+    "Sha256": "ec31ab5adb4007f945dd85b9de7b994fc1226e5f67e55fc7a3e1fa2dc5cf7a87",
+    "Size": 1761351348,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/idea/idea-2026.3.0.1.win.zip"
+    "URI": "https://download.jetbrains.com/idea/idea-2026.3.1.win.zip"
   },
   {
     "Version": "2025.3",

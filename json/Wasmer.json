@@ -1,12 +1,12 @@
 [
   {
-    "Version": "7.5.0",
-    "Date": "2026-10-01",
-    "Size": 113369270,
-    "Sha256": "145264808db66977cb48e928a13f996a5222a6e2b699442560b722d580b5fa55",
+    "Version": "7.6.0",
+    "Date": "2026-12-04",
+    "Size": 131295485,
+    "Sha256": "f0f71dd4da7a59b3249dea14ceec3e1081ac4b629350b0d259d9696a31eac5b6",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-windows.exe"
+    "URI": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows.exe"
   }
 ]

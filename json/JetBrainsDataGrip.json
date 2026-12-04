@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.336",
+    "Version": "2026.3.1",
+    "Build": "263.8311.197",
     "Edition": "DataGrip",
-    "Date": "2026-11-24",
-    "Sha256": "36a16a722f0b554d9e42d4fc44493fb52323f33777c5bd4ec82ccb64dfb200e6",
-    "Size": 984038904,
+    "Date": "2026-12-04",
+    "Sha256": "4c1d60618fbbb6f086ad1445fca6e182fd0d5b6130c969239f8cc1f554b70c19",
+    "Size": 1059606960,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1-aarch64.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.336",
+    "Version": "2026.3.1",
+    "Build": "263.8311.197",
     "Edition": "DataGrip",
-    "Date": "2026-11-24",
-    "Sha256": "9c56b4eb22c0d4ec158ce2dedc00986060509ec59b4f8a824193e09bfd25c89b",
-    "Size": 986816056,
+    "Date": "2026-12-04",
+    "Sha256": "d65d88b41944523808177080d4467a5d380288c4b0876387e8d0c2e362522f23",
+    "Size": 1063498336,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.exe"
+    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.336",
+    "Version": "2026.3.1",
+    "Build": "263.8311.197",
     "Edition": "DataGrip",
-    "Date": "2026-11-24",
-    "Sha256": "516eb67a86926d26e4cf334ef9b354865bca85a444d084d380089b8b752e0cff",
-    "Size": 1280850898,
+    "Date": "2026-12-04",
+    "Sha256": "c295b45d759552cd0c20d62ddada78cb2c944de4a69c50c463dfdc258ce36037",
+    "Size": 1362846673,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.win.zip"
+    "URI": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.win.zip"
   }
 ]

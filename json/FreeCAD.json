@@ -1,12 +1,12 @@
 [
   {
-    "Version": "1.1.4",
-    "Date": "2026-09-28",
-    "Size": 519314976,
-    "Sha256": "845f7101d33faf257a82a0cadc5f4f3804441f46ee493eb32b92fcf9c7147a24",
+    "Version": "26.3",
+    "Date": "2026-12-03",
+    "Size": 451798984,
+    "Sha256": "c5d515f2c1266c986f0f4cb319ae6e6ace7ce83c4fd9d1fd5db3d5d41daecd0b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Windows-x86_64-py311-installer.exe"
+    "URI": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe"
   }
 ]

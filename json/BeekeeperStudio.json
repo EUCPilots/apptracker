@@ -1,42 +1,42 @@
 [
   {
-    "Version": "6.3.4",
-    "Date": "2026-11-30",
-    "Size": 285573424,
-    "Sha256": "b1e5f35e0ed2393e9187b413e1984a02ba495092f74fc3f3d1acc4ea941cdbbf",
+    "Version": "6.3.5",
+    "Date": "2026-12-03",
+    "Size": 285683776,
+    "Sha256": "a5f8c1037075f58acb01f1ba02b7156706ade4a2d0290ff611392892b6fc2d76",
     "Architecture": "arm64",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64-portable.exe"
+    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-portable.exe"
   },
   {
-    "Version": "6.3.4",
-    "Date": "2026-11-30",
-    "Size": 285935688,
-    "Sha256": "1bd7c40040655b3ab3ae58a534a8b048ae3087f50b89c95585afe9c28ce9597b",
+    "Version": "6.3.5",
+    "Date": "2026-12-03",
+    "Size": 286046016,
+    "Sha256": "31b01092fe90c0e93da11873b02828c53ce6ecb5bcd952411e3e2b5f2369df55",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4-arm64.exe"
+    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5-arm64.exe"
   },
   {
-    "Version": "6.3.4",
-    "Date": "2026-11-30",
-    "Size": 281893272,
-    "Sha256": "11a02f4162eb63908f721a10176427b177fbd2a652a9b4eab652cacf9b327c5a",
+    "Version": "6.3.5",
+    "Date": "2026-12-03",
+    "Size": 282028520,
+    "Sha256": "b4eb65915f3a83682f45c6b8c1d437af3838d41d8f559168815007048af6a883",
     "Architecture": "x86",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-portable.exe"
+    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-portable.exe"
   },
   {
-    "Version": "6.3.4",
-    "Date": "2026-11-30",
-    "Size": 282255912,
-    "Sha256": "4be3466c05622a5ae49e39f3acdcabd1b21073faa7924b66d111024f959fad01",
+    "Version": "6.3.5",
+    "Date": "2026-12-03",
+    "Size": 282391128,
+    "Sha256": "56cc64d3955282284ec32d734c85565071c8500e4f53f218fd868c52cefff86e",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4.exe"
+    "URI": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5.exe"
   }
 ]

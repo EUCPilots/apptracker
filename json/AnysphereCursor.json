@@ -1,26 +1,26 @@
 [
   {
-    "Version": "3.33.17",
+    "Version": "3.33.23",
     "Platform": "win32-arm64",
     "Architecture": "arm64",
-    "URI": "https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/win32/arm64/system-setup/CursorSetup-arm64-3.33.17.exe"
+    "URI": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/CursorSetup-arm64-3.33.23.exe"
   },
   {
-    "Version": "3.33.17",
+    "Version": "3.33.23",
     "Platform": "win32-arm64-user",
     "Architecture": "arm64",
-    "URI": "https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/win32/arm64/user-setup/CursorUserSetup-arm64-3.33.17.exe"
+    "URI": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/user-setup/CursorUserSetup-arm64-3.33.23.exe"
   },
   {
-    "Version": "3.33.17",
+    "Version": "3.33.23",
     "Platform": "win32-x64",
     "Architecture": "x64",
-    "URI": "https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/win32/x64/system-setup/CursorSetup-x64-3.33.17.exe"
+    "URI": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe"
   },
   {
-    "Version": "3.33.17",
+    "Version": "3.33.23",
     "Platform": "win32-x64-user",
     "Architecture": "x64",
-    "URI": "https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/win32/x64/user-setup/CursorUserSetup-x64-3.33.17.exe"
+    "URI": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/user-setup/CursorUserSetup-x64-3.33.23.exe"
   }
 ]

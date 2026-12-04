@@ -1,12 +1,12 @@
 [
   {
-    "Version": "2.26.0",
+    "Version": "2.27.0",
     "Date": "2022-09-15",
-    "Size": 7242156,
-    "Sha256": "41db111e73b297c6ef4a9ac01f2a5c010da83e54f19e87ae57b4689e603630fd",
+    "Size": 7293571,
+    "Sha256": "7a730454ee0e52a153fa93069091603957434b2472730bf13498fe6044d69fc9",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/splunk/acs-cli/releases/download/v2.26.0/acs_v2.26.0_windows_amd64_installer.exe"
+    "URI": "https://github.com/splunk/acs-cli/releases/download/v2.27.0/acs_v2.27.0_windows_amd64_installer.exe"
   }
 ]

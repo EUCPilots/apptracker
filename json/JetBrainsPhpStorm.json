@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.352",
+    "Version": "2026.3.1",
+    "Build": "263.8311.189",
     "Edition": "PhpStorm",
-    "Date": "2026-11-24",
-    "Sha256": "37f886a05db0dd85d0da4a6d6da512ffebc49743107995c2f284293b72886808",
-    "Size": 893290920,
+    "Date": "2026-12-04",
+    "Sha256": "c6d5a2f48840fbd69b27ec2dcc976340deb0a76960b556e9fbcaf05720074e08",
+    "Size": 970869016,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1-aarch64.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.352",
+    "Version": "2026.3.1",
+    "Build": "263.8311.189",
     "Edition": "PhpStorm",
-    "Date": "2026-11-24",
-    "Sha256": "e6b624ae7086532b3bcbcbd4d6bc2c2c04343da7fa247bc3a66f3787b24fe2c5",
-    "Size": 896165680,
+    "Date": "2026-12-04",
+    "Sha256": "ca9d1aa135c391b7a7959b4b2fd189c52a5048f01d7da94c920d5bfdea0a5a65",
+    "Size": 974129248,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1.exe"
+    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.exe"
   },
   {
-    "Version": "2026.3.0.1",
-    "Build": "263.7307.352",
+    "Version": "2026.3.1",
+    "Build": "263.8311.189",
     "Edition": "PhpStorm",
-    "Date": "2026-11-24",
-    "Sha256": "4ec812c6e8f1605ade85a31321b5e9b19b0310753ffe8e605e908ed954273b8a",
-    "Size": 1218599133,
+    "Date": "2026-12-04",
+    "Sha256": "ddcfba68cf5691edd9e88db8b16f4494eb93f38e94e16eca46d89a47a282e33b",
+    "Size": 1298486449,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1.win.zip"
+    "URI": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.win.zip"
   }
 ]

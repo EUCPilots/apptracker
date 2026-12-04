@@ -18,39 +18,39 @@
     "URI": "https://msedgedriver.microsoft.com/160.0.4435.0/edgedriver_win32.zip"
   },
   {
-    "Version": "159.0.4402.36",
+    "Version": "159.0.4402.43",
     "Channel": "Beta",
     "Architecture": "arm64",
-    "URI": "https://msedgedriver.microsoft.com/159.0.4402.36/edgedriver_arm64.zip"
+    "URI": "https://msedgedriver.microsoft.com/159.0.4402.43/edgedriver_arm64.zip"
   },
   {
-    "Version": "159.0.4402.36",
+    "Version": "159.0.4402.43",
     "Channel": "Beta",
     "Architecture": "x64",
-    "URI": "https://msedgedriver.microsoft.com/159.0.4402.36/edgedriver_win64.zip"
+    "URI": "https://msedgedriver.microsoft.com/159.0.4402.43/edgedriver_win64.zip"
   },
   {
-    "Version": "159.0.4402.36",
+    "Version": "159.0.4402.43",
     "Channel": "Beta",
     "Architecture": "x86",
-    "URI": "https://msedgedriver.microsoft.com/159.0.4402.36/edgedriver_win32.zip"
+    "URI": "https://msedgedriver.microsoft.com/159.0.4402.43/edgedriver_win32.zip"
   },
   {
-    "Version": "158.0.4370.45",
+    "Version": "158.0.4370.61",
     "Channel": "Stable",
     "Architecture": "arm64",
-    "URI": "https://msedgedriver.microsoft.com/158.0.4370.45/edgedriver_arm64.zip"
+    "URI": "https://msedgedriver.microsoft.com/158.0.4370.61/edgedriver_arm64.zip"
   },
   {
-    "Version": "158.0.4370.45",
+    "Version": "158.0.4370.61",
     "Channel": "Stable",
     "Architecture": "x64",
-    "URI": "https://msedgedriver.microsoft.com/158.0.4370.45/edgedriver_win64.zip"
+    "URI": "https://msedgedriver.microsoft.com/158.0.4370.61/edgedriver_win64.zip"
   },
   {
-    "Version": "158.0.4370.45",
+    "Version": "158.0.4370.61",
     "Channel": "Stable",
     "Architecture": "x86",
-    "URI": "https://msedgedriver.microsoft.com/158.0.4370.45/edgedriver_win32.zip"
+    "URI": "https://msedgedriver.microsoft.com/158.0.4370.61/edgedriver_win32.zip"
   }
 ]

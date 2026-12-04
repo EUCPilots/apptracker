@@ -1,20 +1,22 @@
 [
   {
-    "Version": "1.12",
-    "Date": "2024-12-18",
-    "Size": 22936126,
+    "Version": "2.0",
+    "Date": "2026-12-04",
+    "Size": 25151240,
+    "Sha256": "cfbba5bf77d6d4f3dd6f021bab83b511b07e3562d2d488499bcf550609ba5852",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/zrax/qtextpad/releases/download/1.12/qtextpad-arm64-1.12.exe"
+    "URI": "https://github.com/zrax/qtextpad/releases/download/2.0/qtextpad-arm64-2.0.exe"
   },
   {
-    "Version": "1.12",
-    "Date": "2024-12-18",
-    "Size": 37176785,
+    "Version": "2.0",
+    "Date": "2026-12-04",
+    "Size": 38743669,
+    "Sha256": "2f1a27e1ec59df0dfe9c57ab7e6c4bba7b7da6b9c69ab9f39124729559d50524",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/zrax/qtextpad/releases/download/1.12/qtextpad-win64-1.12.exe"
+    "URI": "https://github.com/zrax/qtextpad/releases/download/2.0/qtextpad-x64-2.0.exe"
   }
 ]
