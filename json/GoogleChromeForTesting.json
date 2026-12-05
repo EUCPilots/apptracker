@@ -1,19 +1,19 @@
 [
   {
-    "Version": "161.0.8200.0",
-    "Revision": "1762180",
+    "Version": "161.0.8202.0",
+    "Revision": "1763445",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8200.0/win64/chrome-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8202.0/win64/chrome-win64.zip"
   },
   {
-    "Version": "161.0.8200.0",
-    "Revision": "1762180",
+    "Version": "161.0.8202.0",
+    "Revision": "1763445",
     "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8200.0/win32/chrome-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8202.0/win32/chrome-win32.zip"
   },
   {
     "Version": "161.0.8198.0",

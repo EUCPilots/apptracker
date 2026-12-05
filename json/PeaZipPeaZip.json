@@ -1,32 +1,32 @@
 [
   {
-    "Version": "11.4.0",
-    "Date": "2026-10-17",
-    "Size": 11426050,
-    "Sha256": "7c7e70f4bb64b0f8e6f088c33bb14d7791d9a7c1a762d062f3bfec1bbb8ac9d3",
+    "Version": "11.5.0",
+    "Date": "2026-12-05",
+    "Size": 11612343,
+    "Sha256": "78aeff4d2c918a6762fb02df70ae3adfa1d26bee35c179b2c8092daa154a3ce3",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe"
+    "URI": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe"
   },
   {
-    "Version": "11.4.0",
-    "Date": "2026-10-17",
-    "Size": 8704046,
-    "Sha256": "fbf48c7a76a12d94f400fe99ebe241495e0fd3ae133f0eebbef69037e9f897e0",
+    "Version": "11.5.0",
+    "Date": "2026-12-05",
+    "Size": 8717317,
+    "Sha256": "154813d15262bc9466904b65d1ed4b58b674f45c4d3552c8708f006756692f73",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WINDOWS.exe"
+    "URI": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe"
   },
   {
-    "Version": "11.4.0",
-    "Date": "2026-10-17",
-    "Size": 20692252,
-    "Sha256": "eb69273d253f1608bef874d4c50dff02530a4fdaffad8bf32c7a498334c6e703",
+    "Version": "11.5.0",
+    "Date": "2026-12-05",
+    "Size": 21239491,
+    "Sha256": "a9afc94c3b8195d00362637c8e7dfb2a2c004790118f33478c20df74720031af",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/peazip/PeaZip/releases/download/11.4.0/PeaZip_11.4.0.0_x64__m1xx1d1szsx2y.msix"
+    "URI": "https://github.com/peazip/PeaZip/releases/download/11.5.0/PeaZip_11.5.0.0_x64__m1xx1d1szsx2y.msix"
   }
 ]

@@ -1,12 +1,12 @@
 [
   {
-    "Version": "12.22",
-    "Date": "2026-10-25",
-    "Size": 17885848,
-    "Sha256": "468055814dcedc057821f2692d28cfdde181332265240538b9acb320cae49904",
+    "Version": "12.23",
+    "Date": "2026-12-05",
+    "Size": 18270872,
+    "Sha256": "4304ea8a221e37685a2e9b0d000208cddab4c380ec0e316802ab6e247bdb28b8",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe"
+    "URI": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe"
   }
 ]
