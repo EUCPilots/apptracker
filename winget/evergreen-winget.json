@@ -3,8 +3,8 @@
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
     "applications": 610,
-    "matched": 484,
-    "unmatched": 126
+    "matched": 483,
+    "unmatched": 127
   },
   "applications": {
     "1Password": {
@@ -2132,17 +2132,8 @@
       "architectures": [
         "x86"
       ],
-      "match": "high",
-      "winget": [
-        {
-          "id": "Calibrite.PROFILER",
-          "name": "calibrite PROFILER",
-          "publisher": "Calibrite LLC",
-          "architectures": [
-            "x64"
-          ]
-        }
-      ],
+      "match": null,
+      "winget": [],
       "wingetByArchitecture": {}
     },
     "CanvaAffinity": {

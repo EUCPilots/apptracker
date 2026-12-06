@@ -1,19 +1,19 @@
 [
   {
-    "Version": "161.0.8202.0",
-    "Revision": "1763445",
+    "Version": "161.0.8204.0",
+    "Revision": "1763780",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8202.0/win64/chromedriver-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8204.0/win64/chromedriver-win64.zip"
   },
   {
-    "Version": "161.0.8202.0",
-    "Revision": "1763445",
+    "Version": "161.0.8204.0",
+    "Revision": "1763780",
     "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8202.0/win32/chromedriver-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8204.0/win32/chromedriver-win32.zip"
   },
   {
     "Version": "161.0.8198.0",
