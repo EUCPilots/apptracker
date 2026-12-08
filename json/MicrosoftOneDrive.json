@@ -1,30 +1,66 @@
 [
   {
-    "Version": "26.237.1203.0001",
+    "Version": "26.238.1206.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "9917a04f56b08e00742d38a54cb6eba3fd508c852a0dbd9d4c9e2979e6c3176c",
+    "Sha256": "be2446d3683af566c5ed69403b96e372b4bfda8d45d983859fbdff705a38c0a0",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.237.1203.0001/arm64/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.238.1206.0001/arm64/OneDriveSetup.exe"
   },
   {
-    "Version": "26.237.1203.0001",
+    "Version": "26.238.1206.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "f718f238052b9c060b3ee582665f525543a3f98a970505cc58e565d129f81c88",
+    "Sha256": "d071064e9a64ceec90f0f14c0e75eb021df307173104e42e9346f4491ac11bf7",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.237.1203.0001/amd64/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.238.1206.0001/amd64/OneDriveSetup.exe"
   },
   {
-    "Version": "26.237.1203.0001",
+    "Version": "26.238.1206.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "1521cfd39397fdffc6fa28b7e95f0a2891f603ffc37ff097a15e2bae76905380",
+    "Sha256": "021ce0614ac956d3f5864b7817f7e0e57fee5443913e75094180a0074483c671",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.237.1203.0001/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.238.1206.0001/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.233.1129.0003",
+    "Ring": "InternalSlow",
+    "Throttle": "10",
+    "Sha256": "c91a657db96ed45e5fdc47df281f370b31f8d8d16ea8f5683f76f490145c1106",
+    "Architecture": "arm64",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.233.1129.0003/arm64/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.233.1129.0003",
+    "Ring": "InternalSlow",
+    "Throttle": "10",
+    "Sha256": "5e8592bf9544b2459a012d2b13684ba9953af602f14d1228e9bf43922632560c",
+    "Architecture": "x64",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.233.1129.0003/amd64/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.233.1129.0003",
+    "Ring": "InternalSlow",
+    "Throttle": "10",
+    "Sha256": "d1890eed7e44d688601916cc03093029bd3feacaf7c339086f98c20940bd41ef",
+    "Architecture": "x86",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.233.1129.0003/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.228.1122.0003",
+    "Ring": "Insider",
+    "Throttle": "10",
+    "Sha256": "148bcf8e5fb71626232b014bb15ca0ccaca685b06d75aa8cde27aaa47553595a",
+    "Architecture": "arm64",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.228.1122.0003/arm64/OneDriveSetup.exe"
   },
   {
     "Version": "26.228.1122.0003",
@@ -37,12 +73,30 @@
   },
   {
     "Version": "26.228.1122.0003",
+    "Ring": "Insider",
+    "Throttle": "10",
+    "Sha256": "880ed0f294c7343ca6418140351661eeb93ddc35181d23ba47e438009ffa98ea",
+    "Architecture": "x64",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.228.1122.0003/amd64/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.228.1122.0003",
     "Ring": "InternalSlow",
     "Throttle": "100",
     "Sha256": "880ed0f294c7343ca6418140351661eeb93ddc35181d23ba47e438009ffa98ea",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://oneclient.sfx.ms/Win/Installers/26.228.1122.0003/amd64/OneDriveSetup.exe"
+  },
+  {
+    "Version": "26.228.1122.0003",
+    "Ring": "Insider",
+    "Throttle": "10",
+    "Sha256": "34982eb7103b0b7e9579f3ab1de6ce465ec20bd6f8554605f2778b5d6cda2b31",
+    "Architecture": "x86",
+    "Type": "exe",
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.228.1122.0003/OneDriveSetup.exe"
   },
   {
     "Version": "26.228.1122.0003",
@@ -65,7 +119,7 @@
   {
     "Version": "26.218.1108.0006",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "f5553ab2badf1fcafdb150dd78bb6904984cc9bda78854d33864b38c80e57a23",
     "Architecture": "arm64",
     "Type": "exe",
@@ -83,7 +137,7 @@
   {
     "Version": "26.218.1108.0006",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "eeda48264a4870742592c71249b21a23310a8809fb660145985026c4fed1c1a8",
     "Architecture": "x64",
     "Type": "exe",
@@ -101,7 +155,7 @@
   {
     "Version": "26.218.1108.0006",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "bbf97af7acbc4c28764b2be4b48976a6b650e3d58275b5c8719e60b8d63315f3",
     "Architecture": "x86",
     "Type": "exe",

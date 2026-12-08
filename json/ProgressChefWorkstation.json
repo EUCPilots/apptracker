@@ -1,51 +1,51 @@
 [
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "10",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/10/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/10/chef-workstation-25.14.4-1-x64.msi"
   },
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "11",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/11/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/11/chef-workstation-25.14.4-1-x64.msi"
   },
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "2012r2",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/11/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/11/chef-workstation-25.14.4-1-x64.msi"
   },
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "2016",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/2016/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/2016/chef-workstation-25.14.4-1-x64.msi"
   },
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "2019",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/2019/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/2019/chef-workstation-25.14.4-1-x64.msi"
   },
   {
-    "Version": "25.14.3",
+    "Version": "25.14.4",
     "Architecture": "x64",
     "Channel": "current",
     "Platform": "2022",
-    "Sha256": "ce318239cb22901caa8496a8ea20f3f8a6dbbedf6113955aa4c41c0b6d9d01c8",
-    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.3/windows/2022/chef-workstation-25.14.3-1-x64.msi"
+    "Sha256": "d22025614f5763eed65418593c7a5931c2e2afc4e855503becbdc39d9738640b",
+    "URI": "https://packages.chef.io/files/current/chef-workstation/25.14.4/windows/2022/chef-workstation-25.14.4-1-x64.msi"
   },
   {
     "Version": "25.14.2",

@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.0.3",
-    "Build": "263.7307.368",
+    "Version": "2026.3.1",
+    "Build": "263.8311.200",
     "Edition": "CLion",
-    "Date": "2026-11-30",
-    "Sha256": "3f4df9ce8d442d9fcbdea55f227a6f900086ef74546d953db0c83b024db57047",
-    "Size": 2099192704,
+    "Date": "2026-12-07",
+    "Sha256": "344a5ad2630870386ece52397067edce9133b49048edbb4d85585714467182d5",
+    "Size": 1833120728,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3-aarch64.exe"
+    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.1-aarch64.exe"
   },
   {
-    "Version": "2026.3.0.3",
-    "Build": "263.7307.368",
+    "Version": "2026.3.1",
+    "Build": "263.8311.200",
     "Edition": "CLion",
-    "Date": "2026-11-30",
-    "Sha256": "f7694998231e509324ba00f4dd158f58a81f56a31f853fb2e5ca62d2499723ce",
-    "Size": 1816228616,
+    "Date": "2026-12-07",
+    "Sha256": "62da8ea1f114c5368fde29957493e454aaf85be91716ff479c3ae236a8a8cdd2",
+    "Size": 1882327824,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3.exe"
+    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.1.exe"
   },
   {
-    "Version": "2026.3.0.3",
-    "Build": "263.7307.368",
+    "Version": "2026.3.1",
+    "Build": "263.8311.200",
     "Edition": "CLion",
-    "Date": "2026-11-30",
-    "Sha256": "1784f0e848add532f3808f05543488d7e2a112bf92118d077c4a93e73fd30992",
-    "Size": 2519254109,
+    "Date": "2026-12-07",
+    "Sha256": "8bdf7ec4105c02742a0db62a7b71f6b6e92d3e28058337bc360068629a401223",
+    "Size": 2574229125,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3.win.zip"
+    "URI": "https://download.jetbrains.com/cpp/CLion-2026.3.1.win.zip"
   }
 ]
