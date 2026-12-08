@@ -1,20 +1,20 @@
 [
   {
-    "Version": "26.4",
-    "Date": "2026-10-09",
-    "Sha256": "AB8C6B8A484525B000E8E9453FDE0ED6CDEF762DD433622725696A8E1EF2DF4E",
-    "Size": 10829824,
+    "Version": "26.5",
+    "Date": "2026-12-08",
+    "Sha256": "6DF62E8ACFB84B6A2B5A6C4D19FF6FDAFAB7E63F346304E9A6CAED3554B4995C",
+    "Size": 11124736,
     "Architecture": "x86",
     "Type": "msi",
-    "URI": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msi"
+    "URI": "https://www.python.org/ftp/python/pymanager/python-manager-26.5.msi"
   },
   {
-    "Version": "26.4",
-    "Date": "2026-10-09",
-    "Sha256": "002CFE4F4B63E322E9C8170CEA4D7D97E3E2D18246887325F969BB75F482F4DC",
-    "Size": 100896559,
+    "Version": "26.5",
+    "Date": "2026-12-08",
+    "Sha256": "D2C237955A362FE6176680F577D0E8BC11FCA75D55CF7905DA6BEA2393139418",
+    "Size": 77775874,
     "Architecture": "x86",
     "Type": "msix",
-    "URI": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix"
+    "URI": "https://www.python.org/ftp/python/pymanager/python-manager-26.5.msix"
   }
 ]

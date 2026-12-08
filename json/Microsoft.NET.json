@@ -1,289 +1,289 @@
 [
   {
-    "Version": "11.0.100",
+    "Version": "11.0.101",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "4eb4250e8a57047c118ce99e0b891024e190b75f0c14048d2f1bd1ba3b6862c314d59b8e381bcc7bfc58f18b47a5946f1d30531b7c1e796eb35ebde01d406a95",
+    "Sha512": "45abafd118f9aaf8a0c4cc4c3d93ca3bf5af65a708d213a7afdea691463a170e22cfcb47f65cd6e1eb2b71f6a3e70cf708b88dde0cd0933ffb66951be1ae77cc",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-arm64.exe"
   },
   {
-    "Version": "11.0.100",
+    "Version": "11.0.101",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "9777f9c9b8ea136a3aa5284f6bd33b0f1b3133fbc96d05d5c725683ccc101bc2fb2830c4182e199ec236c61a5e703a77b05770dcf3c881552ef77c7ada0584ff",
+    "Sha512": "dae70914bccce3340ab9673307ea2088d930df9de7f8e79a0cadd53980951b1f379ec943429c71d48e20aae897f51b2bc1a74c9324df5d5e9441111e51899c14",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-x64.exe"
   },
   {
-    "Version": "11.0.100",
+    "Version": "11.0.101",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "5b3cff798e92889d5d9ea25998220fac83d6425ebcad59f0dbcf9f806081a63eaef2965f939d2e8f90186fd443db303e268c9ce2bb898528d30cd1671a9a9a21",
+    "Sha512": "02ec4e0ec89f13ba43b8a3a47bf3321785e52725e4aad1f9b61f2e11cd3d2e8e441bbd7276e6f6a5f6c796d0e79e3197167539681f21638dd5e19214d71bf89c",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-x86.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "aaa9336887de6a8877a6fa992a47ce306338e0bd8c87d39b640e75a0d06c1746bd63d017646f20ea1105bc14621b2ce67d58d4e5f3f2068c9f32986b441ab429",
+    "Sha512": "fdb2ae943575f2b542936788ecc672da32e6523f2901aba9ba6c401fb46b7ffa84d45f25732e6cf2898c5d22d8f596d945da58026453be4605d7ff8780a4fc1a",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.1/windowsdesktop-runtime-11.0.1-win-arm64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "e5fa65e7f4451b81863ca5207e2cdc2de4d53349868e277456354f794138d8c055e08ef92fe045d6bf322e9afda6d082859dcabc4d9c98c127d32a2f32185bb8",
+    "Sha512": "6fd8c616f4318fef1bfbccfe50bcae26887d104e957ec10b5c8ec3ed3fc3fba5c1170882c07b080efdf485b06054a2dd248aecc87c41ddf38841ab5251ce87e9",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-win-arm64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "d87fc7721490110bdf18d8697ab16241df16fa48f9323112bfbf5591ea96ff547d8bb1b5f1b3dfa568bb6d4c47c375aac32f5b06cdd8c2f09e276695548691cf",
+    "Sha512": "b7b58136a3ff9f9ac3a38b0a96da66b632ef7b3ed79658ed0f39a073342fb7d053d83de0ca41349bf86fcb2701cb0612addf70bbcaaf5fe47bd7d57b678ee1f7",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-win-arm64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "ca20dba0c69dd6ae3932d2a42beeeecc4f4ece0be084f9921b001c8acd4ece7999df73ede76b87b6ae0d34974112ddd1c828fafad487df27c25e59e7f794c059",
+    "Sha512": "67b50fb87a8df58cdd7e346575f89567ce89812af7bca319583868cc6f48fd75472d98477392a5f2a488c9d7819f5b880e15d8426b528fe4f51359cc4f3ab9ad",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.1/windowsdesktop-runtime-11.0.1-win-x64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "748f5d9613c5de1b41d2eb65021c629671c23ee4e3bb5073131516387d6b5cea656cd22a605055da3a8df2b67704b0d1dd3d3ca8a9c4d8a0c22a63431c028a41",
+    "Sha512": "3aec039b6633efe439110dcf97d869262660b523322c381f5517ebaeb7ce2287486dc1b66c9233af9ab6ae51d662da3bda696cd93ad3cf64ec1da2139979b8c8",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-win-x64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "b8747ec00fa0332f55a7e2681b3d5e2e29107b852d2e2084229ce12d7b3d6fecf9d1161913fac85407d82e4e01de8da03d142666c9916da8ba1a86a5533bb916",
+    "Sha512": "d2818a55e775197fb8babfc028d05e94623f1a8a7816bd0fb31996d5a50cc861f0d0a7f79676c2ca1b95f5d541629296cdf29b2bd5aa9bdca7db8b42d7a10488",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-win-x64.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "ecba8c627d389bc07e8d5900d217cf1a05a0d814c2f3bacf218a49a5dbd2ac1ac2d5907c1934f2e858c346a2c8b34bf0bb5e6ee70d38a004332746decab4eab1",
+    "Sha512": "4038270e0b243e3d580f9503a22cfb97844009a9e8119555d46c87088655315b8d80652bb7c0a0611d0474ae07b30b29c3d863155a54faa05c6aa26332fe380c",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/dotnet-hosting-11.0.0-win.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/dotnet-hosting-11.0.1-win.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "749e063f3a70c1bc9b938cbfe8af0641e5502d19b10d3ae2b7f0adf5adc7305b260381661e654cf8d5161399d652c2791df50d5b17f05a60e4f2241e549c6456",
+    "Sha512": "5c6cbb45bc94e1653af4ccf26668cd77edc27b7aeb7d8497bca0b647c2ae8baea87f460437eb87f7c0938a5c79b308e7b6e940776e7a63e57e446db613c5748b",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-win-x86.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "f00eba69062f8b1c8a3eb496d4a874558282f6680af3064e495997c0ddfa7c494e6876d9fd91f5fe9245219e87268962c81182323ddd09acf4554c018d282342",
+    "Sha512": "15e4b87531d7bebbd3f82cf095a098728c9536f92f831614b799d6fcb5a0d80382aa91d3bac222c1b4ef31aa9a0ad1e792951069ed325942d29586a9bd4bbde3",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.1/windowsdesktop-runtime-11.0.1-win-x86.exe"
   },
   {
-    "Version": "11.0.0",
+    "Version": "11.0.1",
     "Channel": "STS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "388b27cac1cdda0dfa619fd87b67c881f869fdfdd24ee1efdebb64c86535463835586b9b7c51c34de11b84934c21c9888cd1e66c96f2b7a54371fe8e4e3c86a4",
+    "Sha512": "703a5283f35d28edec57fa465037ebee6f7704dbf4309d413a313dc2214443b972a0fb548c926b45942b9471a2abb31f69304a0a178c1a897a28f09aa7443447",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-win-x86.exe"
   },
   {
-    "Version": "10.0.404",
+    "Version": "10.0.405",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "aaf5f0184302be350688c5b9bce3ebf9c1577ecbf58342501be18f0811c7af269caa8508ac63f5f37276c2e4990d4d0e6f2b8494185376c75548fd8f347724a7",
+    "Sha512": "fa7754b91cd94e846bc5bd9db9952518973346283e4d811cde41ef84260f20d833ce320577279fc05c26896596ac0c341b9a360b36cf6b01f5d9fbf7999ff1bc",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-arm64.exe"
   },
   {
-    "Version": "10.0.404",
+    "Version": "10.0.405",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "c86b0aeb8c5ce0cd6dd290fb2b10bb112302d849d05cbcbcbc0ed4e5a15f66d1376e05bc77910bf66580d6a779390ec863e2bd6e51e7e21880d587b8b30c7b08",
+    "Sha512": "ec357d38b3fdc215d7742902d40253b4927384c765abe0e3e066d42e0641b7bd7aa05f0b76bf1e8887e7fcb2d8796abea447c87d245c7b801262f4a354af8be3",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-x64.exe"
   },
   {
-    "Version": "10.0.404",
+    "Version": "10.0.405",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "sdk",
-    "Sha512": "4ddd3720fbab448f8229c8963d0d55053c29e8a258776b67f52e9575d795c68ea02b8660463466eab609c002a119e4b8148409c25cbc907922ed33902475ceae",
+    "Sha512": "f20c167adf45c4b23fcf5746c657678adda8834747719e7991193a36211a3c14f3cef6f632a3bdc49ba3623c42ce074e37247e2b78c33fba295d97114f42d731",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-x86.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "b779fe1854152758e3dcce804df4be6ccea9c13507c764a42583db6817b0d34d05458dd9530a5b377de352e636b77485279391cfc8f9f7d95611e1c1ff659796",
+    "Sha512": "03590cf4da67af3534a9a9efe9f6461f9609574e3bcce7c1ffa889287f7e46d2609f79209750c5df1754292a82086576905fea2f7926c48ab6b8b258af2fa093",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.15/windowsdesktop-runtime-10.0.15-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win-arm64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "c219645e53b5f2b7daac7be141b6e3dcbaebf9fa4bfaa8020d28818279aefc785be49e084c56854f6beafc99ac0001496352eaafdc3c7cdfe6aa6005c4cdad5d",
+    "Sha512": "a865826c2091f44786eee0efdd75f0f0eeee88ed395230617362ab9b367466664c556ea6218c9c09519ce4dc4a7b301c39b19bb2398daf240ab943b25c4f1130",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-win-arm64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "73cfeca16696cd63d7a9b1fb7a5dd2b9069096ceeab0d95e2df313b33c022c1b96f7d29de5b6104d42ef910ef41c4b45355202aa280eff3704283b3853844b62",
+    "Sha512": "ce7e36e220e5a46da0e63e1e148e4a5f279f8b5f044fa62ef98b40dbfa789340b92eac9857db101304b09e3e10155c552d4ec6aaeb58b4f5ce2b5734118170de",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-win-arm64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-arm64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "f838960962172f1a769c49fa600e6f60f56f8d08a28e3cb878890ffc2e3a7a2e1b65697588e23efa767b8b8e8523ec01f55e875120507dde16d9a0869102dab3",
+    "Sha512": "1e4789b5cae57483bf4f2f1e8fe7580e0fec466fb440eefd39230765b2eed77f32bcbe661ca3bc68450446ffb082798c3e628a0388f53096a738a464bf13d58d",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.15/windowsdesktop-runtime-10.0.15-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win-x64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "c202a6721d66f49086e087a58e31c448062b0718fdd66b31807d7b2b31673adae5d3ccb36fc7451e113172ce59913d6c8034a35d5cc1cf6b079d5b544f1f425b",
+    "Sha512": "dd733763df4cbcf638d7ab5abc36f401823b0e7d00d29eebaab2317955b3e1c80eec85cf8cad40924212c104908dfaaa2b7c714615985180aaca6d6c791d7890",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-win-x64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "716a82305a97b74fed21a982af4ca0f6d2c68489b6bfd1a88d565f8dbc73591873eb6c9e5289af6686e1b0a8090501ee920bb65e83dd506ff71f6ad932edc8d1",
+    "Sha512": "168a5b85912e6c62ab53bffe8b8e286205afca5b9c03a82e53c2e0395fa47c45b8892fea3a9cee1f4677b47751acde2ccacecd85fd977715c7352b430ab7e764",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-win-x64.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-x64.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "f370247c6630eed64f7964f232cf4fbf694d505f174a13bf00c19b2d49d42b4a4eb7d63b99ecb9ee2fb17d3d06b9eb7a3d4e80b3e9185240f22134f467efc7eb",
+    "Sha512": "3764269dc3d91acd79461c1072fc8c83c6336ad6444c73da5af2307310216a47bc5ab71f5fe92c86ff0584714a4b745574f0995518ef5f09e2042ca26518d65c",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-x86.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "aspnetcore-runtime",
-    "Sha512": "48dd82516cae1296fe8e6e6c0fbeb4a00033951966373bc1e8309ecd1e02f9f344db701dadb2344568d7ae86ef968439a4708fef5df3cf742d207cf585b5bf5e",
+    "Sha512": "8b485eb2eee014129b8f622774329b7cccde1ebfce862a7f8a5fd48b3ba37c787e8a19c656915d914dd0522e828ad55d1c175a7756a545a6c4af832107baecee",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/dotnet-hosting-10.0.15-win.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.16/dotnet-hosting-10.0.16-win.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "windowsdesktop",
-    "Sha512": "9a6d83c00aa9e292085ca234c0074cff67070ae48832f64e9184b2f062b0af05052626bee633bd87e5df0837958435a5098d84e2e969a18cb43f3f65f73e0f74",
+    "Sha512": "3adf9d9441361e5cc1dc220ab89cc94cdf11a0edfa81991a8c7f543da555f6a30ed1f024cd873f70267b5d18e20c2ad22ca2833f39aa80ae40afe571f377e91d",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.15/windowsdesktop-runtime-10.0.15-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win-x86.exe"
   },
   {
-    "Version": "10.0.15",
+    "Version": "10.0.16",
     "Channel": "LTS",
     "Support": "active",
-    "Date": "2026-11-10",
+    "Date": "2026-12-08",
     "Installer": "runtime",
-    "Sha512": "4f38cf2bfa253505fb3952479347be26135d22ece4ff486b48954401dc3060a45b0dd4ee9d3d359bc7e15acc896b3ae8798ac10095105291bf906e2d6d4bab1b",
+    "Sha512": "193f962481ff87dd847839805a5efc6fced58cec1781c40b55104d9550810e54929c17d0575698fdc39280c08fe2d13983270ea2cc47aa9d582607a8e767e7ec",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x86.exe"
+    "URI": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-win-x86.exe"
   },
   {
     "Version": "9.0.321",

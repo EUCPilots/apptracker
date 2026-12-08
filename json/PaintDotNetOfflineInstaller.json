@@ -1,52 +1,52 @@
 [
   {
-    "Version": "5.2",
-    "Date": "2024-11-13",
-    "Size": 1132139,
-    "Sha256": "e2b8afbdac1fd3ca720a3221b16b2e2d4925b54df7db5f28d7277dd4f36e4e37",
+    "Version": "5.2.1",
+    "Date": "2026-11-11",
+    "Size": 1142661,
+    "Sha256": "e2532e5f3164f289c132f8c781aa730da4faded0cef8884bb5aaa9940cb72105",
     "Architecture": "any",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.anycpu.web.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.anycpu.web.zip"
   },
   {
-    "Version": "5.2",
-    "Date": "2024-11-13",
-    "Size": 77190114,
-    "Sha256": "c7487bb6de1498955e4e1eaccdd1671ba09f953d36ed1622d77e1f630c4a6e3a",
+    "Version": "5.2.1",
+    "Date": "2026-11-11",
+    "Size": 77314310,
+    "Sha256": "d4f97112863d6e4a04a7d270c72b4dfb318a1f5196a924d4bcaeb7514664a562",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.arm64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.arm64.zip"
   },
   {
-    "Version": "5.2",
-    "Date": "2024-11-13",
-    "Size": 129941967,
-    "Sha256": "7491bba130b363ee458ac256fd87789edfedff6cd187a68d2e7e791e30964bab",
+    "Version": "5.2.1",
+    "Date": "2026-11-11",
+    "Size": 130171550,
+    "Sha256": "3892142af2f614635703c474f9874af52bc5b61d57fb66cdfdfbd8ef2b4b0740",
     "Architecture": "arm64",
     "InstallerType": "MSI",
     "Type": "zip",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.winmsi.arm64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.winmsi.arm64.zip"
   },
   {
-    "Version": "5.2",
-    "Date": "2024-11-13",
-    "Size": 90255586,
-    "Sha256": "fe79df875fab758f06dbe2b0cf1947cc135251f4d8549401bd5b8411ef5773b4",
+    "Version": "5.2.1",
+    "Date": "2026-11-11",
+    "Size": 90504314,
+    "Sha256": "8ea8fd2b72cd658cfe1b1e4702cc462bb90121c48247724e836143c8bdb4dfbd",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.x64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.x64.zip"
   },
   {
-    "Version": "5.2",
-    "Date": "2024-11-13",
-    "Size": 141287862,
-    "Sha256": "0dfb8e8085406db2a397384ece7454c9d0acb034b0f82567759f2a3409f4927e",
+    "Version": "5.2.1",
+    "Date": "2026-11-11",
+    "Size": 141747929,
+    "Sha256": "7669a5579da47dc9dd3094affe9e92e3c923a92018a5d231a0bd1bc8a5ff1d53",
     "Architecture": "x64",
     "InstallerType": "MSI",
     "Type": "zip",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.winmsi.x64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.winmsi.x64.zip"
   }
 ]

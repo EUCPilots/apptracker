@@ -1,36 +1,36 @@
 [
   {
-    "Version": "3.15.2",
+    "Version": "3.15.3",
     "Release": "3.15",
     "Python": 3,
-    "Date": "2026-10-25",
-    "Sha256": "a3957667a6305f0fa4c5ce6c73def927ddcad36190b9e27eb4a04e1a9a153c93",
-    "Size": 36952392,
+    "Date": "2026-12-08",
+    "Sha256": "c548555f41f8d11653672c2e9be38a29bbb1d66cead70e80c4c8a38da5b8b5fc",
+    "Size": 35218368,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe"
+    "URI": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-arm64.exe"
   },
   {
-    "Version": "3.15.2",
+    "Version": "3.15.3",
     "Release": "3.15",
     "Python": 3,
-    "Date": "2026-10-25",
-    "Sha256": "06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa",
-    "Size": 37694360,
+    "Date": "2026-12-08",
+    "Sha256": "fe13ff24929b14629d05df373260205465162c847e940ecd00afe7a30b182403",
+    "Size": 35859152,
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe"
+    "URI": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe"
   },
   {
-    "Version": "3.15.2",
+    "Version": "3.15.3",
     "Release": "3.15",
     "Python": 3,
-    "Date": "2026-10-25",
-    "Sha256": "a1040151c8af7a31dcfa3d4da2648040806dfe86050622166cbebc7747f23027",
-    "Size": 35929848,
+    "Date": "2026-12-08",
+    "Sha256": "79a2dc0ebe9622d908ae311cab018e692e533066539385d80339534d6418a484",
+    "Size": 34082664,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe"
+    "URI": "https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe"
   },
   {
     "Version": "2.7.18",

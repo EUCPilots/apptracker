@@ -1,16 +1,16 @@
 [
   {
-    "Version": "141.0.6089.60",
+    "Version": "141.0.6089.68",
     "Channel": "Stable",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://get.geo.opera.com/pub/opera_neon/141.0.6089.60/win/Opera_Neon_141.0.6089.60_Setup_arm64.exe"
+    "URI": "https://get.geo.opera.com/pub/opera_neon/141.0.6089.68/win/Opera_Neon_141.0.6089.68_Setup_arm64.exe"
   },
   {
-    "Version": "141.0.6089.60",
+    "Version": "141.0.6089.68",
     "Channel": "Stable",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://get.geo.opera.com/pub/opera_neon/141.0.6089.60/win/Opera_Neon_141.0.6089.60_Setup_x64.exe"
+    "URI": "https://get.geo.opera.com/pub/opera_neon/141.0.6089.68/win/Opera_Neon_141.0.6089.68_Setup_x64.exe"
   }
 ]

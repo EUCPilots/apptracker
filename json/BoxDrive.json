@@ -19,14 +19,14 @@
   },
   {
     "Version": "2.56.275",
-    "Channel": "free",
+    "Channel": "enterprise",
     "Type": "msi",
     "URI": "https://e3.boxcdn.net/desktop/releases/win/BoxDrive-2.56.275.msi"
   },
   {
-    "Version": "2.55.145",
-    "Channel": "enterprise",
+    "Version": "2.56.275",
+    "Channel": "free",
     "Type": "msi",
-    "URI": "https://e3.boxcdn.net/desktop/releases/win/BoxDrive-2.55.145.msi"
+    "URI": "https://e3.boxcdn.net/desktop/releases/win/BoxDrive-2.56.275.msi"
   }
 ]

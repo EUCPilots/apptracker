@@ -177,16 +177,8 @@
       "match": "high",
       "winget": [
         {
-          "id": "Adobe.Acrobat.Reader.32-bit",
-          "name": "Adobe Acrobat Reader (32-bit)",
-          "publisher": "Adobe Systems Incorporated",
-          "architectures": [
-            "x86"
-          ]
-        },
-        {
-          "id": "Adobe.Acrobat.Reader.64-bit",
-          "name": "Adobe Acrobat Reader (64-bit)",
+          "id": "Adobe.Acrobat.Pro",
+          "name": "Adobe Acrobat Pro",
           "publisher": "Adobe",
           "architectures": [
             "x64"
@@ -195,10 +187,7 @@
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Adobe.Acrobat.Reader.64-bit"
-        ],
-        "x86": [
-          "Adobe.Acrobat.Reader.32-bit"
+          "Adobe.Acrobat.Pro"
         ]
       }
     },
@@ -6430,8 +6419,7 @@
     "MicrosoftAzureCLI": {
       "application": "Microsoft Azure CLI",
       "architectures": [
-        "x64",
-        "x86"
+        "x64"
       ],
       "match": "medium",
       "winget": [
@@ -6440,16 +6428,12 @@
           "name": "Microsoft Azure CLI",
           "publisher": "Microsoft Corporation",
           "architectures": [
-            "x64",
-            "x86"
+            "x64"
           ]
         }
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Microsoft.AzureCLI"
-        ],
-        "x86": [
           "Microsoft.AzureCLI"
         ]
       }
@@ -9773,25 +9757,21 @@
       "match": "high",
       "winget": [
         {
-          "id": "Python.Python.3.15",
-          "name": "Python 3.15",
+          "id": "Python.Python.2",
+          "name": "Python 2",
           "publisher": "Python Software Foundation",
           "architectures": [
-            "arm64",
             "x64",
             "x86"
           ]
         }
       ],
       "wingetByArchitecture": {
-        "arm64": [
-          "Python.Python.3.15"
-        ],
         "x64": [
-          "Python.Python.3.15"
+          "Python.Python.2"
         ],
         "x86": [
-          "Python.Python.3.15"
+          "Python.Python.2"
         ]
       }
     },

@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.1.1",
-    "Build": "263.7307.349",
+    "Version": "2026.3.2",
+    "Build": "263.8311.220",
     "Edition": "RustRover",
-    "Date": "2026-11-24",
-    "Sha256": "03dfe64e9ae3531ecb255eb01a62fa6551bc981331b415a6f1b39456b18645b6",
-    "Size": 1099817680,
+    "Date": "2026-12-08",
+    "Sha256": "1de245b47fc98950635b3757bd512c50967cef84f216a8680698642505731d46",
+    "Size": 1188013784,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.2-aarch64.exe"
   },
   {
-    "Version": "2026.3.1.1",
-    "Build": "263.7307.349",
+    "Version": "2026.3.2",
+    "Build": "263.8311.220",
     "Edition": "RustRover",
-    "Date": "2026-11-24",
-    "Sha256": "67108374238a2d4fe36e438bccfb87146101e2755cec784b57a37f4676d639c6",
-    "Size": 1127059736,
+    "Date": "2026-12-08",
+    "Sha256": "e1dacd0b2dcde5327f4f525e5737abecf31c268457de2a584a1d79ba6cbf164f",
+    "Size": 1216376808,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1.exe"
+    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.2.exe"
   },
   {
-    "Version": "2026.3.1.1",
-    "Build": "263.7307.349",
+    "Version": "2026.3.2",
+    "Build": "263.8311.220",
     "Edition": "RustRover",
-    "Date": "2026-11-24",
-    "Sha256": "28141aac6d2ccac5e3d7d8f6487ec95b179d19e9b91e8ca24d0d9e6edab4b9c4",
-    "Size": 1536304886,
+    "Date": "2026-12-08",
+    "Sha256": "9d5d6766757c193c0eeced36f76120ce46fa315eed7217ffec825197e177bd4b",
+    "Size": 1632173487,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1.win.zip"
+    "URI": "https://download.jetbrains.com/rustrover/RustRover-2026.3.2.win.zip"
   }
 ]

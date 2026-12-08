@@ -1,20 +1,20 @@
 [
   {
-    "Version": "5.200.9810.35277",
+    "Version": "5.201.9838.33063",
     "Channel": "stable",
     "Architecture": "any",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.anycpu.web.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.anycpu.web.zip"
   },
   {
-    "Version": "5.200.9810.35277",
+    "Version": "5.201.9838.33063",
     "Channel": "stable",
     "Architecture": "arm64",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.arm64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.arm64.zip"
   },
   {
-    "Version": "5.200.9810.35277",
+    "Version": "5.201.9838.33063",
     "Channel": "stable",
     "Architecture": "x64",
-    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.x64.zip"
+    "URI": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.x64.zip"
   }
 ]

@@ -1,20 +1,20 @@
 [
   {
-    "Version": "12.40.0",
-    "Size": 217787360,
-    "Sha1": "E76009188981DF48C9AB9070B2DBC891F4ABCD7A",
-    "Date": "2026-12-07",
+    "Version": "12.40.1",
+    "Size": 217789920,
+    "Sha1": "917FBCA531203DBBCB1CAADBC197C206B894FB6F",
+    "Date": "2026-12-08",
     "Architecture": "arm64",
-    "Filename": "Postman v12.40.0 (arm64).exe",
-    "URI": "https://dl.pstmn.io/download/version/12.40.0/windowsarm64"
+    "Filename": "Postman v12.40.1 (arm64).exe",
+    "URI": "https://dl.pstmn.io/download/version/12.40.1/windowsarm64"
   },
   {
-    "Version": "12.40.0",
-    "Size": 220314592,
-    "Sha1": "12B65E1C52521251270066C1C475BFACC7637A5A",
-    "Date": "2026-12-07",
+    "Version": "12.40.1",
+    "Size": 220329952,
+    "Sha1": "24DC54382F7F48C0E2864A7990A6B19326907512",
+    "Date": "2026-12-08",
     "Architecture": "x64",
-    "Filename": "Postman v12.40.0 (x64).exe",
-    "URI": "https://dl.pstmn.io/download/version/12.40.0/windows64"
+    "Filename": "Postman v12.40.1 (x64).exe",
+    "URI": "https://dl.pstmn.io/download/version/12.40.1/windows64"
   }
 ]

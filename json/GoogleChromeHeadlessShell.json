@@ -1,19 +1,19 @@
 [
   {
-    "Version": "161.0.8207.0",
-    "Revision": "1764250",
+    "Version": "161.0.8209.0",
+    "Revision": "1765676",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8207.0/win64/chrome-headless-shell-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8209.0/win64/chrome-headless-shell-win64.zip"
   },
   {
-    "Version": "161.0.8207.0",
-    "Revision": "1764250",
+    "Version": "161.0.8209.0",
+    "Revision": "1765676",
     "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8207.0/win32/chrome-headless-shell-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8209.0/win32/chrome-headless-shell-win32.zip"
   },
   {
     "Version": "161.0.8198.0",
@@ -48,19 +48,19 @@
     "URI": "https://storage.googleapis.com/chrome-for-testing-public/160.0.8195.7/win32/chrome-headless-shell-win32.zip"
   },
   {
-    "Version": "158.0.8127.107",
-    "Revision": "1727472",
+    "Version": "159.0.8154.59",
+    "Revision": "1739869",
     "Channel": "Stable",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chrome-headless-shell-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chrome-headless-shell-win64.zip"
   },
   {
-    "Version": "158.0.8127.107",
-    "Revision": "1727472",
+    "Version": "159.0.8154.59",
+    "Revision": "1739869",
     "Channel": "Stable",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win32/chrome-headless-shell-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win32/chrome-headless-shell-win32.zip"
   }
 ]

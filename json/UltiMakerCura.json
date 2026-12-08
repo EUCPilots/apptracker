@@ -1,42 +1,42 @@
 [
   {
-    "Version": "5.14.0",
-    "Date": "2026-11-05",
-    "Size": 141706160,
-    "Sha256": "09b8c121fbef61fdc9b0148b62dc68e0d434715bbb6f463cb793d944f8cf41da",
+    "Version": "5.14.1",
+    "Date": "2026-12-07",
+    "Size": 141736328,
+    "Sha256": "945d0e490c43e242bd600408569c18045e37e46bc7f6befd85607d41bc19e461",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-ARM64.exe"
+    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-ARM64.exe"
   },
   {
-    "Version": "5.14.0",
-    "Date": "2026-11-05",
-    "Size": 175661824,
-    "Sha256": "d7dc8f59bb3d428d057d19ba0700eceabce1e0f3a78736572a47d06381db7753",
+    "Version": "5.14.1",
+    "Date": "2026-12-07",
+    "Size": 175670856,
+    "Sha256": "a81e9f821e798597922d451acff0e01ce8759141751893a3da2cfd6f135b9c66",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-X64.exe"
+    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-X64.exe"
   },
   {
-    "Version": "5.14.0",
-    "Date": "2026-11-05",
-    "Size": 161374208,
-    "Sha256": "14c660de420dd7a8ebd57216dba7a110649c686ae06398961e8a28a71c4d515f",
+    "Version": "5.14.1",
+    "Date": "2026-12-07",
+    "Size": 161402880,
+    "Sha256": "4b819379ffdaec76ec08d157c1d27ede991b1912978fc7d693f7e43da346b467",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-ARM64.msi"
+    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-ARM64.msi"
   },
   {
-    "Version": "5.14.0",
-    "Date": "2026-11-05",
-    "Size": 193908736,
-    "Sha256": "5e80c3590b1c706afce3fe8bcaf6d8b4fbfacd5bacfe5011a6ad994157866de8",
+    "Version": "5.14.1",
+    "Date": "2026-12-07",
+    "Size": 193929216,
+    "Sha256": "499fd8d5fafcbc20745cdc40202422e2a429093d4eeede49f7f1816ffa1437ce",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-win64-X64.msi"
+    "URI": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-win64-X64.msi"
   }
 ]
