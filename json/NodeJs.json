@@ -1,86 +1,86 @@
 [
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "arm64",
     "Type": "msi",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-arm64.msi"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-arm64.msi"
   },
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "x64",
     "Type": "msi",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi"
   },
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "x86",
     "Type": "msi",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x86.msi"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x86.msi"
   },
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "arm64",
     "Type": "zip",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-arm64.zip"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-arm64.zip"
   },
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "x64",
     "Type": "zip",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
   },
   {
-    "Version": "26.14.0",
+    "Version": "26.15.0",
     "Architecture": "x86",
     "Type": "zip",
     "Channel": "LTS",
-    "URI": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x86.zip"
+    "URI": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x86.zip"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "arm64",
     "Type": "msi",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-arm64.msi"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-arm64.msi"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "x64",
     "Type": "msi",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-x64.msi"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-x64.msi"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "x86",
     "Type": "msi",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-x86.msi"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-x86.msi"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "arm64",
     "Type": "zip",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-arm64.zip"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-arm64.zip"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "x64",
     "Type": "zip",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-x64.zip"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-x64.zip"
   },
   {
-    "Version": "27.0.0-alpha.0.2.0",
+    "Version": "27.0.0-alpha.0.3.0",
     "Architecture": "x86",
     "Type": "zip",
     "Channel": "Current",
-    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-x86.zip"
+    "URI": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-x86.zip"
   }
 ]

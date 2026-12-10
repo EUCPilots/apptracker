@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.7.41491.1255",
+    "Version": "2.7.41491.1257",
     "Date": "2021-09-16",
-    "Size": 18608128,
-    "Sha256": "38a2d179b88e3f0f6a03599fa54fbce5844063d685eaeeb2c3e25d41e7a7399d",
+    "Size": 18604032,
+    "Sha256": "c3cdd82d2433a3a7c440244fa08545228a284bb9a3e3fec29e670d23a67485b6",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Azure/WindowsVMAgent/releases/download/2.7.41491.1255AMD64%26ARM64/WindowsAzureVmAgent.arm64_2.7.41491.1255_2611121255.fre.msi"
+    "URI": "https://github.com/Azure/WindowsVMAgent/releases/download/2.7.41491.1257AMD64%26ARM64/WindowsAzureVmAgent.arm64_2.7.41491.1257_2612011257.fre.msi"
   },
   {
-    "Version": "2.7.41491.1255",
+    "Version": "2.7.41491.1257",
     "Date": "2021-09-16",
-    "Size": 17977344,
-    "Sha256": "87f66a3434fb3c815aa7d1aba464c12b7919311b85d0006178c55c432a802289",
+    "Size": 17973248,
+    "Sha256": "e7814d40a314423c1210277e3fd4d66112000383810f80f58dee3577cc755b4d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Azure/WindowsVMAgent/releases/download/2.7.41491.1255AMD64%26ARM64/WindowsAzureVmAgent.amd64_2.7.41491.1255_2611121255.fre.msi"
+    "URI": "https://github.com/Azure/WindowsVMAgent/releases/download/2.7.41491.1257AMD64%26ARM64/WindowsAzureVmAgent.amd64_2.7.41491.1257_2612011257.fre.msi"
   }
 ]

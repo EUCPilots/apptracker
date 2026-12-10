@@ -1,40 +1,40 @@
 [
   {
-    "Version": "13.1.2036.0",
-    "Size": 84113128,
-    "Sha256": "4bfc62613c4ab66ea78652cb852c1e10e5a5f1d107e7a27616e2649e2471ca6e",
+    "Version": "13.1.2047.0",
+    "Size": 91066600,
+    "Sha256": "ca2f97aae474323940fc6940c0fc82e3d8e2fb95073444647d2e1880057f4d36",
     "Architecture": "arm64",
     "Type": "exe",
     "URI": "https://download.eset.com/com/eset/apps/business/eea/windows/latest/eea_arm64.exe"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 84406504,
-    "Sha256": "69f293c01e9c2d8778e1045b8eaf8e177211725b6154c890305931d21c97e4ea",
+    "Version": "13.1.2047.0",
+    "Size": 91286760,
+    "Sha256": "68fdb23897e536b92f2dc86c1c111d4974aea0d9951a9fc3451dbb99ddff3b9e",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://download.eset.com/com/eset/apps/business/eea/windows/latest/eea_nt64.exe"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 100823784,
-    "Sha256": "ef71d69e9cd733728f07844fd0737b26587a4eeebe5418e1a98130adb5613934",
+    "Version": "13.1.2047.0",
+    "Size": 107704544,
+    "Sha256": "513e96f15317ad066a4e5a013c2c92fa508fb304c5a044aeb8fea96f08104ae8",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://download.eset.com/com/eset/apps/business/eea/windows/latest/avremover_eea_nt64.exe"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 72552448,
-    "Sha256": "47564ab2f880376a7ac5ba91bc0d0679cc0ecd312cb8cb10d7cf7f7391e91366",
+    "Version": "13.1.2047.0",
+    "Size": 78712832,
+    "Sha256": "f0bb81183218f41ce55a747d82d294a71841a7bb87cb8dac68e5a2e54b3bdf0f",
     "Architecture": "arm64",
     "Type": "msi",
     "URI": "https://download.eset.com/com/eset/apps/business/eea/windows/latest/eea_arm64.msi"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 72957952,
-    "Sha256": "22bd30464f961d83ca342f82f76bc826b0c12aaa9dc2c2bb8f7f57399516d3ab",
+    "Version": "13.1.2047.0",
+    "Size": 79048704,
+    "Sha256": "6c209eb2f3c383cc5047241c9f5034c32f69302092210740a6a6067dbe0fb6f3",
     "Architecture": "x64",
     "Type": "msi",
     "URI": "https://download.eset.com/com/eset/apps/business/eea/windows/latest/eea_nt64.msi"

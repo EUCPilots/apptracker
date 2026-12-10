@@ -1,30 +1,30 @@
 [
   {
-    "Version": "2.7.0",
-    "Date": "2026-12-08",
+    "Version": "2.7.2",
+    "Date": "2026-12-10",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.microsoft.com/download/3fed4c2e-aaba-42a4-ba38-90a62e99b9a2/WindowsAppRuntimeInstall-arm64.exe"
+    "URI": "https://download.microsoft.com/download/1202109d-65d2-4f55-82f3-d69ef20a8388/WindowsAppRuntimeInstall-arm64.exe"
   },
   {
-    "Version": "2.7.0",
-    "Date": "2026-12-08",
+    "Version": "2.7.2",
+    "Date": "2026-12-10",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://download.microsoft.com/download/b79f2091-5e42-4955-91b2-44d1b3f2f845/WindowsAppRuntimeInstall-x64.exe"
+    "URI": "https://download.microsoft.com/download/5ac018bb-e41f-46bc-a070-1d2b1672caf6/WindowsAppRuntimeInstall-x64.exe"
   },
   {
-    "Version": "2.7.0",
-    "Date": "2026-12-08",
+    "Version": "2.7.2",
+    "Date": "2026-12-10",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.microsoft.com/download/cb7bc847-fb0e-4831-a904-16ac769bddb5/WindowsAppRuntimeInstall-x86.exe"
+    "URI": "https://download.microsoft.com/download/bd74e118-2584-4bad-b079-550a73f7acbd/WindowsAppRuntimeInstall-x86.exe"
   },
   {
-    "Version": "2.7.0",
-    "Date": "2026-12-08",
+    "Version": "2.7.2",
+    "Date": "2026-12-10",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.microsoft.com/download/dac14e94-3f7e-4c06-848e-f2996e1eac5a/Microsoft.WindowsAppRuntime.Redist.2.7.0.zip"
+    "URI": "https://download.microsoft.com/download/15692b17-7adb-456f-9d6a-c371aebcef34/Microsoft.WindowsAppRuntime.Redist.2.7.2.zip"
   }
 ]

@@ -1,42 +1,42 @@
 [
   {
-    "Version": "2.4.1",
-    "Date": "2025-11-14",
-    "Size": 3395584,
-    "Sha256": "d1a1d19d046311f78f048d1b70aba82b1e4b671741a0c86123265a4b03368250",
+    "Version": "2.5.0",
+    "Date": "2026-12-09",
+    "Size": 2531328,
+    "Sha256": "537b0ca0512591df53eb23441f465f5f71a406caf836c13b42cf7d49fe8d33e3",
     "Architecture": "x64",
     "InstallerType": "Admin",
     "Type": "msi",
-    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.4.1/MakeMeAdmin-2.4.1-x64-da.msi"
+    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.5.0/Make-Me-Admin-2.5.0-x64-da.msi"
   },
   {
-    "Version": "2.4.1",
-    "Date": "2025-11-14",
-    "Size": 3395584,
-    "Sha256": "d525b9bc5cf54add14bb25667180924e3a0098cd087f2d8be14053887666669c",
+    "Version": "2.5.0",
+    "Date": "2026-12-09",
+    "Size": 2531328,
+    "Sha256": "6d0c8b98a7032c8998b8943612c23aaa8ef90ba89f4094a6532891e5b926a6be",
     "Architecture": "x64",
     "InstallerType": "Admin",
     "Type": "msi",
-    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.4.1/MakeMeAdmin-2.4.1-x64-de.msi"
+    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.5.0/Make-Me-Admin-2.5.0-x64-de.msi"
   },
   {
-    "Version": "2.4.1",
-    "Date": "2025-11-14",
-    "Size": 3395584,
-    "Sha256": "851a52a62ff0cc7c780bc63a8d1a7df2d2572cd9a74d038edb9d9c278649e82d",
+    "Version": "2.5.0",
+    "Date": "2026-12-09",
+    "Size": 2531328,
+    "Sha256": "527b64e16d3e48af0e662b0e3553519be3ab2f37f5cc1fe6f033a598c781f43c",
     "Architecture": "x64",
     "InstallerType": "Admin",
     "Type": "msi",
-    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.4.1/MakeMeAdmin-2.4.1-x64-en-us.msi"
+    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.5.0/Make-Me-Admin-2.5.0-x64-en-us.msi"
   },
   {
-    "Version": "2.4.1",
-    "Date": "2025-11-14",
-    "Size": 3395584,
-    "Sha256": "962d7e07cd1937a0e9b69728cd66b63f76a8d60556bf14ea99850ad554c7ae4e",
+    "Version": "2.5.0",
+    "Date": "2026-12-09",
+    "Size": 2531328,
+    "Sha256": "c4f0e8f218187ace04f2d73733a2f8d94d69d85bfe6199b50f94815dd9dbd41e",
     "Architecture": "x64",
     "InstallerType": "Admin",
     "Type": "msi",
-    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.4.1/MakeMeAdmin-2.4.1-x64-fr.msi"
+    "URI": "https://github.com/pseymour/MakeMeAdmin/releases/download/v2.5.0/Make-Me-Admin-2.5.0-x64-fr.msi"
   }
 ]

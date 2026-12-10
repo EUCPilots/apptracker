@@ -1,52 +1,52 @@
 [
   {
-    "Version": "1.5.4",
-    "Date": "2026-12-05",
-    "Size": 24356888,
-    "Sha256": "109842699ccaf178cacffd6bf33f215e0e6d37fa2f14c708083bef70fe7d7d7a",
+    "Version": "1.5.5",
+    "Date": "2026-12-08",
+    "Size": 24368152,
+    "Sha256": "3fd8478ef23f6f017ebdd96cb1f3914f63c3330b5ea608f0f8649b64f0568166",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.exe"
+    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"
   },
   {
-    "Version": "1.5.4",
-    "Date": "2026-12-05",
-    "Size": 26376216,
-    "Sha256": "9661a978cf138453dfffd6db3140fd5a8775a66c98bc676d247db576388673e0",
+    "Version": "1.5.5",
+    "Date": "2026-12-08",
+    "Size": 26389016,
+    "Sha256": "24102101febd3cecd44a31b015c36221bb21bd5369a580435252b43353888cd9",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.exe"
+    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
   },
   {
-    "Version": "1.5.4",
-    "Date": "2026-12-05",
-    "Size": 13764120,
-    "Sha256": "5601b408dc8a9daedcd576cab65ba824c9ae1d4835d38143827a7b3a1e6b5de1",
+    "Version": "1.5.5",
+    "Date": "2026-12-08",
+    "Size": 13773848,
+    "Sha256": "dca7952826f226cded9840240f47064acfa851dcfaadfb7d34db6cc46617b1d2",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86-sciter.exe"
+    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe"
   },
   {
-    "Version": "1.5.4",
-    "Date": "2026-12-05",
-    "Size": 24965120,
-    "Sha256": "284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c",
+    "Version": "1.5.5",
+    "Date": "2026-12-08",
+    "Size": 24977408,
+    "Sha256": "4c1484e1903835b13b853a111e0ac7d7a60965d2f5a658c5115d8270f18017c8",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.msi"
+    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi"
   },
   {
-    "Version": "1.5.4",
-    "Date": "2026-12-05",
-    "Size": 26836992,
-    "Sha256": "ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd",
+    "Version": "1.5.5",
+    "Date": "2026-12-08",
+    "Size": 26865664,
+    "Sha256": "ce62a2b8a9071c295eb7a8661854005caeca502a27d99fee377ebc5e775efa8b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi"
+    "URI": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi"
   }
 ]

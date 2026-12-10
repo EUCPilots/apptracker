@@ -1,40 +1,40 @@
 [
   {
-    "Version": "13.1.2036.0",
-    "Size": 84637408,
-    "Sha256": "2173f34c707cae439132c5dc0e4fba811bc014b8bb3192f8bb8ea3e4fd399ed3",
+    "Version": "13.1.2047.0",
+    "Size": 91623648,
+    "Sha256": "86c86644ac1a1438a0313ff9145e335d39fba3d7530971b7aed9419df0df4818",
     "Architecture": "arm64",
     "Type": "exe",
     "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/ees_arm64.exe"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 84934880,
-    "Sha256": "9d03f97aa1d94d288437ed15ce5176b3f099849e1fff26a66d5f9c1c1c3a542e",
-    "Architecture": "x64",
-    "Type": "exe",
-    "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/ees_nt64.exe"
-  },
-  {
-    "Version": "13.1.2036.0",
-    "Size": 101352160,
-    "Sha256": "6c7359445fdf989346a465e2e2cf904f926ac13ec3962547d001d9e26edfa225",
+    "Version": "13.1.2047.0",
+    "Size": 108282080,
+    "Sha256": "03bf171993f10b3945cbc4d6706ddf1207a6a0a9e0957db620416e2e710bf8a6",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/avremover_ees_nt64.exe"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 73076736,
-    "Sha256": "93b6a723bc527db2f0324b7a8cdf2c30ac71a1a0abe008803073001b02d73523",
+    "Version": "13.1.2047.0",
+    "Size": 91864296,
+    "Sha256": "c14193c5df17d9c80162769f2532c2714067445cb9e1b2ff3e7d3b7cfe1bde3e",
+    "Architecture": "x64",
+    "Type": "exe",
+    "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/ees_nt64.exe"
+  },
+  {
+    "Version": "13.1.2047.0",
+    "Size": 79269888,
+    "Sha256": "51416c12b38f0c708f1a328281c7fb2a3e4903045bcfb9ed28f3cf92a7ae2ee9",
     "Architecture": "arm64",
     "Type": "msi",
     "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/ees_arm64.msi"
   },
   {
-    "Version": "13.1.2036.0",
-    "Size": 73486336,
-    "Sha256": "c2e98d7efea5ba8ec04e6be026657a15eb2c9371d3132b6697100ee4cf8206db",
+    "Version": "13.1.2047.0",
+    "Size": 79626240,
+    "Sha256": "7dfb2380c9904a82b276fd52413f4de577b9c47f71a1db9c3007a2f369ec8f21",
     "Architecture": "x64",
     "Type": "msi",
     "URI": "https://download.eset.com/com/eset/apps/business/ees/windows/latest/ees_nt64.msi"

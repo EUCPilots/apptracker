@@ -1,32 +1,32 @@
 [
   {
-    "Version": "2026.11.6",
-    "Date": "2026-11-13",
-    "Size": 139214448,
-    "Sha256": "96f21d01313e6bbebff8bdbea1ddff7b868731d9765d5d844d0b6f1d40fe3b56",
+    "Version": "2026.12.1",
+    "Date": "2026-12-09",
+    "Size": 138801664,
+    "Sha256": "bd172f4ed3cc9398576755d784dc746ea71d0d41d827758b28545bf7a91dc2cd",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.11.6/Appium-Inspector-2026.11.6-win-arm64.exe"
+    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.12.1/Appium-Inspector-2026.12.1-win-arm64.exe"
   },
   {
-    "Version": "2026.11.6",
-    "Date": "2026-11-13",
-    "Size": 145108792,
-    "Sha256": "225aa4131fdcaf54e732cb2568b0edf6264dcdf3a9444eb46be69d45dee8d297",
+    "Version": "2026.12.1",
+    "Date": "2026-12-09",
+    "Size": 144773224,
+    "Sha256": "80576d0ecb5bcea698bb8334fa84ea3f93f8aae4e120ebc27c23cbc071cb189c",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.11.6/Appium-Inspector-2026.11.6-win-x64.exe"
+    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.12.1/Appium-Inspector-2026.12.1-win-x64.exe"
   },
   {
-    "Version": "2026.11.6",
-    "Date": "2026-11-13",
-    "Size": 283664328,
-    "Sha256": "4acb2d0f3040a52c0a91db80876580bd9f16e302a01c041381337be78532db08",
+    "Version": "2026.12.1",
+    "Date": "2026-12-09",
+    "Size": 282915920,
+    "Sha256": "bfac4fde1944be183f693928a9b17b519472c8173b7abecee9368330ef2c8a50",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.11.6/Appium-Inspector-2026.11.6-win.exe"
+    "URI": "https://github.com/appium/appium-inspector/releases/download/v2026.12.1/Appium-Inspector-2026.12.1-win.exe"
   }
 ]

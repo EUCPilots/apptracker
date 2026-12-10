@@ -1,62 +1,62 @@
 [
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 66162688,
-    "Sha256": "2e76abbd2949974c1223d8001ac2aa299c39dd46da0ace000b06ee9ac93dc6b8",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 66215936,
+    "Sha256": "90bbf8a3ba019eca8ca2b7edb2ea3a866b2913f886aff0cf26550d6067641ea4",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGREP.5.0.80.ARM64.msi"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGREP.5.1.15.ARM64.msi"
   },
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 72421376,
-    "Sha256": "4e4010229a21538d816c36b1a67c5e04071ee872d7ba4e3312a283b16bab286f",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 72470528,
+    "Sha256": "980b17d5bcea2dfb045325116daac7df832d23187c4b9b24073b4742a5c132f6",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGREP.5.0.80.x64.msi"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGREP.5.1.15.x64.msi"
   },
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 67616768,
-    "Sha256": "dab68d91efec2dbf42fa46fb7b4c96cbfc5e4e8cbea2719e135c62627e13a279",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 67678208,
+    "Sha256": "4f24e4b5e84dab022e85aa4ec20d421bb0207e1bb48414ea2d94209c81236a53",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGREP.5.0.80.x86.msi"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGREP.5.1.15.x86.msi"
   },
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 78939001,
-    "Sha256": "d858cdbb054a07be454c65c8e50d36cf99a4c2c81275901530ab878cef18a67b",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 79028447,
+    "Sha256": "6907cabd89a22652b542e2a269063535e733f7b2b57e3536c19dc9bb0968c4a1",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGrep.5.0.80.0.ARM64.zip"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGrep.5.1.15.0.ARM64.zip"
   },
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 84770349,
-    "Sha256": "81a962b7815a1b8091a4a4f7e4ad976fcb579b41c4f3a18fe9c022cfc831ae7e",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 84866753,
+    "Sha256": "cf786eabfdd5c20911badb932b843a56ab5817c97705ffdadb72ed7d8384fa7c",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGrep.5.0.80.0.x64.zip"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGrep.5.1.15.0.x64.zip"
   },
   {
-    "Version": "5.0.80.0",
-    "Date": "2026-11-10",
-    "Size": 78818950,
-    "Sha256": "177acbb5f8cff48b66ee998f122fa199a70880867450da66beaba7bcb1e7e2ac",
+    "Version": "5.1.15.0",
+    "Date": "2026-12-08",
+    "Size": 78912215,
+    "Sha256": "13a8b50fd68609f72199b40b2c474a5712912bb34590df341e7dd4724439f927",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.0.80.0/dnGrep.5.0.80.0.x86.zip"
+    "URI": "https://github.com/dnGrep/dnGrep/releases/download/v5.1.15.0/dnGrep.5.1.15.0.x86.zip"
   }
 ]

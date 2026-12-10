@@ -1,12 +1,12 @@
 [
   {
-    "Version": "1.29.380",
-    "Date": "2026-08-17",
-    "Size": 217276577,
-    "Sha256": "65dea9c01ce08ee7b763366b27c0e651f97db857c11ca9b9c301826c10092f2e",
+    "Version": "1.30.320",
+    "Date": "2026-12-03",
+    "Size": 219133260,
+    "Sha256": "b2e5161a4e767b18965712a709ddb1b9c01e277a315deb0e125637fa2e627a3c",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msixbundle",
-    "URI": "https://github.com/microsoft/winget-cli/releases/download/v1.29.380/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle"
+    "URI": "https://github.com/microsoft/winget-cli/releases/download/v1.30.320/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle"
   }
 ]

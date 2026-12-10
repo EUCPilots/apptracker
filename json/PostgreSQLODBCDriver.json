@@ -1,42 +1,42 @@
 [
   {
-    "Version": "18_00_0008",
-    "Date": "2026-11-29",
-    "Size": 8687766,
-    "Sha256": "a77c4e048c5b62dd41bcbaa8c766661eb486855b832f0ec1c8cd8dc078b370a9",
+    "Version": "18_00_0009",
+    "Date": "2026-12-09",
+    "Size": 8776702,
+    "Sha256": "ba0730ff692b3772523cdbddf195ac36a0dc92dd56b010e4738397dfab1a938a",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0008/psqlodbc-setup.exe"
+    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0009/psqlodbc-setup.exe"
   },
   {
-    "Version": "18_00_0008",
-    "Date": "2026-11-29",
-    "Size": 4374528,
-    "Sha256": "396cd2d345c312fb8ba70901912f19c99672228a2b07f1f060835116ed378f70",
+    "Version": "18_00_0009",
+    "Date": "2026-12-09",
+    "Size": 4407296,
+    "Sha256": "bb47c01c164a1d15da20e8791785b69eb5523b8fca875379c72d7408c57ac576",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0008/psqlodbc_arm64.msi"
+    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0009/psqlodbc_arm64.msi"
   },
   {
-    "Version": "18_00_0008",
-    "Date": "2026-11-29",
-    "Size": 4644864,
-    "Sha256": "daa308b39a7e413972b6fa3a7daf56a602ea554745b95a4d7edce786113e21b8",
+    "Version": "18_00_0009",
+    "Date": "2026-12-09",
+    "Size": 4702208,
+    "Sha256": "ff2154db9341ba7f9eacf7dd2818a6ece03594c0e5dc1b66693b37f685e05597",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0008/psqlodbc_x64.msi"
+    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0009/psqlodbc_x64.msi"
   },
   {
-    "Version": "18_00_0008",
-    "Date": "2026-11-29",
-    "Size": 4116480,
-    "Sha256": "527f7bdfb044533d6dad962b90c7eedf219f4a18fd872b60ef9df115869fbeaf",
+    "Version": "18_00_0009",
+    "Date": "2026-12-09",
+    "Size": 4149248,
+    "Sha256": "61872d642d3bf7e7b42c87e4d3dcbb1a3928716cfe82079c39a271098652d22b",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0008/psqlodbc_x86.msi"
+    "URI": "https://github.com/postgresql-interfaces/psqlodbc/releases/download/REL-18_00_0009/psqlodbc_x86.msi"
   }
 ]

@@ -1,22 +1,22 @@
 [
   {
-    "Version": "26.09.5",
-    "Date": "2026-12-01",
-    "Size": 168230912,
-    "Sha256": "dd2c508abb6383be06030df1379e8234d8ea3371d2b5c2311cca2f675c14d19c",
+    "Version": "26.11",
+    "Date": "2026-12-09",
+    "Size": 168800256,
+    "Sha256": "c4c3b75843dde82ed6415a2ae4185e9770ed3151e4e9945aac993e8a1212fbea",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-arm64.msi"
+    "URI": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-arm64.msi"
   },
   {
-    "Version": "26.09.5",
-    "Date": "2026-12-01",
-    "Size": 201641984,
-    "Sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a",
+    "Version": "26.11",
+    "Date": "2026-12-09",
+    "Size": 202170368,
+    "Sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi"
+    "URI": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi"
   }
 ]
