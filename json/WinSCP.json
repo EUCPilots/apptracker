@@ -1,20 +1,20 @@
 [
   {
-    "Version": "6.7.1",
-    "Size": "13176776",
-    "Md5": "44a18a7fe1c3f456fc6dc30ee3e09a5e",
+    "Version": "6.7.2",
+    "Size": "13186936",
+    "Md5": "26fa01939c1600400dd779682c268ea1",
     "Architecture": "x86",
     "Type": "exe",
-    "FileName": "WinSCP-6.7.1-Setup.exe",
-    "URI": "http://ixpeering.dl.sourceforge.net/project/winscp/WinSCP/6.7.1/WinSCP-6.7.1-Setup.exe?viasf=1"
+    "FileName": "WinSCP-6.7.2-Setup.exe",
+    "URI": "http://ixpeering.dl.sourceforge.net/project/winscp/WinSCP/6.7.2/WinSCP-6.7.2-Setup.exe?viasf=1"
   },
   {
-    "Version": "6.7.1",
-    "Size": "26120192",
-    "Md5": "1765e43bb477a278178734acdf6177f9",
+    "Version": "6.7.2",
+    "Size": "26132480",
+    "Md5": "bdf2d41926b5f02468442b8fd4374bcf",
     "Architecture": "x86",
     "Type": "msi",
-    "FileName": "WinSCP-6.7.1.msi",
-    "URI": "http://ixpeering.dl.sourceforge.net/project/winscp/WinSCP/6.7.1/WinSCP-6.7.1.msi?viasf=1"
+    "FileName": "WinSCP-6.7.2.msi",
+    "URI": "http://ixpeering.dl.sourceforge.net/project/winscp/WinSCP/6.7.2/WinSCP-6.7.2.msi?viasf=1"
   }
 ]

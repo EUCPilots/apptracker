@@ -4,32 +4,32 @@
     "Platform": "win32-arm64",
     "Channel": "Insider",
     "Architecture": "arm64",
-    "Sha256": "f3143e32fefbd45cccd3a652d6eb1c5cb91df7b3823ae403527ba555d3915497",
-    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCodeSetup-arm64-1.151.0-insider.exe"
+    "Sha256": "d2aff35e4962e58f417e4302d6efd501d588e1da9d7d919fb10ce93e059c7410",
+    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCodeSetup-arm64-1.151.0-insider.exe"
   },
   {
     "Version": "1.151.0",
     "Platform": "win32-arm64-user",
     "Channel": "Insider",
     "Architecture": "arm64",
-    "Sha256": "fa779fb129b1bcfef8c3638878c535a402e470aee716593006cdf22056c1a25e",
-    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCodeUserSetup-arm64-1.151.0-insider.exe"
+    "Sha256": "50fdb79f3ba541ae7959a48488b97a538123e6cba331e82d3fed8c6b4715f94a",
+    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCodeUserSetup-arm64-1.151.0-insider.exe"
   },
   {
     "Version": "1.151.0",
     "Platform": "win32-x64",
     "Channel": "Insider",
     "Architecture": "x64",
-    "Sha256": "6d7fd73cb0823b449df74e9b890fd27ca0be66802dc789b6ada1d3fa0d957b18",
-    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCodeSetup-x64-1.151.0-insider.exe"
+    "Sha256": "4230dc5d2357ba3ebf86c9527ada8af1a2dee8a61d2518fb6ffd0c4f698e61e6",
+    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCodeSetup-x64-1.151.0-insider.exe"
   },
   {
     "Version": "1.151.0",
     "Platform": "win32-x64-user",
     "Channel": "Insider",
     "Architecture": "x64",
-    "Sha256": "d7544bd9dc3fa1ce4b61b2f8d50412fb2cf6cd85d09b92e134bc2c637e00828a",
-    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCodeUserSetup-x64-1.151.0-insider.exe"
+    "Sha256": "491a8d41d9be9896225e95157a11d009bfd394512fb58003c38de8ed0c5d7bd4",
+    "URI": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCodeUserSetup-x64-1.151.0-insider.exe"
   },
   {
     "Version": "1.150.0",

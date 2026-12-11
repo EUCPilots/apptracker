@@ -1,29 +1,29 @@
 [
   {
-    "Version": "2.153.0",
-    "Date": "2026-12-04",
-    "Size": 158635632,
-    "Sha512": "LjbuujiaiIkvhEcpMsEthn55HVPSHgYWxHU/jcMD4DYum6EiL4iVfwcwOSpYs0M0mPEHASRo1JljhTsuYVYMDQ==",
+    "Version": "2.154.0",
+    "Date": "2026-12-10",
+    "Size": 158604928,
+    "Sha512": "fuTiM37JmCG3sbITKAg11Vdbb7iRyJWHLuLfyvR1qgRPQSSYq7h2xYAf6s+ecu0dPApLYlC75zoeb9aS2kdtPQ==",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-arm64.exe"
+    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0-arm64.exe"
   },
   {
-    "Version": "2.153.0",
-    "Date": "2026-12-04",
-    "Size": 163601232,
-    "Sha512": "JvxfdW/vDdC30LCbDn53dlMsNm/PvIYwLGNpSAQD04TxjmDsYAJguRXYUeVDQrbR1PyGmW/siwYVYFUqk12Zfg==",
+    "Version": "2.154.0",
+    "Date": "2026-12-10",
+    "Size": 163570640,
+    "Sha512": "jOV3MjF10ExI30gQlTqmP4aDlkya+jEpG1zOokNRHL6ccKq5dSVT8G2UNO38usz/7y+Cz+6QoO/nXeGASyf3IA==",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-x64.exe"
+    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0-x64.exe"
   },
   {
-    "Version": "2.153.0",
-    "Date": "2026-12-04",
-    "Size": 321655192,
-    "Sha512": "J0OGMI6CcKdSOgtOxthM8c59IMPXmrOODuqGHb5Oe1g/7g8ONGg7S7gJOJ7G4ajyU8NPAmvi2sSBLecwGi9T4g==",
+    "Version": "2.154.0",
+    "Date": "2026-12-10",
+    "Size": 321593840,
+    "Sha512": "eYeF20FEvp3lYpWyeRIstp3qOWIk7UpkaM1uoKV1ZUQwHwgH6fFJWoPCOJZPLUf3TT8lHvotFNXGh/CbBJlr/A==",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0.exe"
+    "URI": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0.exe"
   }
 ]

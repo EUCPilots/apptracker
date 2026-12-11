@@ -1,7 +1,7 @@
 [
   {
-    "Version": "161.0.8211.0",
-    "StartDate": "2026-12-09",
+    "Version": "161.0.8213.0",
+    "StartDate": "2026-12-10",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "exe",
@@ -22,54 +22,6 @@
     "Architecture": "x86",
     "Type": "msi",
     "URI": "https://dl.google.com/dl/chrome/install/dev/googlechromedevstandaloneenterprise.msi"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "arm64",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise_arm64.msi"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "x64",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise64.msi"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "x86",
-    "Type": "msi",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise.msi"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "arm64",
-    "Type": "zip",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle_arm64.zip"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "x64",
-    "Type": "zip",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle64.zip"
-  },
-  {
-    "Version": "160.0.8195.20",
-    "StartDate": "2026-12-09",
-    "Channel": "Extended",
-    "Architecture": "x86",
-    "Type": "zip",
-    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle.zip"
   },
   {
     "Version": "160.0.8195.19",
@@ -142,5 +94,53 @@
     "Architecture": "x86",
     "Type": "zip",
     "URI": "https://dl.google.com/dl/chrome/install/googlechromeenterprisebundle.zip"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "arm64",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise_arm64.msi"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise64.msi"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "x86",
+    "Type": "msi",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromestandaloneenterprise.msi"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "arm64",
+    "Type": "zip",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle_arm64.zip"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "x64",
+    "Type": "zip",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle64.zip"
+  },
+  {
+    "Version": "156.0.8078.149",
+    "StartDate": "2026-12-10",
+    "Channel": "Extended",
+    "Architecture": "x86",
+    "Type": "zip",
+    "URI": "https://dl.google.com/dl/chrome/install/extended/googlechromeenterprisebundle.zip"
   }
 ]
