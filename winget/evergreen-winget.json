@@ -7455,8 +7455,7 @@
           "name": "XmlNotepad",
           "publisher": "Chris Lovett",
           "architectures": [
-            "neutral",
-            "x86"
+            "neutral"
           ]
         }
       ],
@@ -9823,11 +9822,15 @@
           "name": "Another Redis Desktop Manager",
           "publisher": "Another",
           "architectures": [
+            "arm64",
             "x64"
           ]
         }
       ],
       "wingetByArchitecture": {
+        "arm64": [
+          "qishibo.AnotherRedisDesktopManager"
+        ],
         "x64": [
           "qishibo.AnotherRedisDesktopManager"
         ]

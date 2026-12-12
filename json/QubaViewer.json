@@ -1,12 +1,22 @@
 [
   {
-    "Version": "2.0.0",
-    "Date": "2026-07-16",
-    "Size": 305622528,
-    "Sha256": "a1b4c18776dbc5b45ed6015fa38722b588a8e3a5b111000788b5984ee2232d1e",
+    "Version": "2.1.0",
+    "Date": "2026-12-11",
+    "Size": 306180096,
+    "Sha256": "1513c94aac667daf92cbe64ee51ccfbd4015903147ce3dc1750cff7fd013fac4",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-windows-x64.exe"
+    "URI": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.exe"
+  },
+  {
+    "Version": "2.1.0",
+    "Date": "2026-12-11",
+    "Size": 305541690,
+    "Sha256": "f58d2ba7956f53ba57033b915261487ae071548c8f2ad046a26bbb0e68899600",
+    "Architecture": "x64",
+    "InstallerType": "Default",
+    "Type": "msi",
+    "URI": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.msi"
   }
 ]

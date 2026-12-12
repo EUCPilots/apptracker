@@ -1,23 +1,23 @@
 [
   {
-    "Version": "161.0.8213.0",
-    "StartDate": "2026-12-10",
+    "Version": "161.0.8215.0",
+    "StartDate": "2026-12-11",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "exe",
     "URI": "https://dl.google.com/update2/installers/chromesetup.exe"
   },
   {
-    "Version": "161.0.8198.0",
-    "StartDate": "2026-12-04",
+    "Version": "161.0.8212.0",
+    "StartDate": "2026-12-11",
     "Channel": "Dev",
     "Architecture": "x64",
     "Type": "msi",
     "URI": "https://dl.google.com/dl/chrome/install/dev/googlechromedevstandaloneenterprise64.msi"
   },
   {
-    "Version": "161.0.8198.0",
-    "StartDate": "2026-12-04",
+    "Version": "161.0.8212.0",
+    "StartDate": "2026-12-11",
     "Channel": "Dev",
     "Architecture": "x86",
     "Type": "msi",

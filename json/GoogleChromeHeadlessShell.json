@@ -1,35 +1,35 @@
 [
   {
-    "Version": "161.0.8213.0",
-    "Revision": "1768358",
+    "Version": "161.0.8215.0",
+    "Revision": "1769753",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8213.0/win64/chrome-headless-shell-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8215.0/win64/chrome-headless-shell-win64.zip"
   },
   {
-    "Version": "161.0.8213.0",
-    "Revision": "1768358",
+    "Version": "161.0.8215.0",
+    "Revision": "1769753",
     "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8213.0/win32/chrome-headless-shell-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8215.0/win32/chrome-headless-shell-win32.zip"
   },
   {
-    "Version": "161.0.8198.0",
-    "Revision": "1760933",
+    "Version": "161.0.8212.0",
+    "Revision": "1767837",
     "Channel": "Dev",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8198.0/win64/chrome-headless-shell-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8212.0/win64/chrome-headless-shell-win64.zip"
   },
   {
-    "Version": "161.0.8198.0",
-    "Revision": "1760933",
+    "Version": "161.0.8212.0",
+    "Revision": "1767837",
     "Channel": "Dev",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8198.0/win32/chrome-headless-shell-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8212.0/win32/chrome-headless-shell-win32.zip"
   },
   {
     "Version": "160.0.8195.19",
