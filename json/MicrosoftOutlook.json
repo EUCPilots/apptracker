@@ -1,29 +1,29 @@
 [
   {
-    "Version": "1.2026.1026.100",
-    "Date": "2026-10-26",
-    "Size": 33659267,
+    "Version": "1.2026.1201.200",
+    "Date": "2026-12-02",
+    "Size": 34101648,
     "Language": "Neutral",
     "Architecture": "arm64",
     "Type": "msix",
-    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1026.100/Microsoft.OutlookForWindows_arm64.msix"
+    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1201.200/Microsoft.OutlookForWindows_arm64.msix"
   },
   {
-    "Version": "1.2026.1026.100",
-    "Date": "2026-10-26",
-    "Size": 34135590,
+    "Version": "1.2026.1201.200",
+    "Date": "2026-12-02",
+    "Size": 34549892,
     "Language": "Neutral",
     "Architecture": "x64",
     "Type": "msix",
-    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1026.100/Microsoft.OutlookForWindows_x64.msix"
+    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1201.200/Microsoft.OutlookForWindows_x64.msix"
   },
   {
-    "Version": "1.2026.1026.100",
-    "Date": "2026-10-26",
-    "Size": 23611497,
+    "Version": "1.2026.1201.200",
+    "Date": "2026-12-02",
+    "Size": 23976406,
     "Language": "Neutral",
     "Architecture": "x86",
     "Type": "msix",
-    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1026.100/Microsoft.OutlookForWindows_x86.msix"
+    "URI": "https://res.cdn.office.net/nativehost/5mttl/installer/v2/1.2026.1201.200/Microsoft.OutlookForWindows_x86.msix"
   }
 ]

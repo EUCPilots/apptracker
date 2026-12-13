@@ -1,32 +1,32 @@
 [
   {
-    "Version": "1.19.0",
-    "Date": "2026-11-23",
-    "Size": 8369376,
-    "Sha256": "c81534f72f08aa3fafa23438aa62e92ebbbfdd1fde2c7e0956b18f3f80cd8390",
+    "Version": "1.19.1",
+    "Date": "2026-12-11",
+    "Size": 8377568,
+    "Sha256": "0ef78ddae4d5e10f135a04110791c1dca9ed600f1f09b91f800f05ca13bf7ca3",
     "Architecture": "arm",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-CLI-1.19.0-windows-arm-64.exe"
+    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe"
   },
   {
-    "Version": "1.19.0",
-    "Date": "2026-11-23",
-    "Size": 19907936,
-    "Sha256": "0df76352124634c8d998867b813cb5ae96613f4a3b6e52d8d3e497dba63c01e0",
+    "Version": "1.19.1",
+    "Date": "2026-12-11",
+    "Size": 19942288,
+    "Sha256": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe"
+    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe"
   },
   {
-    "Version": "1.19.0",
-    "Date": "2026-11-23",
-    "Size": 9788648,
-    "Sha256": "000b0ad5430fcaacd9ff1b4667c07ddf03a5690c41c7a6062a1ec191e42390cb",
+    "Version": "1.19.1",
+    "Date": "2026-12-11",
+    "Size": 9809640,
+    "Sha256": "c71f51513174a3063fc29ad442b644816636131ac00ab0adb85beae131994c45",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-CLI-1.19.0-windows-x86-64.exe"
+    "URI": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe"
   }
 ]

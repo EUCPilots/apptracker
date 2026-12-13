@@ -1,32 +1,32 @@
 [
   {
-    "Version": "10.6.1",
-    "Date": "2026-12-09",
-    "Size": 5577974,
-    "Sha256": "80a838db5b6e03b3a664d155e3d55ca499833fa97afd8db5ea34f7fa8fb9421d",
+    "Version": "10.6.2",
+    "Date": "2026-12-12",
+    "Size": 5579013,
+    "Sha256": "f02fd7a5109b0cdc3f3cc9631f0447f056e142378ea8f106c3cd9489392a1293",
     "Architecture": "x86",
     "InstallerType": "Debug",
     "Type": "vsix",
-    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.1/MarkMpn.Sql4Cds.DebugVisualizer.DebuggerSide.vsix"
+    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.2/MarkMpn.Sql4Cds.DebugVisualizer.DebuggerSide.vsix"
   },
   {
-    "Version": "10.6.1",
-    "Date": "2026-12-09",
-    "Size": 9475441,
-    "Sha256": "f7676aef54324ae8734026fbf7d4251d713ac456b53ab4f1e0e29281f3803dc6",
+    "Version": "10.6.2",
+    "Date": "2026-12-12",
+    "Size": 9476297,
+    "Sha256": "11c939c1b53e19fc7c310782e361f25f039b7def3ef94134b6e15655c95cc543",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "vsix",
-    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.1/MarkMpn.Sql4Cds.SSMS.22.vsix"
+    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.2/MarkMpn.Sql4Cds.SSMS.22.vsix"
   },
   {
-    "Version": "10.6.1",
-    "Date": "2026-12-09",
-    "Size": 11229544,
-    "Sha256": "91f2ac15c7c2c6450cb689a839c7e6b9b6e4103ea8afd932d80963b985c95d90",
+    "Version": "10.6.2",
+    "Date": "2026-12-12",
+    "Size": 11230407,
+    "Sha256": "7fc6ca3f5adbf733c9b49dbedd1edfad1c7919d02befc3bcbfba4c67fbc2ac95",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "vsix",
-    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.1/sql4cds.vsix"
+    "URI": "https://github.com/MarkMpn/Sql4Cds/releases/download/v10.6.2/sql4cds.vsix"
   }
 ]

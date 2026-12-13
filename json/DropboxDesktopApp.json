@@ -1,20 +1,20 @@
 [
   {
+    "Version": "283.3.6202",
+    "Date": "2026-12-13",
+    "Architecture": "x64",
+    "Size": 322036712,
+    "Type": "exe",
+    "Filename": "Dropbox 283.3.6202 Offline Installer.x64.exe",
+    "URI": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20283.3.6202%20Offline%20Installer.x64.exe"
+  },
+  {
     "Version": "282.4.9012",
-    "Date": "2026-12-12",
+    "Date": "2026-12-13",
     "Architecture": "arm64",
     "Size": 312021904,
     "Type": "exe",
     "Filename": "Dropbox 282.4.9012 Offline Installer.arm64.exe",
     "URI": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9012%20Offline%20Installer.arm64.exe"
-  },
-  {
-    "Version": "282.4.9012",
-    "Date": "2026-12-12",
-    "Architecture": "x64",
-    "Size": 321493904,
-    "Type": "exe",
-    "Filename": "Dropbox 282.4.9012 Offline Installer.x64.exe",
-    "URI": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9012%20Offline%20Installer.x64.exe"
   }
 ]
