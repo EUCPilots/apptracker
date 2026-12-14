@@ -12,6 +12,16 @@
   {
     "Version": "9.20.0",
     "Date": "2026-12-04",
+    "Size": 269877248,
+    "Sha256": "a7826f6956db13fef826d7985f4e116544c41ccd902dd85062e2c3191467059e",
+    "Architecture": "arm64",
+    "InstallerType": "Default",
+    "Type": "msi",
+    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-arm64-9.20.0.msi"
+  },
+  {
+    "Version": "9.20.0",
+    "Date": "2026-12-04",
     "Size": 296718336,
     "Sha256": "bfc1e32611813f39241e297ad90c174cf80b27cda0003cbde904dbd19e20ca3b",
     "Architecture": "x64",

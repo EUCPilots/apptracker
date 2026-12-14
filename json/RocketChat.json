@@ -1,102 +1,102 @@
 [
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 177081036,
-    "Sha256": "aa6f6d0f587bc152ebfbbee04c7a222a57047bc54f4fe7b0b643861ecba42b27",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 177541165,
+    "Sha256": "6756ff4d283ffc9dc5d4027c233e1639232db1b04ba8af59b7cc3b1dae203024",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "appx",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-arm64.appx"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-arm64.appx"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 178180839,
-    "Sha256": "647f064aa6f467262dfe46a1761a9a78276fdc2773fb72c90a2c424dafd8b8e9",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 178586290,
+    "Sha256": "09ef376f7995c55bfdb72a41220f3ec246aacb4569dd3e041d7b8a1c255d797d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "appx",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-x64.appx"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-x64.appx"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 156924673,
-    "Sha256": "49c66e44172ca6fee364bd8fa1a7e32c2ffeed716b9f250b160c593d141377af",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 157058629,
+    "Sha256": "a09b9c83a8ddd420769dd40cf06723d340488b5862a47ced450d962de6359b65",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "appx",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-ia32.appx"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-ia32.appx"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 120120600,
-    "Sha256": "262fd01cdce29b393b899a88ebadbcbf41df1321e52cc1082739431c5e7b75b4",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 120284408,
+    "Sha256": "bbcebf3a9c5072071efd7e8cf017337e733a63bcb2ac7546cf9b8f010240dee8",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-arm64.exe"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-arm64.exe"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 119111648,
-    "Sha256": "0a84f09c3f9773c2d80b6fc3a0f3a270be43ea27a292b1c8a7a1a3c1e3ccbd7b",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 119203712,
+    "Sha256": "7b7bf52187ad25a6eb9f682fb2caf704a3024b641acef1d0f66d518513e3ee08",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-x64.exe"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-x64.exe"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 105839744,
-    "Sha256": "a1596190432825652eb5e86684142f360ca2fb3971885e115113d9614f0a6e3a",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 105891520,
+    "Sha256": "0a10d9f508882dac819d053324a6b153b4e2ba21abce488e1a1f3f9f3ac72616",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-ia32.exe"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-ia32.exe"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 343081224,
-    "Sha256": "0295d7ded3116a9afd6dc7f156668775402ec0050a89c8e23bc1707efc37cf85",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 343388856,
+    "Sha256": "58d6becb5979b13355e2b7ed98a616f541aee7df7f8be394742a9b77643111df",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win.exe"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win.exe"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 125652992,
-    "Sha256": "36af9a3fbf4bd8aa684d34b25b0e6dcd71cf98a443006ad525b9c496431fa105",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 125788160,
+    "Sha256": "e7c96fa1f6da9acdc1ff5d3352feb080306205a19f353cb9536e9d9e380323d4",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-arm64.msi"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-arm64.msi"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 130555904,
-    "Sha256": "152b287091390ffa436096ad9d3d53a9d11841b87e6a34638a05f2fda06c63c7",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 130809856,
+    "Sha256": "b117f79ef7bd0a7c701b5c674903c69b44e6c7808069f1125f1503d6c32bfded",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-x64.msi"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-x64.msi"
   },
   {
-    "Version": "4.19.5",
-    "Date": "2026-12-03",
-    "Size": 115634176,
-    "Sha256": "167875bb059b87f397678ead5881c2a195d92a6c6fca09aff80c003f2229d5b7",
+    "Version": "4.20.0",
+    "Date": "2026-12-13",
+    "Size": 115654656,
+    "Sha256": "12f36c0c461b89ec4175ec11d1ce80116bd7b8f9e5a3caf029242a912fe94754",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-ia32.msi"
+    "URI": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win-ia32.msi"
   }
 ]

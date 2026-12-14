@@ -1,12 +1,12 @@
 [
   {
-    "Version": "2026.12.0",
-    "Date": "2026-12-12",
-    "Size": 239008710,
-    "Sha256": "9ecf95698ded7e3166a2f90c33e4e5580bad2ad8e3b2131b5d5a9f5b2c041bb8",
+    "Version": "2026.12.1",
+    "Date": "2026-12-13",
+    "Size": 238926082,
+    "Sha256": "b5a37947a69b9ddad3cca8d329d7ae9a7472d47a9a5e220fa665cd3def22be28",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.exe"
+    "URI": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.exe"
   }
 ]

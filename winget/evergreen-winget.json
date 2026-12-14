@@ -5816,6 +5816,7 @@
     "KovidGoyalCalibre": {
       "application": "Kovid Goyal Calibre",
       "architectures": [
+        "arm64",
         "x64",
         "x86"
       ],
