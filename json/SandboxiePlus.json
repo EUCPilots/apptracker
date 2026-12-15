@@ -1,32 +1,32 @@
 [
   {
-    "Version": "1.19.1",
-    "Date": "2026-11-21",
-    "Size": 22861632,
-    "Sha256": "01a5acb9d53a914fe260f85301e0f95493874197b647897bf49079d9e9085b3f",
+    "Version": "1.19.2",
+    "Date": "2026-12-14",
+    "Size": 22979288,
+    "Sha256": "7f5bf96325ce18f52e9e81733881cc15655507fb3eed2c4c2d3a62734b803928",
     "Architecture": "arm64",
     "InstallerType": "Plus",
     "Type": "exe",
-    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-ARM64-v1.19.1.exe"
+    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.2/Sandboxie-Plus-ARM64-v1.19.2.exe"
   },
   {
-    "Version": "1.19.1",
-    "Date": "2026-11-21",
-    "Size": 3165320,
-    "Sha256": "4f97400854b7b984dedc5bd057b9f6886eb13a2cc29ed38b0094ebbe5483d57e",
+    "Version": "1.19.2",
+    "Date": "2026-12-14",
+    "Size": 3174312,
+    "Sha256": "f05c18c0a56ee874c29c302c4b0c3a4d5dadd618b3e8535e6c704864ea53f735",
     "Architecture": "x64",
     "InstallerType": "Classic",
     "Type": "exe",
-    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Classic-x64-v5.74.1.exe"
+    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.2/Sandboxie-Classic-x64-v5.74.2.exe"
   },
   {
-    "Version": "1.19.1",
-    "Date": "2026-11-21",
-    "Size": 25500688,
-    "Sha256": "443b528766f4e6448632fd94afa7df5d9e1c52e13940db79139d4070da3aa384",
+    "Version": "1.19.2",
+    "Date": "2026-12-14",
+    "Size": 25620552,
+    "Sha256": "5ae95088171a4b57fc0263add36a576e3218abc2ab2e93197d82b84f2892773d",
     "Architecture": "x64",
     "InstallerType": "Plus",
     "Type": "exe",
-    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-x64-v1.19.1.exe"
+    "URI": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.2/Sandboxie-Plus-x64-v1.19.2.exe"
   }
 ]

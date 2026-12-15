@@ -1,37 +1,37 @@
 [
   {
-    "Version": "16.0.20729.20052",
+    "Version": "16.0.20729.20060",
     "ReleaseVersion": "2612",
     "Channel": "CurrentPreview",
     "Name": "Current Channel (Preview)",
-    "Date": "2026-12-10",
+    "Date": "2026-12-14",
     "EOSDate": "0001-01-01",
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },
   {
-    "Version": "16.0.20625.20206",
+    "Version": "16.0.20625.20232",
     "ReleaseVersion": "2611",
     "Channel": "Current",
     "Name": "Current Channel",
-    "Date": "2026-12-08",
+    "Date": "2026-12-15",
     "EOSDate": "0001-01-01",
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },
   {
-    "Version": "16.0.20625.20204",
+    "Version": "16.0.20625.20232",
     "ReleaseVersion": "2611",
     "Channel": "MonthlyEnterprise",
     "Name": "Monthly Enterprise Channel",
-    "Date": "2026-12-08",
+    "Date": "2026-12-14",
     "EOSDate": "2027-03-09",
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },
   {
-    "Version": "16.0.20625.20202",
+    "Version": "16.0.20625.20232",
     "ReleaseVersion": "2611",
     "Channel": "SemiAnnual",
     "Name": "Semi-Annual Enterprise Channel",
-    "Date": "2026-12-08",
+    "Date": "2026-12-15",
     "EOSDate": "2027-06-08",
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },
@@ -45,11 +45,11 @@
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },
   {
-    "Version": "16.0.17932.21216",
+    "Version": "16.0.17932.21222",
     "ReleaseVersion": "2409",
     "Channel": "PerpetualVL2024",
     "Name": "Office 2024 Perpetual Enterprise",
-    "Date": "2026-12-08",
+    "Date": "2026-12-14",
     "EOSDate": "0001-01-01",
     "URI": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
   },

@@ -1,42 +1,42 @@
 [
   {
-    "Version": "1.7.0",
-    "Date": "2026-12-05",
-    "Size": 414432040,
-    "Sha256": "25b75386c340245fd7c9ea94f7160b8fb12c50273762f86adb5a293970b3c605",
+    "Version": "1.8.0",
+    "Date": "2026-12-10",
+    "Size": 418867224,
+    "Sha256": "a18a08a224f2f86a8577c18dc12d9993447786f25c0582862bc3ccffdc3e9a79",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-arm64-setup.exe"
+    "URI": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-arm64-setup.exe"
   },
   {
-    "Version": "1.7.0",
-    "Date": "2026-12-05",
-    "Size": 421467224,
-    "Sha256": "324026566410fab605110ac72d7f8314f5be0f775b07dd977dc92100541c88a6",
+    "Version": "1.8.0",
+    "Date": "2026-12-10",
+    "Size": 426499520,
+    "Sha256": "37bae655ac8afd4e6511383c831b00d98aeca463dde41cca323810a1ac8c70e8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-x64-setup.exe"
+    "URI": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-x64-setup.exe"
   },
   {
-    "Version": "1.7.0",
-    "Date": "2026-12-05",
-    "Size": 466948096,
-    "Sha256": "f4cc8bf7693b05ca941e7f55fcbdab21efd2ce9215fba473df5a3f83a095d24b",
+    "Version": "1.8.0",
+    "Date": "2026-12-10",
+    "Size": 472014848,
+    "Sha256": "c7c1f9b0a4c11ad3c6d413dd6d02917525ccf2c98c61ade08267fde40e8c7b31",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-arm64.msi"
+    "URI": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-arm64.msi"
   },
   {
-    "Version": "1.7.0",
-    "Date": "2026-12-05",
-    "Size": 470487040,
-    "Sha256": "567ef8163a87f3112018e611b29035c576dd6641353dcbbdea5cca0146d9a505",
+    "Version": "1.8.0",
+    "Date": "2026-12-10",
+    "Size": 476151808,
+    "Sha256": "c2385f3827e6a5a6f5ea9a4d217e92f9dacbd8d692c777a402c96c90ff0ae0c7",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-x64.msi"
+    "URI": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-x64.msi"
   }
 ]

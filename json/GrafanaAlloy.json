@@ -1,52 +1,52 @@
 [
   {
-    "Version": "1.22.1",
-    "Date": "2026-12-09",
-    "Size": 109264544,
-    "Sha256": "bfd28545020cd68b1ddc63a1c249084df8811e902c18301eeb36b045d66322b7",
+    "Version": "1.23.0",
+    "Date": "2026-12-14",
+    "Size": 111529776,
+    "Sha256": "c78281a548650affd91774337bb86be8090a554bd2fe8cd48b2fbd755d073bc8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-installer-windows-amd64.exe"
+    "URI": "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-installer-windows-amd64.exe"
   },
   {
-    "Version": "1.22.1",
-    "Date": "2026-12-09",
-    "Size": 102293163,
-    "Sha256": "29d5616201cb59f1b9558f8a16d114bb7de3eee271522bde15c659a77a546626",
+    "Version": "1.23.0",
+    "Date": "2026-12-14",
+    "Size": 104313627,
+    "Sha256": "30a661109d53daf8f9a9a4c12eeb9efba95598ec8dc200aa0d1edda34de87bf0",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-freebsd-amd64.zip"
+    "URI": "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-freebsd-amd64.zip"
   },
   {
-    "Version": "1.22.1",
-    "Date": "2026-12-09",
-    "Size": 106754924,
-    "Sha256": "79e761e46e79f4383582a4943d73c6955bd7ea3131362e72966e25b6c67e46d9",
+    "Version": "1.23.0",
+    "Date": "2026-12-14",
+    "Size": 108999628,
+    "Sha256": "5c548e5f333e5a0d0ca1a181ce4a8032f462ffdf934803c0e47539b0c1c52d3a",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-installer-windows-amd64.exe.zip"
+    "URI": "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-installer-windows-amd64.exe.zip"
   },
   {
-    "Version": "1.22.1",
-    "Date": "2026-12-09",
-    "Size": 108222404,
-    "Sha256": "999ac275e2fb5c7681aa85bf6057ef4cb85f43eddeeda6f251775741b1451322",
+    "Version": "1.23.0",
+    "Date": "2026-12-14",
+    "Size": 110485073,
+    "Sha256": "2d0b751b2dfbab8ad69559490865bdebb80ab87b93a3a4a4ed48ff51b6b072d3",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-windows-amd64.exe.zip"
+    "URI": "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-windows-amd64.exe.zip"
   },
   {
-    "Version": "1.22.1",
-    "Date": "2026-12-09",
-    "Size": 26636,
-    "Sha256": "e339abe724e8b75be51612ae40cd18e2b098e6f28f71f8bbf3abed9f974315e4",
+    "Version": "1.23.0",
+    "Date": "2026-12-14",
+    "Size": 26658,
+    "Sha256": "3f52d9d04689d04f731ba0e142fa522af7cc400d0f979f64d5d5bf3e5a1bf427",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-mixin-dashboards-v1.22.1.zip"
+    "URI": "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-mixin-dashboards-v1.23.0.zip"
   }
 ]

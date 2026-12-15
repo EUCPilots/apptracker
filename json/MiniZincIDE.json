@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.11.0",
-    "Date": "2026-11-18",
-    "Size": 35356680,
-    "Sha256": "ccab014b0fc26bb4b4928f4d61143d74fbd9a044e0fe11e6a2e4eeb956256eb7",
+    "Version": "2.11.1",
+    "Date": "2026-12-15",
+    "Size": 35584800,
+    "Sha256": "b39d5187471e2b68c86e51e2a32063bb7a81cf36df3713c4938ae62c51c9b396",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/MiniZinc/MiniZincIDE/releases/download/2.11.0/MiniZincIDE-2.11.0-aarch64-windows-setup.exe"
+    "URI": "https://github.com/MiniZinc/MiniZincIDE/releases/download/2.11.1/MiniZincIDE-2.11.1-aarch64-windows-setup.exe"
   },
   {
-    "Version": "2.11.0",
-    "Date": "2026-11-18",
-    "Size": 45364472,
-    "Sha256": "9d8bdafd100aafa1b557e695f42c4fc2b3401310b8231d70073c9772c441f5c6",
+    "Version": "2.11.1",
+    "Date": "2026-12-15",
+    "Size": 45620496,
+    "Sha256": "e88a8d940c98321b35f6329ab28dd5762e1b7e8b4898847399867ecda5d07ebf",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/MiniZinc/MiniZincIDE/releases/download/2.11.0/MiniZincIDE-2.11.0-x86_64-windows-setup.exe"
+    "URI": "https://github.com/MiniZinc/MiniZincIDE/releases/download/2.11.1/MiniZincIDE-2.11.1-x86_64-windows-setup.exe"
   }
 ]

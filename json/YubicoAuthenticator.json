@@ -1,22 +1,22 @@
 [
   {
-    "Version": "7.5.1",
-    "Date": "2026-11-23",
-    "Size": 20893696,
-    "Sha256": "05bef662a7f236bc77c5cddc991a1ae9d6fff935fd309011e1dccf4c89193e17",
+    "Version": "7.5.2",
+    "Date": "2026-12-14",
+    "Size": 21684224,
+    "Sha256": "6eae722e29cc06d36f576066d1166e67e474f92cc88a008c164f6639662fa782",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.1/yubico-authenticator-7.5.1-win-arm64.msi"
+    "URI": "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-win-arm64.msi"
   },
   {
-    "Version": "7.5.1",
-    "Date": "2026-11-23",
-    "Size": 21909504,
-    "Sha256": "1412e29174f84eadfc3c5e38adbdbfc3a03c45ef7f183a0c51a8e1285c977e10",
+    "Version": "7.5.2",
+    "Date": "2026-12-14",
+    "Size": 22724608,
+    "Sha256": "73e1a06ca4bbcec317398f342a4509dc3b4b75ece5db107d86bc7d9ee11e55d3",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.1/yubico-authenticator-7.5.1-win-x64.msi"
+    "URI": "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-win-x64.msi"
   }
 ]

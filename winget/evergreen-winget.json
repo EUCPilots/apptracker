@@ -8601,17 +8601,19 @@
       "match": "medium",
       "winget": [
         {
-          "id": "Opera.OperaAir",
-          "name": "Opera Air",
+          "id": "Opera.Opera",
+          "name": "Opera Stable",
           "publisher": "Opera Software",
           "architectures": [
-            "x64"
+            "arm64",
+            "x64",
+            "x86"
           ]
         }
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Opera.OperaAir"
+          "Opera.Opera"
         ]
       }
     },
@@ -9757,21 +9759,25 @@
       "match": "high",
       "winget": [
         {
-          "id": "Python.Python.2",
-          "name": "Python 2",
+          "id": "Python.Python.3.15",
+          "name": "Python 3.15",
           "publisher": "Python Software Foundation",
           "architectures": [
+            "arm64",
             "x64",
             "x86"
           ]
         }
       ],
       "wingetByArchitecture": {
+        "arm64": [
+          "Python.Python.3.15"
+        ],
         "x64": [
-          "Python.Python.2"
+          "Python.Python.3.15"
         ],
         "x86": [
-          "Python.Python.2"
+          "Python.Python.3.15"
         ]
       }
     },
@@ -11631,11 +11637,15 @@
           "name": "USBPcap",
           "publisher": "desowin",
           "architectures": [
-            "x64"
+            "x86"
           ]
         }
       ],
-      "wingetByArchitecture": {}
+      "wingetByArchitecture": {
+        "x86": [
+          "desowin.USBPcap"
+        ]
+      }
     },
     "vClusterLabsDevPod": {
       "application": "vCluster Labs DevPod",

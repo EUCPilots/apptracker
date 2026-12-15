@@ -1,21 +1,21 @@
 [
   {
-    "Version": "7.2.6.8765",
+    "Version": "7.2.7.8877",
     "Platform": "Rooms",
     "Installer": "User",
-    "Size": 459754984,
+    "Size": 459772568,
     "Type": "exe",
     "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.exe"
+    "URI": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.exe"
   },
   {
-    "Version": "7.2.6.8765",
+    "Version": "7.2.7.8877",
     "Platform": "Rooms",
     "Installer": "Admin",
-    "Size": 464771584,
+    "Size": 464788480,
     "Type": "msi",
     "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.msi"
+    "URI": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.msi"
   },
   {
     "Version": "7.2.5.51704",
