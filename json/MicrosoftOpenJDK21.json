@@ -1,32 +1,32 @@
 [
   {
-    "Version": "21.0.12.1+1",
-    "Date": "2026-08-31",
+    "Version": "21.0.13.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/f1e5f23f-9d50-4b9f-8ed3-80522ae82bb5/7c91d690683d84df6199edccca8aae43/microsoft-jdk-21.0.12.1-windows-x64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/c7db485c-2083-4fc8-a5a9-2cf98504c914/127bd189556bf117c98ba8523af8f297/microsoft-jdk-21.0.13.1-windows-x64.exe"
   },
   {
-    "Version": "21.0.12.1+1",
-    "Date": "2026-08-31",
+    "Version": "21.0.13.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/f1e5f23f-9d50-4b9f-8ed3-80522ae82bb5/51b015cd75366dbad46f3a85e30c74fd/microsoft-jdk-21.0.12.1-windows-aarch64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/8655481c-e073-4a0f-9299-24a100f77097/a8870a9fc900c7c81196d46c71b2c765/microsoft-jdk-21.0.13.1-windows-aarch64.msi"
   },
   {
-    "Version": "21.0.12.1+1",
-    "Date": "2026-08-31",
+    "Version": "21.0.13.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/f1e5f23f-9d50-4b9f-8ed3-80522ae82bb5/fe87dea0aaa9172b5263e77f36fc9e7e/microsoft-jdk-21.0.12.1-windows-x64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/8655481c-e073-4a0f-9299-24a100f77097/f6509de51f1ebd0d848f22434c6078af/microsoft-jdk-21.0.13.1-windows-x64.msi"
   }
 ]

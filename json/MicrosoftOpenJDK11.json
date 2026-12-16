@@ -1,42 +1,42 @@
 [
   {
-    "Version": "11.0.32.1+1",
-    "Date": "2026-08-31",
+    "Version": "11.0.33.1+1",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/ec014a7c-c89f-4678-8d0a-5006ec1bc394/21fbc519d9ed948e334744562f33f193/microsoft-jdk-11.0.32.1-windows-aarch64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/0357ab16-6f52-453a-9dbd-b012a4d09e5c/fa9769f11ef89739603b25db2f3c3e77/microsoft-jdk-11.0.33.1-windows-aarch64.exe"
   },
   {
-    "Version": "11.0.32.1+1",
-    "Date": "2026-08-31",
+    "Version": "11.0.33.1+1",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/ec014a7c-c89f-4678-8d0a-5006ec1bc394/0f54a67177e670a470fb80cc3129e5ab/microsoft-jdk-11.0.32.1-windows-x64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/0357ab16-6f52-453a-9dbd-b012a4d09e5c/9670eb5e89c05077a596524cabc51ac5/microsoft-jdk-11.0.33.1-windows-x64.exe"
   },
   {
-    "Version": "11.0.32.1+1",
-    "Date": "2026-08-31",
+    "Version": "11.0.33.1+1",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/ec014a7c-c89f-4678-8d0a-5006ec1bc394/df348d89c7af6bcc6dcad930cf9a07dc/microsoft-jdk-11.0.32.1-windows-aarch64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/a809f95d-c8f3-491d-950b-cf017329dddf/e7a09bbd2849e00f9ee5ae448ecac3c2/microsoft-jdk-11.0.33.1-windows-aarch64.msi"
   },
   {
-    "Version": "11.0.32.1+1",
-    "Date": "2026-08-31",
+    "Version": "11.0.33.1+1",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/ec014a7c-c89f-4678-8d0a-5006ec1bc394/272af5816b9a29f03c6c10b2287ab0da/microsoft-jdk-11.0.32.1-windows-x64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/a809f95d-c8f3-491d-950b-cf017329dddf/e19a44c0e7bbf85cf53de6bdb5c04dc5/microsoft-jdk-11.0.33.1-windows-x64.msi"
   }
 ]

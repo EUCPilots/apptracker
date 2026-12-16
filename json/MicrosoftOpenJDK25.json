@@ -1,32 +1,32 @@
 [
   {
-    "Version": "25.0.4.1+1",
-    "Date": "2026-08-31",
+    "Version": "25.0.5.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/63897bbf-44cd-4f8f-b320-bc1df6b5c0f5/7e61e87a59e264bbfe64b9e9863872f6/microsoft-jdk-25.0.4.1-windows-x64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/47062a1c-1608-4760-b589-d8168e65c7b1/153235688b157b6fc77a84b833a49f01/microsoft-jdk-25.0.5.1-windows-x64.exe"
   },
   {
-    "Version": "25.0.4.1+1",
-    "Date": "2026-08-31",
+    "Version": "25.0.5.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/63897bbf-44cd-4f8f-b320-bc1df6b5c0f5/42cdfcec0c9d78f2fa8870fe7db478b9/microsoft-jdk-25.0.4.1-windows-aarch64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/b06e42d9-c16f-439b-b399-bd37144ef051/152199714a127b3bd0c534adb53a7319/microsoft-jdk-25.0.5.1-windows-aarch64.msi"
   },
   {
-    "Version": "25.0.4.1+1",
-    "Date": "2026-08-31",
+    "Version": "25.0.5.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/63897bbf-44cd-4f8f-b320-bc1df6b5c0f5/96e08d06560170fe0a04ff7234698d14/microsoft-jdk-25.0.4.1-windows-x64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/b06e42d9-c16f-439b-b399-bd37144ef051/08e588201623f5ba203c39e13fe5413c/microsoft-jdk-25.0.5.1-windows-x64.msi"
   }
 ]

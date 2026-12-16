@@ -1,12 +1,12 @@
 [
   {
-    "Version": "26.3.1",
-    "Date": "2026-12-14",
-    "Size": 121591760,
-    "Sha256": "528f02d0f0084f6195213553de51122e074097ce890d51fc411d773ee45c1e3c",
+    "Version": "26.3.3",
+    "Date": "2026-12-15",
+    "Size": 121626792,
+    "Sha256": "ec1caa0c34c968e94bf3d4d58a0926fed3c5babd84d286e4f607f91d90417c8a",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/balena-io/balena-cli/releases/download/v26.3.1/balena-cli-v26.3.1-windows-x64-installer.exe"
+    "URI": "https://github.com/balena-io/balena-cli/releases/download/v26.3.3/balena-cli-v26.3.3-windows-x64-installer.exe"
   }
 ]

@@ -1,42 +1,42 @@
 [
   {
-    "Version": "17.0.20.1+1",
-    "Date": "2026-08-31",
+    "Version": "17.0.21.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/a9672056-0a4d-425d-8488-f481ee56319c/c21c1ffdfebefa8baf9fb3778aafda0c/microsoft-jdk-17.0.20.1-windows-aarch64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/3f577d5e-7346-4d32-bbf1-c745b117773b/26530a1ad99f4685a5615ebe0601c1e2/microsoft-jdk-17.0.21.1-windows-aarch64.exe"
   },
   {
-    "Version": "17.0.20.1+1",
-    "Date": "2026-08-31",
+    "Version": "17.0.21.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/a9672056-0a4d-425d-8488-f481ee56319c/48ebb6ca7ee526f79944beb784e6e3b8/microsoft-jdk-17.0.20.1-windows-x64.exe"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/3f577d5e-7346-4d32-bbf1-c745b117773b/c68ce2031fe728b9056724a0c65cbf78/microsoft-jdk-17.0.21.1-windows-x64.exe"
   },
   {
-    "Version": "17.0.20.1+1",
-    "Date": "2026-08-31",
+    "Version": "17.0.21.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "arm64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/a9672056-0a4d-425d-8488-f481ee56319c/8d2df219d9cd53cff4e72f0fc78a51ca/microsoft-jdk-17.0.20.1-windows-aarch64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/0c51dbc9-60e3-4f86-8bb5-c028c9b7fc63/431ff18d156babc3b0f35618b2e9d75d/microsoft-jdk-17.0.21.1-windows-aarch64.msi"
   },
   {
-    "Version": "17.0.20.1+1",
-    "Date": "2026-08-31",
+    "Version": "17.0.21.1+2",
+    "Date": "2026-12-15",
     "ImageType": "jdk",
     "Checksum": null,
     "Size": null,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://download.visualstudio.microsoft.com/download/pr/a9672056-0a4d-425d-8488-f481ee56319c/4fab93796c6496ca90c4a8b7ed6ece21/microsoft-jdk-17.0.20.1-windows-x64.msi"
+    "URI": "https://download.visualstudio.microsoft.com/download/pr/0c51dbc9-60e3-4f86-8bb5-c028c9b7fc63/f83638c7b044bd31efbe1be953f3cba5/microsoft-jdk-17.0.21.1-windows-x64.msi"
   }
 ]

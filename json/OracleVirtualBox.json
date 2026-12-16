@@ -1,27 +1,27 @@
 [
   {
-    "Version": "7.2.22",
+    "Version": "7.2.24",
     "Channel": "LATEST",
     "Type": "exe",
-    "URI": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe"
+    "URI": "https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2.24-175303-Win.exe"
   },
   {
-    "Version": "7.2.22",
+    "Version": "7.2.24",
     "Channel": "STABLE",
     "Type": "exe",
-    "URI": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe"
+    "URI": "https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2.24-175303-Win.exe"
   },
   {
-    "Version": "7.2.22",
+    "Version": "7.2.24",
     "Channel": "LATEST",
     "Type": "iso",
-    "URI": "https://download.virtualbox.org/virtualbox/7.2.22/VBoxGuestAdditions_7.2.22.iso"
+    "URI": "https://download.virtualbox.org/virtualbox/7.2.24/VBoxGuestAdditions_7.2.24.iso"
   },
   {
-    "Version": "7.2.22",
+    "Version": "7.2.24",
     "Channel": "STABLE",
     "Type": "iso",
-    "URI": "https://download.virtualbox.org/virtualbox/7.2.22/VBoxGuestAdditions_7.2.22.iso"
+    "URI": "https://download.virtualbox.org/virtualbox/7.2.24/VBoxGuestAdditions_7.2.24.iso"
   },
   {
     "Version": "7.2.0_RC1",

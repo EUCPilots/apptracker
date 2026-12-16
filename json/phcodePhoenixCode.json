@@ -1,12 +1,12 @@
 [
   {
-    "Version": "5.5.11",
-    "Date": "2026-10-27",
-    "Size": 154571944,
-    "Sha256": "ef7f0542e682c808c748074df38331b0ed9c7105e42164b29961ad92b7a0fd88",
+    "Version": "5.5.13",
+    "Date": "2026-12-15",
+    "Size": 154823872,
+    "Sha256": "22a6c2ece8e1f2fa50990ec14cfcb147808646907ec2bbef94e8581ec017cf1d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.11/Phoenix.Code_5.5.11_x64-setup.exe"
+    "URI": "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.13/Phoenix.Code_5.5.13_x64-setup.exe"
   }
 ]

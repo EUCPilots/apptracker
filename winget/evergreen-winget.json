@@ -8601,19 +8601,17 @@
       "match": "medium",
       "winget": [
         {
-          "id": "Opera.Opera",
-          "name": "Opera Stable",
+          "id": "Opera.OperaAir",
+          "name": "Opera Air",
           "publisher": "Opera Software",
           "architectures": [
-            "arm64",
-            "x64",
-            "x86"
+            "x64"
           ]
         }
       ],
       "wingetByArchitecture": {
         "x64": [
-          "Opera.Opera"
+          "Opera.OperaAir"
         ]
       }
     },
