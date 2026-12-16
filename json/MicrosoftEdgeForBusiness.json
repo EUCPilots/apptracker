@@ -1,5 +1,38 @@
 [
   {
+    "Version": "161.0.4465.0",
+    "Date": "2026-12-16",
+    "Channel": "Policy",
+    "Expiry": "2027-03-16",
+    "SHA256": "9EAF475F78FFF060F1A27C6D832FF32F103270BD1B46A5D1A4737DEDD3943A8F",
+    "Size": 18.63,
+    "Architecture": "x86",
+    "Type": "cab",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/b2c61918-593b-4b7e-aaf2-e010ab80cb57/MicrosoftEdgePolicyTemplates.cab"
+  },
+  {
+    "Version": "161.0.4465.0",
+    "Date": "2026-12-16",
+    "Channel": "Dev",
+    "Expiry": "2027-03-16",
+    "SHA256": "AA3B71EE465A3F501DC27BFFE7A9618016E4CE09293A77420D597F0113D90F9D",
+    "Size": 284.8,
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8e9e0fc3-2d0f-4846-a3ae-168d0b5e5740/MicrosoftEdgeDevEnterpriseX64.msi"
+  },
+  {
+    "Version": "161.0.4465.0",
+    "Date": "2026-12-16",
+    "Channel": "Dev",
+    "Expiry": "2027-03-16",
+    "SHA256": "168BAD96F1E5B363473BD0D126725B7228EFCE5E32BDE6B4996898B548554E97",
+    "Size": 242.47,
+    "Architecture": "x86",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/253cfc1f-7f5d-4698-af05-4415d64b5f83/MicrosoftEdgeDevEnterpriseX86.msi"
+  },
+  {
     "Version": "161.0.4451.0",
     "Date": "2026-12-09",
     "Channel": "Policy",

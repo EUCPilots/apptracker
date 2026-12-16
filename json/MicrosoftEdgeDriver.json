@@ -1,21 +1,15 @@
 [
   {
-    "Version": "161.0.4451.0",
-    "Channel": "Dev",
-    "Architecture": "arm64",
-    "URI": "https://msedgedriver.microsoft.com/161.0.4451.0/edgedriver_arm64.zip"
-  },
-  {
-    "Version": "161.0.4451.0",
+    "Version": "161.0.4465.0",
     "Channel": "Dev",
     "Architecture": "x64",
-    "URI": "https://msedgedriver.microsoft.com/161.0.4451.0/edgedriver_win64.zip"
+    "URI": "https://msedgedriver.microsoft.com/161.0.4465.0/edgedriver_win64.zip"
   },
   {
-    "Version": "161.0.4451.0",
+    "Version": "161.0.4465.0",
     "Channel": "Dev",
     "Architecture": "x86",
-    "URI": "https://msedgedriver.microsoft.com/161.0.4451.0/edgedriver_win32.zip"
+    "URI": "https://msedgedriver.microsoft.com/161.0.4465.0/edgedriver_win32.zip"
   },
   {
     "Version": "160.0.4443.21",

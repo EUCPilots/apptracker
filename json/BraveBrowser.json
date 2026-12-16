@@ -1,142 +1,142 @@
 [
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 1278304,
-    "Sha256": "6f27dffcef13d17f74d8f559ebc6d4303c1dff0512e8ccf75a1f954604fd821a",
-    "Architecture": "x86",
-    "InstallerType": "Default",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserSetup.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 175659872,
-    "Sha256": "446cfec05313fc6467e028c708677159ee615d7264cbdf87d6210bbaa021979c",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 157848416,
-    "Sha256": "4643a3e9b1393a001f07578d203e47e6683d627b4fafb3c6689b7543edd69d4b",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup32.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 177462624,
-    "Sha256": "1aed69359d78d210ded9c67025bc4ae1cd95037e694d1395febb4dcb9aaf0595",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetupArm64.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 175638368,
-    "Sha256": "0772f2e73e41dfee649652a9303233667be59c5b77bb4b4ab248cc8fba2bb503",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSilentSetup.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 157850464,
-    "Sha256": "89511a6612be4bcaedd7ecb3619e1a6a661125a0548d04279e402c2d6dbff52f",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSilentSetup32.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 177463136,
-    "Sha256": "2f281c2f0a749a3f47e41088ea979290938bbcc9991953cfc2fc1f93a9a68c71",
-    "Architecture": "x86",
-    "InstallerType": "Standalone",
-    "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSilentSetupArm64.exe"
-  },
-  {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
     "Size": 1276768,
-    "Sha256": "c7c74e87e505b5fec96fab43087821cb9a3686ec19af40f8ffbc1421bdc2dbec",
+    "Sha256": "5ac5545c1a1f069e0eb2e5672a2fd31b5a3ef041f0c6f8b8396341eea63522c2",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginSetup.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserSetup.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 153113440,
-    "Sha256": "adb5d818dd85d2ccbd254af5e46010a0c9a3bb2bf258c32da7da5b66eaa40cb4",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 175592288,
+    "Sha256": "6c5ce08fb17f78d7470f7da6e767f49fb49d23d94b6d1f8aa8592d30cbb4bb65",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSetup.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 136749408,
-    "Sha256": "a1d059898d603b8e7c2ab5ee583a6f84923e70b7c410a321771101672a9f2442",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 158134624,
+    "Sha256": "b731d4dcbf37763e6135d6d9de22766e7632a507130bfb8d6057ea61a66ba18c",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSetup32.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup32.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 156140896,
-    "Sha256": "3268d9b20ccb80ee81ea878e05e3c7e06bd708826f8ce0785c6213b24a1a1599",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 177544032,
+    "Sha256": "4a6980b080ceb148ce778b8f5f14ffab37cb43d137c826923d5a37188cf86ece",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSetupArm64.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetupArm64.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 153117536,
-    "Sha256": "99e0d3a5743c72cc39566bbc4572edbda08918ba6dfa52af1cd3ef7bc70ec038",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 175593312,
+    "Sha256": "95645bc3e4bedbfa774cd6af6507c5c5c51e06d40c2fd82439aed430e2e28c76",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSilentSetup.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSilentSetup.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 136748896,
-    "Sha256": "6a581512c297c3e4cb7dd009619bf7cb54ee7f51e9234a2e4ccb4b4505f57dea",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 158135648,
+    "Sha256": "9ac4c43ac9809d7f5b980f174d6e0fa3a5bc280dd44458e2b5e036102b444b31",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSilentSetup32.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSilentSetup32.exe"
   },
   {
-    "Version": "1.101.63",
-    "Date": "2026-12-08",
-    "Size": 156140896,
-    "Sha256": "ddb427b90e75a821ce03ce479347b6de3475aeed9740c4fa192f999cc498c46f",
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 177548128,
+    "Sha256": "d836cd0f0022b4add4a0bf778e8f6217dd0b4e0580ea6a2948e44a44228d6e6f",
     "Architecture": "x86",
     "InstallerType": "Standalone",
     "Type": "exe",
-    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveOriginStandaloneSilentSetupArm64.exe"
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSilentSetupArm64.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 1277280,
+    "Sha256": "81219a90809e909af2cdd45ae07a233ed5cdff0b35ce62441c609a315efa1b0e",
+    "Architecture": "x86",
+    "InstallerType": "Default",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginSetup.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 153136992,
+    "Sha256": "1af699f7c93ec2af9e7ad3775ecab4c4746502a48b23538566d6a3eaf39dab27",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSetup.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 136910176,
+    "Sha256": "e6702264c6c2fd11397f46caa271ec98470b65d9fdb5c5ba7920579f3c1f7d63",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSetup32.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 156203360,
+    "Sha256": "9025c146d85e463b67623d4569a44f98a7c194fdb9455564acf604d85c058c2f",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSetupArm64.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 153136992,
+    "Sha256": "b432a2beb24830065828477c1700505f00641019a486cebfc38dcc5d0f213afb",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSilentSetup.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 136909152,
+    "Sha256": "de538a5470057d2f10169978dd4991b38ef177cd70c5195f865149571124fd41",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSilentSetup32.exe"
+  },
+  {
+    "Version": "1.101.66",
+    "Date": "2026-12-16",
+    "Size": 156202848,
+    "Sha256": "dac421f0a72b0dc52944ca6ff5079500ef284ff9613c90286fb995ba7aa7a057",
+    "Architecture": "x86",
+    "InstallerType": "Standalone",
+    "Type": "exe",
+    "URI": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveOriginStandaloneSilentSetupArm64.exe"
   }
 ]

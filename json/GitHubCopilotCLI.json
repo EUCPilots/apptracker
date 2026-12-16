@@ -1,42 +1,42 @@
 [
   {
-    "Version": "1.0.127",
-    "Date": "2026-12-14",
-    "Size": 149639168,
-    "Sha256": "9c9ca427886e0a305dab86fae2def75fd774c3f2fd2772e6c33e891db122ee57",
+    "Version": "1.0.128",
+    "Date": "2026-12-15",
+    "Size": 150339584,
+    "Sha256": "26a77787fe2713563b8f38fbd78571d3d500d3c87adf09227297299107c00997",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-arm64.msi"
+    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-arm64.msi"
   },
   {
-    "Version": "1.0.127",
-    "Date": "2026-12-14",
-    "Size": 146104320,
-    "Sha256": "7e0b96a729ca8e72a97928bedfc03edfe1b795d9658108ceeab3a2eecf2a1a57",
+    "Version": "1.0.128",
+    "Date": "2026-12-15",
+    "Size": 146616320,
+    "Sha256": "6df22450a0740a7d15f6133079a6eb9f88133e3f8ce8e3c8e7bc459377c43d28",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-x64.msi"
+    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-x64.msi"
   },
   {
-    "Version": "1.0.127",
-    "Date": "2026-12-14",
-    "Size": 155332741,
-    "Sha256": "4adf62256a93eb8e483d4a3398c6b198ef949092040c90467b73834267a25f15",
+    "Version": "1.0.128",
+    "Date": "2026-12-15",
+    "Size": 155898597,
+    "Sha256": "0190e44c74fa3db35f86763f9436124322e224d2326e00b07fece6b0b43fb579",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-arm64.zip"
+    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-win32-arm64.zip"
   },
   {
-    "Version": "1.0.127",
-    "Date": "2026-12-14",
-    "Size": 152321131,
-    "Sha256": "f69c2f743bb9ae99e8b7b6fc6af4d756c0067c96160119264fe4b037598e9355",
+    "Version": "1.0.128",
+    "Date": "2026-12-15",
+    "Size": 152796417,
+    "Sha256": "1ae82eb2df4861f198b94fab2c4293fff50ea54a2c212d11698019ce3b32c034",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-x64.zip"
+    "URI": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-win32-x64.zip"
   }
 ]

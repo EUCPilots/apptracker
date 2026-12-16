@@ -9902,15 +9902,11 @@
           "name": "Rainmeter",
           "publisher": "Rainmeter",
           "architectures": [
-            "x86"
+            "x64"
           ]
         }
       ],
-      "wingetByArchitecture": {
-        "x86": [
-          "Rainmeter.Rainmeter"
-        ]
-      }
+      "wingetByArchitecture": {}
     },
     "Rambox": {
       "application": "Rambox Rambox",
