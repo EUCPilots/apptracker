@@ -1,32 +1,32 @@
 [
   {
-    "Version": "2.107.0",
-    "Date": "2026-12-10",
-    "Size": 14008320,
-    "Sha256": "d0274eac28af7bb8d3eb1dcdbb02f141b9042edddc8ca099410f0ca97a88fae8",
+    "Version": "2.108.0",
+    "Date": "2026-12-16",
+    "Size": 14032896,
+    "Sha256": "024b247ddbd39e8e3b565db15eff251ef6e575a2d2b3ef3520fdcb8c104c2d70",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_arm64.msi"
+    "URI": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.msi"
   },
   {
-    "Version": "2.107.0",
-    "Date": "2026-12-10",
-    "Size": 15630336,
-    "Sha256": "39d8cbd398495afdd6bf9308709e5cc0ca5b7d1d6972092b95fb094adfb190ca",
+    "Version": "2.108.0",
+    "Date": "2026-12-16",
+    "Size": 15667200,
+    "Sha256": "1b2c948f86d2735862ba60198e206139b8e1ddfe26e88f14d8278da8495dfa5c",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.msi"
+    "URI": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.msi"
   },
   {
-    "Version": "2.107.0",
-    "Date": "2026-12-10",
-    "Size": 15015936,
-    "Sha256": "dc8461f8ce1cc13235070bc7d3d2c69c28f7865d8b7fd70e16ca35c1e7cab3e0",
+    "Version": "2.108.0",
+    "Date": "2026-12-16",
+    "Size": 15044608,
+    "Sha256": "fec32102e173bb24457648a928e3bd74b1a60cbe26963777991de3d3224deefc",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_386.msi"
+    "URI": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_386.msi"
   }
 ]

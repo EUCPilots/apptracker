@@ -1,31 +1,31 @@
 [
   {
-    "Version": "5.0.0",
+    "Version": "5.0.1",
     "Release": "Stable",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.0-x64.exe"
+    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.exe"
   },
   {
-    "Version": "5.0.0",
+    "Version": "5.0.1",
     "Release": "Stable",
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.0-x64.msi"
+    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.msi"
   },
   {
-    "Version": "4.6.10",
+    "Version": "4.6.11",
     "Release": "Stable",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.exe"
+    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.11-x64.exe"
   },
   {
-    "Version": "4.6.10",
+    "Version": "4.6.11",
     "Release": "Stable",
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi"
+    "URI": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.11-x64.msi"
   },
   {
     "Version": "3.6.24",

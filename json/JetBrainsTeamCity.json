@@ -1,13 +1,13 @@
 [
   {
-    "Version": "2026.3",
-    "Build": "268273",
+    "Version": "2026.3.1",
+    "Build": "268456",
     "Edition": "TeamCity",
-    "Date": "2026-12-02",
-    "Sha256": "223c0f99e2e9b0ef775920c931eb027acd74bef952daea519578ec1308ce5b87",
-    "Size": 1651314192,
+    "Date": "2026-12-17",
+    "Sha256": "c448a27c97f8b7c2c8a33f40dc526c2b663e3ea923e396956106fa353c0e801c",
+    "Size": 1668824824,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/teamcity/TeamCity-2026.3.exe"
+    "URI": "https://download.jetbrains.com/teamcity/TeamCity-2026.3.1.exe"
   }
 ]

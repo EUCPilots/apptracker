@@ -1,12 +1,12 @@
 [
   {
-    "Version": "3.14",
-    "Date": "2026-11-12",
-    "Size": 43319296,
-    "Sha256": "7794998679a6afa1d7c3f7adee689aa17ed75e8a06faf2ed7c60a303bccfcf23",
+    "Version": "3.15",
+    "Date": "2026-12-17",
+    "Size": 45932544,
+    "Sha256": "ee057ff19edd83e57af263ec9cc3bfe4a788571f0d90640ce7069ec14ab051a1",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.msi"
+    "URI": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi"
   }
 ]

@@ -1,32 +1,32 @@
 [
   {
-    "Version": "161.0.8219.4",
-    "Revision": "1772400",
-    "Channel": "Beta",
-    "Architecture": "x64",
-    "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8219.4/win64/chrome-headless-shell-win64.zip"
-  },
-  {
-    "Version": "161.0.8219.4",
-    "Revision": "1772400",
+    "Version": "162.0.8221.0",
+    "Revision": "1774531",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8219.4/win64/chrome-headless-shell-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8221.0/win64/chrome-headless-shell-win64.zip"
   },
   {
-    "Version": "161.0.8219.4",
-    "Revision": "1772400",
-    "Channel": "Beta",
+    "Version": "162.0.8221.0",
+    "Revision": "1774531",
+    "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8219.4/win32/chrome-headless-shell-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8221.0/win32/chrome-headless-shell-win32.zip"
   },
   {
     "Version": "161.0.8219.4",
     "Revision": "1772400",
-    "Channel": "Canary",
+    "Channel": "Beta",
+    "Architecture": "x64",
+    "Type": "zip",
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8219.4/win64/chrome-headless-shell-win64.zip"
+  },
+  {
+    "Version": "161.0.8219.4",
+    "Revision": "1772400",
+    "Channel": "Beta",
     "Architecture": "x86",
     "Type": "zip",
     "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8219.4/win32/chrome-headless-shell-win32.zip"

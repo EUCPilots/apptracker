@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.9.0.26",
-    "Date": "2026-12-10",
-    "Size": 3951644,
-    "Sha256": "5804a06c442f7439d65c4dd9898a418c592fbbdcee491a2a509db9c57f6a4b47",
+    "Version": "2.9.0.27",
+    "Date": "2026-12-17",
+    "Size": 3957927,
+    "Sha256": "175687d929cbc9cc71f19ab909ba1e1ce1d9ac1e446c95463b7ace5da7deecd4",
     "Architecture": "any",
     "InstallerType": "Default",
     "Type": "msixbundle",
-    "URI": "https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.26/XmlNotepadPackage_2.9.0.26_AnyCPU.msixbundle"
+    "URI": "https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.27/XmlNotepadPackage_2.9.0.27_AnyCPU.msixbundle"
   },
   {
-    "Version": "2.9.0.26",
-    "Date": "2026-12-10",
-    "Size": 2541244,
-    "Sha256": "c08fe538a22f012b6bfbcfa1367a008ad33e7c0e9017b501fbe51842124025c4",
+    "Version": "2.9.0.27",
+    "Date": "2026-12-17",
+    "Size": 2541302,
+    "Sha256": "fbe9c8cd89ccd7536e9e748b176495423f9933c490090040b6646fe63d410df6",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.26/XmlNotepadSetup.zip"
+    "URI": "https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.27/XmlNotepadSetup.zip"
   }
 ]

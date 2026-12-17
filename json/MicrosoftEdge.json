@@ -1,6 +1,18 @@
 [
   {
     "Version": "161.0.4465.0",
+    "Date": "2026-12-17",
+    "Channel": "Dev",
+    "Release": "Enterprise",
+    "Expiry": "2027-03-17",
+    "SHA256": "3AAA968C826584D6CCA1784D661E388153268E613147EFD2EA5F860B94CC8156",
+    "Size": 271.32,
+    "Architecture": "arm64",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9121a45-ec14-4ac6-be8c-7022e789d8ca/MicrosoftEdgeDevEnterpriseARM64.msi"
+  },
+  {
+    "Version": "161.0.4465.0",
     "Date": "2026-12-16",
     "Channel": "Dev",
     "Release": "Enterprise",
@@ -22,18 +34,6 @@
     "Architecture": "x86",
     "Type": "msi",
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/253cfc1f-7f5d-4698-af05-4415d64b5f83/MicrosoftEdgeDevEnterpriseX86.msi"
-  },
-  {
-    "Version": "161.0.4451.0",
-    "Date": "2026-12-09",
-    "Channel": "Dev",
-    "Release": "Enterprise",
-    "Expiry": "2027-03-09",
-    "SHA256": "3F8C5AF17C6B049EBCE11431BB68E513F4226D707A0DF3E5474DC0CB84C64490",
-    "Size": 270.94,
-    "Architecture": "arm64",
-    "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/89ceb4c9-37fa-4476-a373-79f88abaee4b/MicrosoftEdgeDevEnterpriseARM64.msi"
   },
   {
     "Version": "160.0.4443.21",

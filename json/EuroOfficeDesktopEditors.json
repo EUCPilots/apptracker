@@ -1,42 +1,42 @@
 [
   {
-    "Version": "9.3.8",
-    "Date": "2026-11-13",
-    "Size": 428908007,
-    "Sha256": "de550aaf3ed09af57fd2b133fa85eb36f5e44690a3f5f3fbeebb5c6bdbfbc3b5",
+    "Version": "9.3.9",
+    "Date": "2026-12-17",
+    "Size": 429711763,
+    "Sha256": "5209db6cd9c9e262bbfe67a35918681a32034b8f84abeef74d8450eed8481211",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.8/Euro-Office-DesktopEditors-9.3.8-0-windows-arm64.exe"
+    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/Euro-Office-DesktopEditors-9.3.9-0-windows-arm64.exe"
   },
   {
-    "Version": "9.3.8",
-    "Date": "2026-11-13",
-    "Size": 457143524,
-    "Sha256": "2d5ba10dd903d1043c57cf2764da3b9cea78511e99a4ee001cd37f048e62ad7d",
+    "Version": "9.3.9",
+    "Date": "2026-12-17",
+    "Size": 457966748,
+    "Sha256": "4bf92b1c84293140c080f1839bf12fef614f1411d0eb3585cb21a7e2bef06626",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.8/Euro-Office-DesktopEditors-9.3.8-0-windows-x64.exe"
+    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/Euro-Office-DesktopEditors-9.3.9-0-windows-x64.exe"
   },
   {
-    "Version": "9.3.8",
-    "Date": "2026-11-13",
-    "Size": 751725433,
-    "Sha256": "63140af2199c1cc94579540448c9fd41a1fe1c5f93e2b28388b313a08d6077d9",
+    "Version": "9.3.9",
+    "Date": "2026-12-17",
+    "Size": 752887599,
+    "Sha256": "164c4c6dd600e1f03497ec3bd0ac0feed0d8b51a5adee66cd9c5316c88c131cd",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.8/Euro-Office-DesktopEditors-9.3.8-0-windows-arm64.zip"
+    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/Euro-Office-DesktopEditors-9.3.9-0-windows-arm64.zip"
   },
   {
-    "Version": "9.3.8",
-    "Date": "2026-11-13",
-    "Size": 771667202,
-    "Sha256": "abb6c881cd3ecc8e4bb4bb32e8b633dd11baf95bb285804ac318773959bd7a55",
+    "Version": "9.3.9",
+    "Date": "2026-12-17",
+    "Size": 772928483,
+    "Sha256": "e9f395b93e401a3b49c2bda51923b7b281290a6d7c6b5f8622ac64805669eb14",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.8/Euro-Office-DesktopEditors-9.3.8-0-windows-x64.zip"
+    "URI": "https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/Euro-Office-DesktopEditors-9.3.9-0-windows-x64.zip"
   }
 ]

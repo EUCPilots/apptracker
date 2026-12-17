@@ -2,6 +2,12 @@
   {
     "Version": "161.0.4465.0",
     "Channel": "Dev",
+    "Architecture": "arm64",
+    "URI": "https://msedgedriver.microsoft.com/161.0.4465.0/edgedriver_arm64.zip"
+  },
+  {
+    "Version": "161.0.4465.0",
+    "Channel": "Dev",
     "Architecture": "x64",
     "URI": "https://msedgedriver.microsoft.com/161.0.4465.0/edgedriver_win64.zip"
   },
