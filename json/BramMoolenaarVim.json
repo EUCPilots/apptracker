@@ -1,62 +1,62 @@
 [
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 11239355,
-    "Sha256": "e674325dd61db94c81d314336b9b6cd6043b2d370a03dc37e8712772c8244cbb",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 11240917,
+    "Sha256": "c473d313c424ebf1ef86fc7c1048362274f6d22ca6bd6f459b7608cea8d09941",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_arm64.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_arm64.exe"
   },
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 11251464,
-    "Sha256": "0ed12619cf938bcc27f01e918810975cd17bf20d1c2a9bf5acde1f7d3729fdf8",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 11253024,
+    "Sha256": "04ed7afcf5f174ea9fa5cca9e5ae2cafd05ee27394245885f8af1e058f9025f9",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_arm64_signed.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_arm64_signed.exe"
   },
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 12487875,
-    "Sha256": "345226381a9583e81e6037460154416d5af0db91c7c21b6ce1973977ad688091",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 12489075,
+    "Sha256": "7c1ede47471cfe1df315ab61527f5d7186ef203138da4a7e502839fcaa021deb",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x64.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x64.exe"
   },
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 12499984,
-    "Sha256": "501c1e84c89f8a69f9f79b1d2e246bea5a7c22e26c0edae3b81b47ce6a98005e",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 12501184,
+    "Sha256": "23b3b8e9548ef3346f4c55fda7d99e915ba92b614ebfd96d9695d37f75f923f8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x64_signed.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x64_signed.exe"
   },
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 11644263,
-    "Sha256": "8dbe1c710ad2247d1b2ebd1c140f63d44c87df4d74dd5fb154386856b9afff8a",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 11643016,
+    "Sha256": "4f01d13edea172813fc44edde59f9f85aac22026c999efd9d3f59a01489e5a9f",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x86.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x86.exe"
   },
   {
-    "Version": "9.2.1536",
-    "Date": "2026-12-17",
-    "Size": 11656368,
-    "Sha256": "90aa2f02584d93cc47586f155491eb233a920cf1be12733720e7732b0ea30fe9",
+    "Version": "9.2.1541",
+    "Date": "2026-12-18",
+    "Size": 11655120,
+    "Sha256": "3112fe373168b06d46ecf2a5ed88f17c219f1359f54a3e0be09a175b6d1b6f2d",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x86_signed.exe"
+    "URI": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x86_signed.exe"
   }
 ]

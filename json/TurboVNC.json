@@ -1,22 +1,22 @@
 [
   {
-    "Version": "3.3.2",
-    "Date": "2026-11-22",
-    "Size": 41589824,
-    "Sha256": "0e0a94749d34947ae407feeb816c122d73acb0b824069818e976ba2915b1c816",
+    "Version": "3.3.3",
+    "Date": "2026-12-17",
+    "Size": 41591056,
+    "Sha256": "c12918555d68a0539825f89b480d7b845396c636bbba084fccc0df6cf32f63c0",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/TurboVNC/turbovnc/releases/download/3.3.2/TurboVNC-3.3.2-arm64.exe"
+    "URI": "https://github.com/TurboVNC/turbovnc/releases/download/3.3.3/TurboVNC-3.3.3-arm64.exe"
   },
   {
-    "Version": "3.3.2",
-    "Date": "2026-11-22",
-    "Size": 43123824,
-    "Sha256": "cd7a88a7e45cd5491626041717d0cc6326082061326b87ad3b76f9d3568b41e1",
+    "Version": "3.3.3",
+    "Date": "2026-12-17",
+    "Size": 43125256,
+    "Sha256": "c8e1cb1b7e8977ed26d9f6b9a7d8f13a850f27895bb609fe6dd3f42a39c513e3",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/TurboVNC/turbovnc/releases/download/3.3.2/TurboVNC-3.3.2-x64.exe"
+    "URI": "https://github.com/TurboVNC/turbovnc/releases/download/3.3.3/TurboVNC-3.3.3-x64.exe"
   }
 ]

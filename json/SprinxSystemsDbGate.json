@@ -22,16 +22,6 @@
   {
     "Version": "7.4.0",
     "Date": "2026-12-17",
-    "Size": 165994560,
-    "Sha256": "334db3401ca049fac59a730e735410017fb7bbc5802b50b1f873250776456265",
-    "Architecture": "x64",
-    "InstallerType": "Premium",
-    "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-win_x64.exe"
-  },
-  {
-    "Version": "7.4.0",
-    "Date": "2026-12-17",
     "Size": 151198840,
     "Sha256": "0348915a3646b6f75fcb518187ddbd498393becbdf6db05ab81a21efb9915971",
     "Architecture": "x64",
@@ -44,10 +34,20 @@
     "Date": "2026-12-17",
     "Size": 165994560,
     "Sha256": "334db3401ca049fac59a730e735410017fb7bbc5802b50b1f873250776456265",
-    "Architecture": "x86",
+    "Architecture": "x64",
     "InstallerType": "Premium",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-win_x64.exe"
+  },
+  {
+    "Version": "7.4.0",
+    "Date": "2026-12-17",
+    "Size": 295658696,
+    "Sha256": "1a10b895900c346bba3c06ff2b86e6f4fb0caa4a34a72a58e00851644ccf4ddb",
+    "Architecture": "x86",
+    "InstallerType": "Default",
+    "Type": "exe",
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win.exe"
   },
   {
     "Version": "7.4.0",
@@ -62,11 +62,11 @@
   {
     "Version": "7.4.0",
     "Date": "2026-12-17",
-    "Size": 295658696,
-    "Sha256": "1a10b895900c346bba3c06ff2b86e6f4fb0caa4a34a72a58e00851644ccf4ddb",
+    "Size": 165994560,
+    "Sha256": "334db3401ca049fac59a730e735410017fb7bbc5802b50b1f873250776456265",
     "Architecture": "x86",
-    "InstallerType": "Default",
+    "InstallerType": "Premium",
     "Type": "exe",
-    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win.exe"
+    "URI": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest.exe"
   }
 ]

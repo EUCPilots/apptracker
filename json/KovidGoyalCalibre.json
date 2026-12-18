@@ -1,32 +1,32 @@
 [
   {
-    "Version": "9.20.0",
-    "Date": "2026-12-04",
-    "Size": 264527112,
-    "Sha256": "319e1f0c11f3018feb06b4c5527bf42033820f75695d4d38947deeefcaea3338",
+    "Version": "9.21.0",
+    "Date": "2026-12-18",
+    "Size": 264791304,
+    "Sha256": "460a2a71734c3933c033edbec0fe1e164158efe582c79127f4f1a87a452eb6f5",
     "Architecture": "x86",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-portable-installer-9.20.0.exe"
+    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe"
   },
   {
-    "Version": "9.20.0",
-    "Date": "2026-12-04",
-    "Size": 269877248,
-    "Sha256": "a7826f6956db13fef826d7985f4e116544c41ccd902dd85062e2c3191467059e",
+    "Version": "9.21.0",
+    "Date": "2026-12-18",
+    "Size": 269778944,
+    "Sha256": "0b78cc01473757d9c75c7a3abe854e352f897c43a0f7bcdceeab7ea3fdd81b2d",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-arm64-9.20.0.msi"
+    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-arm64-9.21.0.msi"
   },
   {
-    "Version": "9.20.0",
-    "Date": "2026-12-04",
-    "Size": 296718336,
-    "Sha256": "bfc1e32611813f39241e297ad90c174cf80b27cda0003cbde904dbd19e20ca3b",
+    "Version": "9.21.0",
+    "Date": "2026-12-18",
+    "Size": 296878080,
+    "Sha256": "7cf0b104dc427adebd89284b6d3324da687be29a14a956ec734c14557d9d682c",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-64bit-9.20.0.msi"
+    "URI": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-64bit-9.21.0.msi"
   }
 ]

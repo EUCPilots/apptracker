@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.213",
+    "Version": "2026.3.2",
+    "Build": "263.9005.87",
     "Edition": "WebStorm",
-    "Date": "2026-12-08",
-    "Sha256": "42a863590aad0e1dec91acb9428283c1387c75e71453a3b42ed81cf9a1ff4478",
-    "Size": 1011519464,
+    "Date": "2026-12-17",
+    "Sha256": "a8251902f644a24d2d29e3cde289b7076d394beeeb29e18baa46064f4f5a522b",
+    "Size": 1020632520,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2-aarch64.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.213",
+    "Version": "2026.3.2",
+    "Build": "263.9005.87",
     "Edition": "WebStorm",
-    "Date": "2026-12-08",
-    "Sha256": "48551dc76a1b01903e9fadb0f079dbe82118b97bdc43c15b2a5fd27bcfaa2c09",
-    "Size": 1015495112,
+    "Date": "2026-12-17",
+    "Sha256": "1a2925b26a3ec473c9bf98d2b75ec217ad2484229b5af5cbcdfe2cc4295af749",
+    "Size": 1025384408,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.exe"
+    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.213",
+    "Version": "2026.3.2",
+    "Build": "263.9005.87",
     "Edition": "WebStorm",
-    "Date": "2026-12-08",
-    "Sha256": "8e957aab97918d2532c99ef7c89975ad8dbe6a0a3c1a3b6a2b99c0fd8f0ab7fe",
-    "Size": 1336829931,
+    "Date": "2026-12-17",
+    "Sha256": "952443ac293039cbdb09ef1167ae19f825a93a1b57c071e326e969e22a7c9881",
+    "Size": 1352751180,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.win.zip"
+    "URI": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.win.zip"
   }
 ]

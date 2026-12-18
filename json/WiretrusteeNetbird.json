@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.85.1",
-    "Date": "2026-12-11",
-    "Size": 18682392,
-    "Sha256": "f8dacc807e1a0fb8e7f01592e2809a21375b7786cdf26a343bd5e4c25a680dab",
+    "Version": "0.85.2",
+    "Date": "2026-12-17",
+    "Size": 18677496,
+    "Sha256": "a22cfaefebadac0df687a0a6480fe42fd4a1ba7e3b788d6dcd596bc9d1c9bb27",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_installer_0.85.1_windows_arm64.exe"
+    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_arm64.exe"
   },
   {
-    "Version": "0.85.1",
-    "Date": "2026-12-11",
-    "Size": 21449240,
-    "Sha256": "67fb7122a5749c828d98f4837e9ca206859b5775e6113262b7ecfb0d4651662a",
+    "Version": "0.85.2",
+    "Date": "2026-12-17",
+    "Size": 21443400,
+    "Sha256": "6ea240889a2bd59d7c889cf63374dd9014ec43e42ecf7f01a3729265ff3c1806",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_installer_0.85.1_windows_amd64.exe"
+    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_amd64.exe"
   },
   {
-    "Version": "0.85.1",
-    "Date": "2026-12-11",
-    "Size": 21827584,
-    "Sha256": "0f7da619bbbdbf677ebf4cee5002b5c7088003d47c0cc396e4b4ba1242109539",
+    "Version": "0.85.2",
+    "Date": "2026-12-17",
+    "Size": 21835776,
+    "Sha256": "84939e03a235420cce4aa404e5ed5057031bc07df2c6c7132825dbd862d99cfc",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_installer_0.85.1_windows_arm64.msi"
+    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_arm64.msi"
   },
   {
-    "Version": "0.85.1",
-    "Date": "2026-12-11",
-    "Size": 24236032,
-    "Sha256": "fc6935d8e83795ea08b0524a0ef2de48fa4156839492325efd955d6e8923b459",
+    "Version": "0.85.2",
+    "Date": "2026-12-17",
+    "Size": 24231936,
+    "Sha256": "5cbb8a758ef546626ba5c2819942167de3a5db85b1bd2b96b5512c2b35edd445",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_installer_0.85.1_windows_amd64.msi"
+    "URI": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_amd64.msi"
   }
 ]

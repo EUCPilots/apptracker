@@ -1,46 +1,46 @@
 [
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.151",
+    "Version": "2026.3.2",
+    "Build": "263.9005.89",
     "Edition": "Gateway",
-    "Date": "2026-12-04",
-    "Sha256": "7d9beb9ca5455627531b8dbbaf81cd8246866be567b25dd2964f87f7b59da405",
-    "Size": 241309672,
+    "Date": "2026-12-17",
+    "Sha256": "3f04ca19fa994572feba6701ab0c2b8395db57b88775bd79d3eb853415f82d14",
+    "Size": 242091744,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.2-aarch64.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.151",
+    "Version": "2026.3.2",
+    "Build": "263.9005.89",
     "Edition": "Gateway",
-    "Date": "2026-12-04",
-    "Sha256": "0ef336b3b90bcffcb413f853d9056edc42f3d16ace29a43fb8849bd8b0393be4",
-    "Size": 257061088,
+    "Date": "2026-12-17",
+    "Sha256": "828e41a21f2ce3ec8af8d6ac7e2ce5cb4d12032ec41c3d08b791490c41971864",
+    "Size": 257871000,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.1.exe"
+    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.2.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.151",
+    "Version": "2026.3.2",
+    "Build": "263.9005.89",
     "Edition": "Gateway",
-    "Date": "2026-12-04",
-    "Sha256": "fa7bc6498d47e909795c30549b51eb2449b81950d67ef797798d99548f5b5cb1",
-    "Size": 334759505,
+    "Date": "2026-12-17",
+    "Sha256": "3d6f21ae84cc31517b6134832fb06d2295e4799d1c89b1828af94ce87a61f377",
+    "Size": 335947678,
     "Architecture": "arm64",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.1-aarch64.win.zip"
+    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.2-aarch64.win.zip"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.151",
+    "Version": "2026.3.2",
+    "Build": "263.9005.89",
     "Edition": "Gateway",
-    "Date": "2026-12-04",
-    "Sha256": "85c2999f1a3f62cc41b51a71cdcd6d6112715501b0bc227e605d8933c6435304",
-    "Size": 355174219,
+    "Date": "2026-12-17",
+    "Sha256": "c4df0cea480ea7f4ce6d2e0886a97a494989e36bca0833f98a5ea215b580a946",
+    "Size": 356391037,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.1.win.zip"
+    "URI": "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-2026.3.2.win.zip"
   }
 ]

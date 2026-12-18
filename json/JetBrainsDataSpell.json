@@ -1,24 +1,24 @@
 [
   {
-    "Version": "2026.1.3.2",
-    "Build": "261.27258.166",
+    "Version": "2026.1.3.3",
+    "Build": "261.27258.215",
     "Edition": "DataSpell",
-    "Date": "2026-11-24",
-    "Sha256": "9de574ea73e9ebf5d962b0f9fda31159071c72492edb2377d6224e387021325b",
-    "Size": 1002220544,
+    "Date": "2026-12-17",
+    "Sha256": "dd0fa6d3c3492d7968b09760c6d121e43c4e6c655c458639fe5f521b8f007e2f",
+    "Size": 1003489736,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/python/dataspell-2026.1.3.2-aarch64.exe"
+    "URI": "https://download.jetbrains.com/python/dataspell-2026.1.3.3-aarch64.exe"
   },
   {
-    "Version": "2026.1.3.2",
-    "Build": "261.27258.166",
+    "Version": "2026.1.3.3",
+    "Build": "261.27258.215",
     "Edition": "DataSpell",
-    "Date": "2026-11-24",
-    "Sha256": "f5aef42297448b22f95e5af58cc020837cf07dca73d949eae51c26ab9fe72435",
-    "Size": 1002867128,
+    "Date": "2026-12-17",
+    "Sha256": "b69c296bfc5779c5434d55068184b9a92e4092b9dfc7c3e1a1cd68fb7a5ab937",
+    "Size": 1004136184,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/python/dataspell-2026.1.3.2.exe"
+    "URI": "https://download.jetbrains.com/python/dataspell-2026.1.3.3.exe"
   }
 ]

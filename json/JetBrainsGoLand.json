@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.214",
+    "Version": "2026.3.2",
+    "Build": "263.9005.82",
     "Edition": "GoLand",
-    "Date": "2026-12-07",
-    "Sha256": "645058ee110d33ecf062a130e19b51bbfd78eff84521a5670542ae06ce65b6d8",
-    "Size": 1077201880,
+    "Date": "2026-12-17",
+    "Sha256": "bf7ee37550dedb9d4a90cbfcd77b0089fac616594a6e251908a14add46cf8613",
+    "Size": 1085335800,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/go/goland-2026.3.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/go/goland-2026.3.2-aarch64.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.214",
+    "Version": "2026.3.2",
+    "Build": "263.9005.82",
     "Edition": "GoLand",
-    "Date": "2026-12-07",
-    "Sha256": "78850c24faff0b6b4192b9c468c8afcb0c60e8c85a5fbc25412a21f14f71f1c4",
-    "Size": 1081075160,
+    "Date": "2026-12-17",
+    "Sha256": "f0d34a4edcf943167b9f958f8e68c247b8feb748c579c42e3495228b828b4d56",
+    "Size": 1089988496,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/go/goland-2026.3.1.exe"
+    "URI": "https://download.jetbrains.com/go/goland-2026.3.2.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.214",
+    "Version": "2026.3.2",
+    "Build": "263.9005.82",
     "Edition": "GoLand",
-    "Date": "2026-12-07",
-    "Sha256": "ec9e72b5ce5dc1aadd0742fb23900da560a4e4fee7931d30d0d8b5e0344759d7",
-    "Size": 1454433992,
+    "Date": "2026-12-17",
+    "Sha256": "9f618c398ee2a5ee57314c9772354696ef83151b627863cc903e8ae103fa408e",
+    "Size": 1468771773,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/go/goland-2026.3.1.win.zip"
+    "URI": "https://download.jetbrains.com/go/goland-2026.3.2.win.zip"
   }
 ]

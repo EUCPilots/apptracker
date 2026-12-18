@@ -1,47 +1,47 @@
 [
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.194",
+    "Version": "2026.3.2",
+    "Build": "263.9005.85",
     "Edition": "PyCharm Professional",
-    "Date": "2026-12-07",
-    "Sha256": "f4bbcb02c44970c1c80ee03f74e28028971599cf360c81deb982e01ca8564ff5",
-    "Size": 1085319096,
+    "Date": "2026-12-17",
+    "Sha256": "12c5b2db62a6cc023fd38e7e2389296aea2ad39fbbe9dfb5487f6800aadd2c21",
+    "Size": 1103131464,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.1-aarch64.exe"
+    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.2-aarch64.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.194",
+    "Version": "2026.3.2",
+    "Build": "263.9005.85",
     "Edition": "PyCharm Professional",
-    "Date": "2026-12-07",
-    "Sha256": "707310f987a8d6b48c7d6ad3967813c60da8fd93c621f21f87f9957f4db4684b",
-    "Size": 1089713608,
+    "Date": "2026-12-17",
+    "Sha256": "0c6811883975ee155a9e74ed06d782febc421464f02f80725d4bd2c565993395",
+    "Size": 1109023648,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.1.exe"
+    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.2.exe"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.194",
+    "Version": "2026.3.2",
+    "Build": "263.9005.85",
     "Edition": "PyCharm Professional",
-    "Date": "2026-12-07",
-    "Sha256": "2d65380e23bb6b1bf1be1724694c54706dfb0af63d8591022ea473d2ea08d37e",
-    "Size": 1475982276,
+    "Date": "2026-12-17",
+    "Sha256": "f2b9cffefd4203cfd0a900c9acaa1a01c08f1e2e1a0bca35618e35c975e8a35f",
+    "Size": 1505427490,
     "Architecture": "arm64",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.1-aarch64.win.zip"
+    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.2-aarch64.win.zip"
   },
   {
-    "Version": "2026.3.1",
-    "Build": "263.8311.194",
+    "Version": "2026.3.2",
+    "Build": "263.9005.85",
     "Edition": "PyCharm Professional",
-    "Date": "2026-12-07",
-    "Sha256": "e6ab9f92a0cbe696f9d96f4357acff3f761bae3cdbd87be0e2eb750980d71ec7",
-    "Size": 1481949054,
+    "Date": "2026-12-17",
+    "Sha256": "5cb0a6713539f5010fa22d73757d5479c9572837c475964da75fc1385df568c5",
+    "Size": 1512753117,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.1.win.zip"
+    "URI": "https://download.jetbrains.com/python/pycharm-2026.3.2.win.zip"
   },
   {
     "Version": "2025.3",

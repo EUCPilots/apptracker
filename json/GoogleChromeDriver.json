@@ -1,19 +1,19 @@
 [
   {
-    "Version": "162.0.8221.0",
-    "Revision": "1774531",
+    "Version": "162.0.8224.0",
+    "Revision": "1777035",
     "Channel": "Canary",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8221.0/win64/chromedriver-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8224.0/win64/chromedriver-win64.zip"
   },
   {
-    "Version": "162.0.8221.0",
-    "Revision": "1774531",
+    "Version": "162.0.8224.0",
+    "Revision": "1777035",
     "Channel": "Canary",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8221.0/win32/chromedriver-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/162.0.8224.0/win32/chromedriver-win32.zip"
   },
   {
     "Version": "161.0.8219.4",
@@ -48,19 +48,19 @@
     "URI": "https://storage.googleapis.com/chrome-for-testing-public/161.0.8212.0/win32/chromedriver-win32.zip"
   },
   {
-    "Version": "159.0.8154.107",
+    "Version": "159.0.8154.112",
     "Revision": "1739869",
     "Channel": "Stable",
     "Architecture": "x64",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.107/win64/chromedriver-win64.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip"
   },
   {
-    "Version": "159.0.8154.107",
+    "Version": "159.0.8154.112",
     "Revision": "1739869",
     "Channel": "Stable",
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.107/win32/chromedriver-win32.zip"
+    "URI": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win32/chromedriver-win32.zip"
   }
 ]

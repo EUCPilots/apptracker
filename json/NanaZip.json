@@ -1,22 +1,22 @@
 [
   {
-    "Version": "7.0.1882.0",
-    "Date": "2026-10-26",
-    "Size": 12442763,
-    "Sha256": "73ed4a546ecc792219e60447d906e18ebc35b241c48bbcc30fd2f0e2850a01da",
+    "Version": "7.0.1935.0",
+    "Date": "2026-12-18",
+    "Size": 12760553,
+    "Sha256": "4d24a30f7957b67d86fcbf132d6e41a6c2049b4e81f61bc64ebb7cae3f84753a",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msixbundle",
-    "URI": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZipPreview_7.0.1882.0.msixbundle"
+    "URI": "https://github.com/M2Team/NanaZip/releases/download/7.0.1935.0/NanaZipPreview_7.0.1935.0.msixbundle"
   },
   {
-    "Version": "7.0.1882.0",
-    "Date": "2026-10-26",
-    "Size": 12293079,
-    "Sha256": "c32c33e5a59a0d02db89f1e85889f942cd7b22ad81110289214187c20e2b6168",
+    "Version": "7.0.1935.0",
+    "Date": "2026-12-18",
+    "Size": 12610492,
+    "Sha256": "7b1944649655e0d1ca908d5793410afd56755ff702718b8f87142f1fad839ca1",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msixbundle",
-    "URI": "https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0.msixbundle"
+    "URI": "https://github.com/M2Team/NanaZip/releases/download/7.0.1935.0/NanaZip_7.0.1935.0.msixbundle"
   }
 ]
