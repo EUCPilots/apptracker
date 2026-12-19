@@ -1,22 +1,22 @@
 [
   {
-    "Version": "2.3.6",
-    "Date": "2026-12-11",
-    "Size": 183654320,
-    "Sha256": "2a74c8e627574e172dd0f550cca44647e82b898f95b03402c566a24e5b5b28b9",
+    "Version": "2.3.7",
+    "Date": "2026-12-18",
+    "Size": 183703984,
+    "Sha256": "de1617ad57a0254aa5d78558e80798c959a7bde7fc1789bd404c7fdbf93efe18",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.6/Nextcloud.Talk-windows-x64.exe"
+    "URI": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.7/Nextcloud.Talk-windows-x64.exe"
   },
   {
-    "Version": "2.3.6",
-    "Date": "2026-12-11",
-    "Size": 189431808,
-    "Sha256": "ed16582f97c050e6270517b5a061895cdc89e055231ca947726fcfd30f128800",
+    "Version": "2.3.7",
+    "Date": "2026-12-18",
+    "Size": 189485056,
+    "Sha256": "5f0aed9537f3228bee9376060c5d404159efea66f7208adbb6a8fefa9fc961ca",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.6/Nextcloud.Talk-windows-x64.msi"
+    "URI": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.7/Nextcloud.Talk-windows-x64.msi"
   }
 ]

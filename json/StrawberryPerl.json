@@ -1,12 +1,12 @@
 [
   {
-    "Version": "SP_54231_64bit",
-    "Date": "2026-08-17",
-    "Size": 210153216,
-    "Sha256": "b0adbd4f1b3fc0a91b96cdff647cabcb6d3dd4bf05d9ee6f4f4fb76913ac57cd",
+    "Version": "SP_54232_64bit",
+    "Date": "2026-12-18",
+    "Size": 210234172,
+    "Sha256": "c6b01fbd169127eacb312008ac87550cf1d1e871cf749ce3c13467ee1e8b446b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_54231_64bit/strawberry-perl-5.42.3.1-64bit.msi"
+    "URI": "https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_54232_64bit/strawberry-perl-5.42.3.2-64bit.msi"
   }
 ]

@@ -1,0 +1,51 @@
+[
+  {
+    "Version": "3.1.0",
+    "Language": "Danish",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_DA.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "Dutch",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_NL.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "English",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_EN.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "German",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_DE.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "Norwegian (Bokmal)",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_NB.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "Norwegian (Nynorsk)",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_NN.3.1.0.msi"
+  },
+  {
+    "Version": "3.1.0",
+    "Language": "Swedish",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://static.lingapps.dk/applications/appwriter/windows/AppWriterInstaller_SV.3.1.0.msi"
+  }
+]

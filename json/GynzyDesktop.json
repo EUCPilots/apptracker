@@ -1,11 +1,14 @@
 [
   {
-    "Version": "2.5.0",
-    "Date": "2020-05-25",
-    "Size": 126299800,
-    "Architecture": "x86",
-    "InstallerType": "Default",
+    "Version": "1.5.0",
+    "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://github.com/gynzy/gynzy-desktop-releases/releases/download/v2.5.0/GynzyDesktop.exe"
+    "URI": "https://files.gynzy.com/board-electron/gynzy/GynzyTeachingToolsSetup.exe"
+  },
+  {
+    "Version": "1.5.0",
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://files.gynzy.com/board-electron/gynzy/GynzyTeachingToolsSetup.msi"
   }
 ]

@@ -1,32 +1,32 @@
 [
   {
-    "Version": "4.5.1",
-    "Date": "2026-11-19",
-    "Size": 38305792,
-    "Sha256": "3a8f53140c781dc816a341543d76a20c5ae61304718ccff36d56cbb800e08108",
+    "Version": "4.5.2",
+    "Date": "2026-12-18",
+    "Size": 38297600,
+    "Sha256": "889039bcaa94caa4034a56ef67c1be4c2939cc1b817a560eeae1683a0eed475c",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-arm64.msi"
+    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.msi"
   },
   {
-    "Version": "4.5.1",
-    "Date": "2026-11-19",
-    "Size": 40579072,
-    "Sha256": "0041a25845bc8c399b42d20f836616cb0b7020a8605348c089563bbc0c023356",
+    "Version": "4.5.2",
+    "Date": "2026-12-18",
+    "Size": 40574976,
+    "Sha256": "87e40df3f28ab18e12f01e5baa9e76664a6ad2ac0d3d8aa5fd8ec4534676d69e",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-x86_64.msi"
+    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.msi"
   },
   {
-    "Version": "4.5.1",
-    "Date": "2026-11-19",
-    "Size": 38027264,
-    "Sha256": "60437068603a4f45fd2b8871e4539fa578f971fb11078b6856b4c782fe33fed2",
+    "Version": "4.5.2",
+    "Date": "2026-12-18",
+    "Size": 38023168,
+    "Sha256": "2c3d4fafb1fb1a9abc7eb7f31da4be833227eb8f29fbc01cc357052db76c0073",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-i386.msi"
+    "URI": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.msi"
   }
 ]

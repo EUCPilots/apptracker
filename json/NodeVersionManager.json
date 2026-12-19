@@ -1,42 +1,42 @@
 [
   {
-    "Version": "2.0.1",
-    "Date": "2026-10-02",
-    "Size": 10091312,
-    "Sha256": "3006e073069e289a16561bdd20f56a8d785429536e87c5e9031e8cb57bef7f46",
+    "Version": "2.1.0",
+    "Date": "2026-12-16",
+    "Size": 10305184,
+    "Sha256": "1da25fac04637eebcbbecce0460751e1f3175a93518bcb7fbb41efcad2fcfff3",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.0.1/nvm-2.0.1-arm64-setup.exe"
+    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-arm64-setup.exe"
   },
   {
-    "Version": "2.0.1",
-    "Date": "2026-10-02",
-    "Size": 14518568,
-    "Sha256": "a4e83f58d6b43cd5ee6d8f6442f667de113381e678366cadf29687ef82d628f0",
+    "Version": "2.1.0",
+    "Date": "2026-12-16",
+    "Size": 15080744,
+    "Sha256": "7b688a617180bb5dc3e5f0a6a9881daa9c1cc663cdb1cf586a08f3e8e3ef01f1",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.0.1/nvm-2.0.1-arm64-sync.exe"
+    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-arm64-sync.exe"
   },
   {
-    "Version": "2.0.1",
-    "Date": "2026-10-02",
-    "Size": 11065576,
-    "Sha256": "2ba6ab6290fdc7d1e608e76c97577ca6e1df772b2d59ab8ebc01e10788de8e57",
+    "Version": "2.1.0",
+    "Date": "2026-12-16",
+    "Size": 11276952,
+    "Sha256": "0c6a7508260606efe70cd4ab67bac75982f77bc520562728731f88a4be7cc473",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.0.1/nvm-2.0.1-x64-setup.exe"
+    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-x64-setup.exe"
   },
   {
-    "Version": "2.0.1",
-    "Date": "2026-10-02",
-    "Size": 16041768,
-    "Sha256": "4dcf4dc266c1a9448eb2a636d3da3916f531f54a98cec9e77f63e31b74dab42c",
+    "Version": "2.1.0",
+    "Date": "2026-12-16",
+    "Size": 16318248,
+    "Sha256": "f02dc8cd6bba997b0932965aa8ea5b5cf328a05201cee2e0ec02edbe96096c4f",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.0.1/nvm-2.0.1-x64-sync.exe"
+    "URI": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-x64-sync.exe"
   }
 ]

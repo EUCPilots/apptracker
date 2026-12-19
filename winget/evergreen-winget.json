@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
-    "applications": 610,
-    "matched": 483,
-    "unmatched": 127
+    "applications": 615,
+    "matched": 487,
+    "unmatched": 128
   },
   "applications": {
     "1Password": {
@@ -982,6 +982,28 @@
         ],
         "x86": [
           "Amazon.Corretto.8.JDK"
+        ]
+      }
+    },
+    "AmazonWorkSpacesClient": {
+      "application": "Amazon WorkSpaces Client",
+      "architectures": [
+        "x64"
+      ],
+      "match": "high",
+      "winget": [
+        {
+          "id": "Amazon.WorkspacesClient",
+          "name": "Amazon WorkSpaces",
+          "publisher": "Amazon Web Services, Inc",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "Amazon.WorkspacesClient"
         ]
       }
     },
@@ -2657,6 +2679,50 @@
       ],
       "wingetByArchitecture": {}
     },
+    "DellCommandECMI": {
+      "application": "Dell Command Endpoint Configure",
+      "architectures": [
+        "x64"
+      ],
+      "match": "medium",
+      "winget": [
+        {
+          "id": "Dell.CommandConfigure",
+          "name": "Dell Command | Configure",
+          "publisher": "Dell Inc.",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "Dell.CommandConfigure"
+        ]
+      }
+    },
+    "DellCommandUpdate": {
+      "application": "Dell Command Update",
+      "architectures": [
+        "x64"
+      ],
+      "match": "high",
+      "winget": [
+        {
+          "id": "Dell.CommandUpdate",
+          "name": "Dell Command | Update",
+          "publisher": "Dell Inc.",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "Dell.CommandUpdate"
+        ]
+      }
+    },
     "Deskflow": {
       "application": "Deskflow Deskflow",
       "architectures": [
@@ -4237,7 +4303,9 @@
     },
     "GoogleDrive": {
       "application": "Google Drive",
-      "architectures": [],
+      "architectures": [
+        "x64"
+      ],
       "match": null,
       "winget": [],
       "wingetByArchitecture": {}
@@ -4474,9 +4542,9 @@
     "GynzyDesktop": {
       "application": "Gynzy Desktop",
       "architectures": [
-        "x86"
+        "x64"
       ],
-      "match": "high",
+      "match": "medium",
       "winget": [
         {
           "id": "Gynzy.GynzyDesktop",
@@ -4489,7 +4557,7 @@
         }
       ],
       "wingetByArchitecture": {
-        "x86": [
+        "x64": [
           "Gynzy.GynzyDesktop"
         ]
       }
@@ -4866,7 +4934,7 @@
       "wingetByArchitecture": {}
     },
     "JabraDirect": {
-      "application": "JabraDirect",
+      "application": "Jabra Direct",
       "architectures": [
         "x64"
       ],
@@ -5794,6 +5862,25 @@
           "Kitware.CMake"
         ]
       }
+    },
+    "Klakk": {
+      "application": "Klakk",
+      "architectures": [
+        "x86"
+      ],
+      "match": "medium",
+      "winget": [
+        {
+          "id": "Klakk.Klakk",
+          "name": "Klakk",
+          "publisher": "Klakk",
+          "architectures": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {}
     },
     "KongInsomnia": {
       "application": "Kong Insomnia",
@@ -7456,7 +7543,8 @@
           "name": "XmlNotepad",
           "publisher": "Chris Lovett",
           "architectures": [
-            "neutral"
+            "neutral",
+            "x86"
           ]
         }
       ],
@@ -9977,7 +10065,9 @@
     },
     "RCoreTeamRforWindows": {
       "application": "R Core Team R for Windows",
-      "architectures": [],
+      "architectures": [
+        "x64"
+      ],
       "match": "high",
       "winget": [
         {
@@ -9989,7 +10079,11 @@
           ]
         }
       ],
-      "wingetByArchitecture": {}
+      "wingetByArchitecture": {
+        "x64": [
+          "RProject.R"
+        ]
+      }
     },
     "RDAnalyzer": {
       "application": "Remote Desktop Analyzer",
@@ -12182,6 +12276,15 @@
           "WiXToolset.WiXAdditionalTools"
         ]
       }
+    },
+    "WizkidsAppWriter": {
+      "application": "WizkidsAppWriter",
+      "architectures": [
+        "x64"
+      ],
+      "match": null,
+      "winget": [],
+      "wingetByArchitecture": {}
     },
     "XiboPlayer": {
       "application": "XiboPlayer",

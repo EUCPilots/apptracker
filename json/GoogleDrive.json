@@ -1,8 +1,10 @@
 [
   {
-    "Version": "79.0.2.0",
-    "Sha256": "75cfd9d5873e8beee31d2ebe8097542dd12c2b1863f253b01ac49e6d8dc87a73",
-    "Size": "333594392",
-    "URI": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe"
+    "Version": "135.0.1.0",
+    "Architecture": "x64",
+    "Sha256": "4484fa4b9276ce9181783aa8c74ec26bcf80dfc9477aa29f60000b7a86cbc23a",
+    "Size": 275387544,
+    "Type": "exe",
+    "URI": "https://www.google.com/dl/release2/drive-file-stream/bux2j6g5tb7fdgx6itffyjpjey_135.0.1.0/setup.exe"
   }
 ]
