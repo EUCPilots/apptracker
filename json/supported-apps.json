@@ -235,6 +235,11 @@
     "Link": "https://aws.amazon.com/corretto/"
   },
   {
+    "Name": "AmazonWorkSpacesClient",
+    "Application": "Amazon WorkSpaces Client",
+    "Link": "https://clients.amazonworkspaces.com/"
+  },
+  {
     "Name": "Anaconda",
     "Application": "Anaconda",
     "Link": "https://www.anaconda.com/"
@@ -658,6 +663,16 @@
     "Name": "DebaucheeBarrier",
     "Application": "Debauchee Barrier",
     "Link": "https://github.com/debauchee/barrier"
+  },
+  {
+    "Name": "DellCommandECMI",
+    "Application": "Dell Command Endpoint Configure",
+    "Link": "https://dellupdater.dell.com/non_du/ClientService/Catalog/Platform/PrecedenceCatalog.cab"
+  },
+  {
+    "Name": "DellCommandUpdate",
+    "Application": "Dell Command Update",
+    "Link": "https://dellupdater.dell.com/non_du/ClientService/Catalog/Platform/PrecedenceCatalog.cab"
   },
   {
     "Name": "Deskflow",
@@ -1221,7 +1236,7 @@
   },
   {
     "Name": "JabraDirect",
-    "Application": "JabraDirect",
+    "Application": "Jabra Direct",
     "Link": "https://www.jabra.com/software-and-services/jabra-direct"
   },
   {
@@ -1423,6 +1438,11 @@
     "Name": "KitwareCMake",
     "Application": "Kitware CMake",
     "Link": "https://cmake.org/"
+  },
+  {
+    "Name": "Klakk",
+    "Application": "Klakk",
+    "Link": "https://tryklakk.com/en/"
   },
   {
     "Name": "KongInsomnia",
@@ -2993,6 +3013,11 @@
     "Name": "WixToolset",
     "Application": "WiX Toolset",
     "Link": "https://wixtoolset.org/"
+  },
+  {
+    "Name": "WizkidsAppWriter",
+    "Application": "WizkidsAppWriter",
+    "Link": "https://www.wizkids.dk/"
   },
   {
     "Name": "XiboPlayer",
