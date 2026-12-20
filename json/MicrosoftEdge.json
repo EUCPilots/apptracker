@@ -73,7 +73,7 @@
   },
   {
     "Version": "159.0.4402.72",
-    "Date": "2026-12-18",
+    "Date": "2026-12-20",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-18",
@@ -85,7 +85,7 @@
   },
   {
     "Version": "159.0.4402.72",
-    "Date": "2026-12-18",
+    "Date": "2026-12-20",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-18",
@@ -97,7 +97,7 @@
   },
   {
     "Version": "159.0.4402.72",
-    "Date": "2026-12-18",
+    "Date": "2026-12-20",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-18",
@@ -108,15 +108,15 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f1e65ac1-635f-4ef3-99f9-bf683670be6e/MicrosoftEdgeEnterpriseX86.msi"
   },
   {
-    "Version": "1.3.327.25",
-    "Date": "2026-12-12",
+    "Version": "1.3.329.19",
+    "Date": "2026-12-19",
     "Channel": "EdgeUpdate",
     "Release": "Enterprise",
-    "Expiry": "2027-12-12",
-    "SHA256": "E36EA7C966787F77E7A85D3C899A44EEC35AE4E4C89BC212C3EB2F36F8606DA5",
-    "Size": 1.9,
+    "Expiry": "2027-12-19",
+    "SHA256": "BC624E215E174F86A6FD7435BACCF91349EB6FCCD986A63DB9EF65CBA0A34D59",
+    "Size": 1.91,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/37fdadb0-a447-458c-96a0-9a9b4f71a00e/MicrosoftEdgeUpdateSetup_X86_1.3.327.25.exe"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c8c6a9f3-22b9-454e-9ae5-a9cf725622a5/MicrosoftEdgeUpdateSetup_X86_1.3.329.19.exe"
   }
 ]

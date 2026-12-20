@@ -1,12 +1,12 @@
 [
   {
-    "Version": "0.40.24",
-    "Date": "2026-12-18",
-    "Size": 2080988552,
-    "Sha256": "6de987ad5e448e57c198ced2e08bdbae612c622689590c9211cdae5ce350e3bb",
+    "Version": "0.40.25",
+    "Date": "2026-12-19",
+    "Size": 2108669680,
+    "Sha256": "60604424688d1f4faf091db6fc83b7c995124f2f5880ef49385108cd8fad2489",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ollama/ollama/releases/download/v0.40.24/OllamaSetup.exe"
+    "URI": "https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe"
   }
 ]
