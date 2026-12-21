@@ -1,22 +1,22 @@
 [
   {
-    "Version": "26.3.0",
-    "Date": "2026-12-07",
-    "Size": 113909136,
-    "Sha256": "b387b616f80f48b234f2b97169bd81d469b7a96d1c198da85aeb947dda58a905",
+    "Version": "26.3.1",
+    "Date": "2026-12-18",
+    "Size": 115123112,
+    "Sha256": "10047b6fc574385afc1df647cea7fc8ee45936f994a99133d370dd0cea235bd0",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.exe"
+    "URI": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe"
   },
   {
-    "Version": "26.3.0",
-    "Date": "2026-12-07",
-    "Size": 116368768,
-    "Sha256": "f424af7d2b86857f7ad5b10c070ca5260f8f6ef0d53196ed6433b1104630868d",
+    "Version": "26.3.1",
+    "Date": "2026-12-18",
+    "Size": 119845168,
+    "Sha256": "2a637e912596569340cacdc53d03bb1812e4b1265f4f33a5119d733fa204d4d2",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe"
+    "URI": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe"
   }
 ]

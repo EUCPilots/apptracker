@@ -1,22 +1,22 @@
 [
   {
-    "Version": "7.2.1",
-    "Date": "2026-12-11",
-    "Size": 86735175,
-    "Sha256": "5ea291a7b2b9df39fef2b93ecf4adaf8fd3bba9023f761d3ca341a90cdc6e40e",
+    "Version": "7.2.3",
+    "Date": "2026-12-20",
+    "Size": 86722895,
+    "Sha256": "19cd01d65ff5016602ae2d8b904166202c4d0c3d5119cd7736235c810d7a00a9",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/sn4k3/UVtools/releases/download/v7.2.1/UVtools_win-arm64_v7.2.1.msi"
+    "URI": "https://github.com/sn4k3/UVtools/releases/download/v7.2.3/UVtools_win-arm64_v7.2.3.msi"
   },
   {
-    "Version": "7.2.1",
-    "Date": "2026-12-11",
-    "Size": 115472837,
-    "Sha256": "e264e0deb1908e88932745d10c927c05ae4dc0c4902a513724c87acc1c731360",
+    "Version": "7.2.3",
+    "Date": "2026-12-20",
+    "Size": 115481037,
+    "Sha256": "a157e5baaf8aacfda674846abcf69930aa1a9f8c595ba32a49e8b5effab81237",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/sn4k3/UVtools/releases/download/v7.2.1/UVtools_win-x64_v7.2.1.msi"
+    "URI": "https://github.com/sn4k3/UVtools/releases/download/v7.2.3/UVtools_win-x64_v7.2.3.msi"
   }
 ]

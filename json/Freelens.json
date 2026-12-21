@@ -1,62 +1,62 @@
 [
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 166443144,
-    "Sha256": "83b9ad9999438bc19a307dfc13cb90346c202c5ae4d5dcd440df0bc90f0e5f3e",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 166275632,
+    "Sha256": "2d4f86f169a944ac4e8f41531bfd80505a4c5f7cd0ef53871b77fd14d910a192",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-arm64.exe"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-arm64.exe"
   },
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 141359824,
-    "Sha256": "7d531ed79560b77e0a32a2b79b381e7e5c2d0167d868f6272018067c6cbf2844",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 140249768,
+    "Sha256": "98c4e8a76b26d954e2e7c9f82d576799f58da8221242ad247086c4ea55b2ec22",
     "Architecture": "arm64",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-portable-arm64.exe"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-portable-arm64.exe"
   },
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 176407520,
-    "Sha256": "dbbfeec8f1535e538a23485ec0b8cdb72029ce92004030f8b7bb11119297cfd0",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 176434048,
+    "Sha256": "ed598e2489993bd32f5c9004cb62caed9bfd9d65142919e5c9b160dca7a00b8f",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-amd64.exe"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-amd64.exe"
   },
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 152080016,
-    "Sha256": "fc630059879ad8ca9c15a17a00d8fab3cabcb558195c2bc6b2cfeb6d7c29497d",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 149294864,
+    "Sha256": "f47f0b36fbe8f206786fe31db93167154689fddbdf9a2a71bd01fbef864aa9c0",
     "Architecture": "x64",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-portable-amd64.exe"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-portable-amd64.exe"
   },
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 175304704,
-    "Sha256": "48414d699e09fb22d56b9b6740c5282bdfc3941e3f3b8c0514564a2388ab8215",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 175104000,
+    "Sha256": "6c40a32f244ed52fe1479487a19ea8ba23a7639f5fcab1f306c1a38c9f21350e",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-arm64.msi"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-arm64.msi"
   },
   {
-    "Version": "2.1.0",
-    "Date": "2026-11-21",
-    "Size": 185667584,
-    "Sha256": "f054f361a6b125eedc1780140af3b4456536b1ceef4d3f8888e1ffa23d0cefdd",
+    "Version": "2.2.0",
+    "Date": "2026-12-21",
+    "Size": 185593856,
+    "Sha256": "877dcb9e89ec59d6878842b7875baa3192c42be8a0e71c03bad56b757bc62db3",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-windows-amd64.msi"
+    "URI": "https://github.com/freelensapp/freelens/releases/download/v2.2.0/Freelens-2.2.0-windows-amd64.msi"
   }
 ]

@@ -1,22 +1,22 @@
 [
   {
-    "Version": "3.7.24",
-    "Date": "2026-11-19",
-    "Size": 368947560,
-    "Sha256": "9b528527bf24c4657c35052309437d2798c2ab38f80e32b66f0dedb8daeb3ec9",
+    "Version": "3.7.27",
+    "Date": "2026-12-20",
+    "Size": 368936880,
+    "Sha256": "b05fc4b5655ff0710163901b6753ab2dff85afbbfa95462b447afe0ac995f947",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe"
+    "URI": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe"
   },
   {
-    "Version": "3.7.24",
-    "Date": "2026-11-19",
-    "Size": 368718896,
-    "Sha256": "e0c4e11a0c5ae00ff93dfa0ca6172bde49c739ed85fdd19a6cfbaad0fa247057",
+    "Version": "3.7.27",
+    "Date": "2026-12-20",
+    "Size": 368708224,
+    "Sha256": "33e12c66d728849d61d2d5a240db824bb8d3a9b61b646d6440b7e80fd81b6596",
     "Architecture": "x86",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/laurent22/joplin/releases/download/v3.7.24/JoplinPortable.exe"
+    "URI": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe"
   }
 ]

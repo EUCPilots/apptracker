@@ -1,12 +1,12 @@
 [
   {
-    "Version": "1.11.9",
-    "Date": "2026-10-30",
-    "Size": 140644352,
-    "Sha256": "d0c0ac3b1c7072349b874b369ec4d83be41f9e0f84f0acf3becb692d65aa622e",
+    "Version": "1.11.10",
+    "Date": "2026-12-21",
+    "Size": 140525568,
+    "Sha256": "562e6f41a33c56714cf734d05912f87ce48998ee7b3eb4514cca0c0b2a6acfbf",
     "Architecture": "x86",
     "InstallerType": "MSI",
     "Type": "msi",
-    "URI": "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.9/quarto-1.11.9-win.msi"
+    "URI": "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-win.msi"
   }
 ]

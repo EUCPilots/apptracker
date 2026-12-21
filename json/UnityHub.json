@@ -1,20 +1,20 @@
 [
   {
-    "Version": "4.0.3",
-    "Date": "2026-12-08",
+    "Version": "4.0.4",
+    "Date": "2026-12-17",
     "Architecture": "arm64",
-    "Size": 59281264,
-    "Sha512": "w5mL79B5QvV/7UHcb5etXWHFlnRMObzZO1iBcqO8qZfWeDpdQIDHzc5GYXhgaZpEewuJwEUwxAaJ8ODEUkUITw==",
+    "Size": 59320680,
+    "Sha512": "6j+VeaSq2XdkhkBiv+i9b5Z1yNLpNqRB0w1SA6YiB5mt4dH+hl5x3NZLu/ly3thekX1w+vyMZiaFoNLki2UHqA==",
     "Type": "exe",
-    "URI": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.3/UnityHubSetup-4.0.3-arm64-msix-converter.exe"
+    "URI": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.4/UnityHubSetup-4.0.4-arm64-msix-converter.exe"
   },
   {
-    "Version": "4.0.3",
-    "Date": "2026-12-08",
+    "Version": "4.0.4",
+    "Date": "2026-12-17",
     "Architecture": "x64",
-    "Size": 62533336,
-    "Sha512": "Gf1lxsrIeGOah6HkQTztVM5YCOmDTnpEVLLpCRivK5xJsIf5pCxbJodjhfZVObr3qnBgPOOfaOs3uEgde8/pGg==",
+    "Size": 62501328,
+    "Sha512": "St5CFF3bz4dpNoisJ7Mx8SxnvvbjAvmnQHqnICyBbrs/9l22hJk2iy2krhkX79a5CywPlKqcx/p9UFTBMAiPMQ==",
     "Type": "exe",
-    "URI": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.3/UnityHubSetup-4.0.3-x64-msix-converter.exe"
+    "URI": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.4/UnityHubSetup-4.0.4-x64-msix-converter.exe"
   }
 ]
