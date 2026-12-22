@@ -1,12 +1,12 @@
 [
   {
-    "Version": "35.0.6",
-    "Date": "2026-12-15",
-    "Size": 63070208,
-    "Sha256": "5337d13d038b0c2002cd6a5e91e89248d0c4fa516dd2e1b1a25ea9e971b033a8",
+    "Version": "35.0.7",
+    "Date": "2026-12-22",
+    "Size": 63414272,
+    "Sha256": "8d564a7df534fa33912186603dd6e39c94614a1da21a33a125a83b12fcb55f6d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6-x64.msi"
+    "URI": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7-x64.msi"
   }
 ]

@@ -2266,39 +2266,6 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8ec6e43b-be55-4fcb-b3ec-0e4eed142103/MicrosoftEdgeEnterpriseX86.msi"
   },
   {
-    "Version": "151.0.4129.93",
-    "Date": "2026-08-17",
-    "Channel": "Stable",
-    "Expiry": "2027-08-17",
-    "SHA256": "2A36BC0745286FE2368C6DCA36B30BA53A1AC2FBDA143BFA84DA750CB0CB847F",
-    "Size": 207.74,
-    "Architecture": "arm64",
-    "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/5b94ceb0-f442-438b-b4f9-a17a63acca8b/MicrosoftEdgeEnterpriseARM64.msi"
-  },
-  {
-    "Version": "151.0.4129.93",
-    "Date": "2026-08-17",
-    "Channel": "Stable",
-    "Expiry": "2027-08-17",
-    "SHA256": "346748BDE5C6CA71C15C7A800806C7899161B6E903C6B8AB069AFCDA38C5F41E",
-    "Size": 203.51,
-    "Architecture": "x64",
-    "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/672dd164-4c25-42a8-b3d3-d7274d6c3d5c/MicrosoftEdgeEnterpriseX64.msi"
-  },
-  {
-    "Version": "151.0.4129.93",
-    "Date": "2026-08-17",
-    "Channel": "Stable",
-    "Expiry": "2027-08-17",
-    "SHA256": "B7A8DAFC1E720186EF0321CF76630A4C9186B5AEE60DA6DFE9B6BFE40B2DB401",
-    "Size": 179.25,
-    "Architecture": "x86",
-    "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/2ab05e7b-314f-4b72-9c9b-4136add79b51/MicrosoftEdgeEnterpriseX86.msi"
-  },
-  {
     "Version": "150.0.4078.144",
     "Date": "2026-08-21",
     "Channel": "Stable",
