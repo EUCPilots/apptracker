@@ -1,35 +1,35 @@
 [
   {
-    "Version": "2026.3.2",
-    "Build": "263.9005.80",
+    "Version": "2026.3.2.1",
+    "Build": "263.9005.129",
     "Edition": "RubyMine",
-    "Date": "2026-12-17",
-    "Sha256": "e41a3b7d83e7981ad9daed55e2e0463acd11881615f38aaa3776515772baa40e",
-    "Size": 962589656,
+    "Date": "2026-12-23",
+    "Sha256": "74e33597e1585ace7caaf57859f2384817f273cf96a06eb34ed41a69b039adc6",
+    "Size": 974723416,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2-aarch64.exe"
+    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1-aarch64.exe"
   },
   {
-    "Version": "2026.3.2",
-    "Build": "263.9005.80",
+    "Version": "2026.3.2.1",
+    "Build": "263.9005.129",
     "Edition": "RubyMine",
-    "Date": "2026-12-17",
-    "Sha256": "eb47b02c01fe3b58ff28675200c7a242bbb3190741c909e32798191700d9c3e9",
-    "Size": 967244632,
+    "Date": "2026-12-23",
+    "Sha256": "2de573f87c611dcc8b16cb8b545d9868546464d44d73c3b997373f8f1df1826d",
+    "Size": 980195528,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.exe"
+    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1.exe"
   },
   {
-    "Version": "2026.3.2",
-    "Build": "263.9005.80",
+    "Version": "2026.3.2.1",
+    "Build": "263.9005.129",
     "Edition": "RubyMine",
-    "Date": "2026-12-17",
-    "Sha256": "2a1208af42c5f42d1420431cebc2f5bb1cfb5f766fda6b5ce847ec13a83e573e",
-    "Size": 1312474007,
+    "Date": "2026-12-23",
+    "Sha256": "219eefb94c1206565c15199150445b0c61aeeb6ee7c37248881c009195ce2bdd",
+    "Size": 1332088017,
     "Architecture": "x86",
     "Type": "zip",
-    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.win.zip"
+    "URI": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1.win.zip"
   }
 ]

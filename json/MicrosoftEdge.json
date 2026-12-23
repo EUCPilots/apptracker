@@ -36,44 +36,44 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/253cfc1f-7f5d-4698-af05-4415d64b5f83/MicrosoftEdgeDevEnterpriseX86.msi"
   },
   {
-    "Version": "160.0.4443.27",
-    "Date": "2026-12-18",
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
     "Channel": "Beta",
     "Release": "Enterprise",
-    "Expiry": "2027-03-18",
-    "SHA256": "2A8073206DE4AAC829C9AD3E3C29DEBC46A84E585049DABD2BE666C3D5A4119C",
-    "Size": 271.86,
+    "Expiry": "2027-03-22",
+    "SHA256": "56902BC941AE23267791F021FAEDA9358E451EC9D7220274ED15C56E4D152BB4",
+    "Size": 270.27,
     "Architecture": "arm64",
     "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c04680ed-311e-4d9e-8823-ce3346cbf0d6/MicrosoftEdgeBetaEnterpriseARM64.msi"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8e6d5672-95ea-4719-ae04-314cfb8b7e17/MicrosoftEdgeBetaEnterpriseARM64.msi"
   },
   {
-    "Version": "160.0.4443.27",
-    "Date": "2026-12-18",
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
     "Channel": "Beta",
     "Release": "Enterprise",
-    "Expiry": "2027-03-18",
-    "SHA256": "58A5F4BF91F5B22E194886CAE5173A6AFDDE92CD30D4EB717C5324B7D182B6B8",
-    "Size": 282.48,
+    "Expiry": "2027-03-22",
+    "SHA256": "33AEEBCE4B0716116B35718DE0CE7890BA5A80E2F25B0DBC79E66B8AD84CCFD3",
+    "Size": 282.45,
     "Architecture": "x64",
     "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9e46b34c-f7c1-49ff-950e-d0361ecc4562/MicrosoftEdgeBetaEnterpriseX64.msi"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/da3a667b-9344-4a07-ae56-60eadbcea3f2/MicrosoftEdgeBetaEnterpriseX64.msi"
   },
   {
-    "Version": "160.0.4443.27",
-    "Date": "2026-12-18",
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
     "Channel": "Beta",
     "Release": "Enterprise",
-    "Expiry": "2027-03-18",
-    "SHA256": "34465F282B69B83D90A54C8405D95AE53C2F13D3C7048A6FFFCFC62959C00E40",
-    "Size": 240.99,
+    "Expiry": "2027-03-22",
+    "SHA256": "0C18CFAAD0384815B1877BEE24243B256DE28C297506B2A2BB04AB5DD84DCAE1",
+    "Size": 241.03,
     "Architecture": "x86",
     "Type": "msi",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/46292dba-0f88-4039-aafc-86231d2edef4/MicrosoftEdgeBetaEnterpriseX86.msi"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/68a995ec-beaa-43d4-8a6e-5e0873c4d812/MicrosoftEdgeBetaEnterpriseX86.msi"
   },
   {
     "Version": "159.0.4402.78",
-    "Date": "2026-12-21",
+    "Date": "2026-12-23",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-21",
@@ -85,7 +85,7 @@
   },
   {
     "Version": "159.0.4402.78",
-    "Date": "2026-12-21",
+    "Date": "2026-12-23",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-21",
@@ -97,7 +97,7 @@
   },
   {
     "Version": "159.0.4402.78",
-    "Date": "2026-12-21",
+    "Date": "2026-12-23",
     "Channel": "Stable",
     "Release": "Enterprise",
     "Expiry": "2027-12-21",
@@ -108,15 +108,15 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c1237ba6-5a55-4952-b8a8-95e9f7f23a3d/MicrosoftEdgeEnterpriseX86.msi"
   },
   {
-    "Version": "1.3.329.19",
-    "Date": "2026-12-19",
+    "Version": "1.3.331.7",
+    "Date": "2026-12-23",
     "Channel": "EdgeUpdate",
     "Release": "Enterprise",
-    "Expiry": "2027-12-19",
-    "SHA256": "BC624E215E174F86A6FD7435BACCF91349EB6FCCD986A63DB9EF65CBA0A34D59",
-    "Size": 1.91,
+    "Expiry": "2027-12-23",
+    "SHA256": "AD989D7C24391D9A38C89124F35ED92C2AA3BE5409DCA6B3927D4409C93C2CD9",
+    "Size": 1.9,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c8c6a9f3-22b9-454e-9ae5-a9cf725622a5/MicrosoftEdgeUpdateSetup_X86_1.3.329.19.exe"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9faa2f48-51e0-4a37-a654-5fd0590d54a1/MicrosoftEdgeUpdateSetup_X86_1.3.331.7.exe"
   }
 ]

@@ -88,6 +88,39 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/4df4c32e-596a-488b-9b3f-b7cfe9e84873/MicrosoftEdgeDevEnterpriseX86.msi"
   },
   {
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
+    "Channel": "Beta",
+    "Expiry": "2027-03-22",
+    "SHA256": "56902BC941AE23267791F021FAEDA9358E451EC9D7220274ED15C56E4D152BB4",
+    "Size": 270.27,
+    "Architecture": "arm64",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8e6d5672-95ea-4719-ae04-314cfb8b7e17/MicrosoftEdgeBetaEnterpriseARM64.msi"
+  },
+  {
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
+    "Channel": "Beta",
+    "Expiry": "2027-03-22",
+    "SHA256": "33AEEBCE4B0716116B35718DE0CE7890BA5A80E2F25B0DBC79E66B8AD84CCFD3",
+    "Size": 282.45,
+    "Architecture": "x64",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/da3a667b-9344-4a07-ae56-60eadbcea3f2/MicrosoftEdgeBetaEnterpriseX64.msi"
+  },
+  {
+    "Version": "160.0.4443.35",
+    "Date": "2026-12-22",
+    "Channel": "Beta",
+    "Expiry": "2027-03-22",
+    "SHA256": "0C18CFAAD0384815B1877BEE24243B256DE28C297506B2A2BB04AB5DD84DCAE1",
+    "Size": 241.03,
+    "Architecture": "x86",
+    "Type": "msi",
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/68a995ec-beaa-43d4-8a6e-5e0873c4d812/MicrosoftEdgeBetaEnterpriseX86.msi"
+  },
+  {
     "Version": "160.0.4443.27",
     "Date": "2026-12-18",
     "Channel": "Policy",
@@ -2299,14 +2332,14 @@
     "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/991ee8ce-9212-449c-a89c-590e38cb6642/MicrosoftEdgeEnterpriseX86.msi"
   },
   {
-    "Version": "1.3.329.19",
-    "Date": "2026-12-19",
+    "Version": "1.3.331.7",
+    "Date": "2026-12-23",
     "Channel": "EdgeUpdate",
-    "Expiry": "2027-12-19",
-    "SHA256": "BC624E215E174F86A6FD7435BACCF91349EB6FCCD986A63DB9EF65CBA0A34D59",
-    "Size": 1.91,
+    "Expiry": "2027-12-23",
+    "SHA256": "AD989D7C24391D9A38C89124F35ED92C2AA3BE5409DCA6B3927D4409C93C2CD9",
+    "Size": 1.9,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c8c6a9f3-22b9-454e-9ae5-a9cf725622a5/MicrosoftEdgeUpdateSetup_X86_1.3.329.19.exe"
+    "URI": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9faa2f48-51e0-4a37-a654-5fd0590d54a1/MicrosoftEdgeUpdateSetup_X86_1.3.331.7.exe"
   }
 ]

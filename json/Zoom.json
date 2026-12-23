@@ -1,5 +1,41 @@
 [
   {
+    "Version": "7.3.0.55624",
+    "Platform": "Desktop",
+    "Installer": "User",
+    "Size": 130420096,
+    "Type": "exe",
+    "Architecture": "arm64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.55624/arm64/ZoomInstallerFull.exe"
+  },
+  {
+    "Version": "7.3.0.55624",
+    "Platform": "Desktop",
+    "Installer": "User",
+    "Size": 209671360,
+    "Type": "exe",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.exe"
+  },
+  {
+    "Version": "7.3.0.55624",
+    "Platform": "Desktop",
+    "Installer": "Admin",
+    "Size": 138730496,
+    "Type": "msi",
+    "Architecture": "arm64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.55624/arm64/ZoomInstallerFull.msi"
+  },
+  {
+    "Version": "7.3.0.55624",
+    "Platform": "Desktop",
+    "Installer": "Admin",
+    "Size": 222436864,
+    "Type": "msi",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.msi"
+  },
+  {
     "Version": "7.3.0.1296",
     "Platform": "Outlook",
     "Installer": "User",
@@ -25,42 +61,6 @@
     "Type": "msi",
     "Architecture": "x64",
     "URI": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.msi"
-  },
-  {
-    "Version": "7.2.5.51704",
-    "Platform": "Desktop",
-    "Installer": "User",
-    "Size": 120245008,
-    "Type": "exe",
-    "Architecture": "arm64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.51704/arm64/ZoomInstallerFull.exe"
-  },
-  {
-    "Version": "7.2.5.51704",
-    "Platform": "Desktop",
-    "Installer": "User",
-    "Size": 181955888,
-    "Type": "exe",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.exe"
-  },
-  {
-    "Version": "7.2.5.51704",
-    "Platform": "Desktop",
-    "Installer": "Admin",
-    "Size": 161046016,
-    "Type": "msi",
-    "Architecture": "arm64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.51704/arm64/ZoomInstallerFull.msi"
-  },
-  {
-    "Version": "7.2.5.51704",
-    "Platform": "Desktop",
-    "Installer": "Admin",
-    "Size": 221017600,
-    "Type": "msi",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi"
   },
   {
     "Version": "7.1.0.1259",

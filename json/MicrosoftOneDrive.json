@@ -110,7 +110,7 @@
   {
     "Version": "26.228.1122.0005",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "32aba7ed700e389e09baedbb8739f459b80c3e0046968f1037c7b8419a6a34a4",
     "Architecture": "arm64",
     "Type": "exe",
@@ -119,7 +119,7 @@
   {
     "Version": "26.228.1122.0005",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "96dbcc96fbf1df72eb67cd11a4c7c334f3f7ef811098cfa3e17504ed478c2950",
     "Architecture": "x64",
     "Type": "exe",
@@ -128,7 +128,7 @@
   {
     "Version": "26.228.1122.0005",
     "Ring": "Production",
-    "Throttle": "1",
+    "Throttle": "10",
     "Sha256": "68e68cb8423baa7fb7f17199308bb55a1e3976628c66cb7dcd38f06a851c8c5f",
     "Architecture": "x86",
     "Type": "exe",

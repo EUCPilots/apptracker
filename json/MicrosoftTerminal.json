@@ -1,62 +1,62 @@
 [
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
-    "Size": 23991286,
-    "Sha256": "f348822b94bc54c5c79af65c5061814ef760090e5809c344d9d2570a03147b96",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
+    "Size": 23815669,
+    "Sha256": "c55eefd61f33dd4c5d76308de5894d38e117c75ea5f47837cfba760ff3b32854",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msixbundle",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle"
   },
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
-    "Size": 12331640,
-    "Sha256": "48763fc5c9981e4aa7dc6cbdfee73d5710ae681352d577f932d25faf62db2d05",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
+    "Size": 12247934,
+    "Sha256": "af287833369cff29707c47591c644e7f56375a9c5cef8ce0382fdb040b4d6025",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_arm64.zip"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_arm64.zip"
   },
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
-    "Size": 12213795,
-    "Sha256": "cb1628dab101d77713bbe180d53fdb8b47caedb42172cc0c4e02f45658091d21",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
+    "Size": 12129669,
+    "Sha256": "46ec9ce3b2a5ab413bd16136302b8213fd56a2ea7d5f94a9f6a3866ff31ede52",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_x64.zip"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_x64.zip"
   },
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
     "Size": 2512,
-    "Sha256": "fa54978073e9bbf8d8ab7afcdc589587498a791cfc40f9a16ed6927f8272b97c",
+    "Sha256": "c61bbfec1a1ccce4ed5dbcaaafc6dc47631a0624887655ff5d536fbdc711cd99",
     "Architecture": "x86",
     "InstallerType": "GroupPolicy",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/GroupPolicyTemplates_1.25.3521.0.zip"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/GroupPolicyTemplates_1.25.3551.0.zip"
   },
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
-    "Size": 43048607,
-    "Sha256": "f8918f66d7c6273c32562d094059ded477fd7bd30b97bdda5aa2e8aa3560bdba",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
+    "Size": 42875961,
+    "Sha256": "da499f785ddfebf9f8a93d89d2348e7071f08687151faa255702d986a1ea3a23",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle_Windows10_PreinstallKit.zip"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle_Windows10_PreinstallKit.zip"
   },
   {
-    "Version": "1.25.3521.0",
-    "Date": "2026-12-18",
-    "Size": 10975242,
-    "Sha256": "da55ee321f8c3ef9285aaf0f2f1b6694fb743eaad16038e3d2e906dc69b8ee71",
+    "Version": "1.25.3551.0",
+    "Date": "2026-12-22",
+    "Size": 10972944,
+    "Sha256": "7d25631af8766a94261179d79248ec340f2d9178ad40b8cfcae943fb44fe252e",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_x86.zip"
+    "URI": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_x86.zip"
   }
 ]

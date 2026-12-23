@@ -1,12 +1,12 @@
 [
   {
-    "Version": "1.175.0",
-    "Date": "2026-12-09",
-    "Size": 99233792,
-    "Sha256": "beffa32da51d55333b09e45a4549668e2ad56e7a0e51e20fc49e1588978e871d",
+    "Version": "1.176.0",
+    "Date": "2026-12-23",
+    "Size": 99246080,
+    "Sha256": "a7405ba28db11a5e3c4055c794e05bdb871c98351d8efce37c2b083c8aa6017f",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/aws/aws-sam-cli/releases/download/v1.175.0/AWS_SAM_CLI_64_PY3.msi"
+    "URI": "https://github.com/aws/aws-sam-cli/releases/download/v1.176.0/AWS_SAM_CLI_64_PY3.msi"
   }
 ]
