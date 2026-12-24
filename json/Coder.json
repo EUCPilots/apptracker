@@ -1,12 +1,12 @@
 [
   {
-    "Version": "2.39.8",
-    "Date": "2026-12-22",
-    "Size": 149392288,
-    "Sha256": "45b07cb11eec905728469a83ebe04a14690b8dbb830bea73556971c5b9a2cca9",
+    "Version": "2.39.9",
+    "Date": "2026-12-23",
+    "Size": 149397768,
+    "Sha256": "e37f3758ff91d221ded5d6387d0038e8d1c5cfe9a261ebc6c336af5e7b6d3e3b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_windows_amd64_installer.exe"
+    "URI": "https://github.com/coder/coder/releases/download/v2.39.9/coder_2.39.9_windows_amd64_installer.exe"
   }
 ]

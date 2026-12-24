@@ -1,52 +1,62 @@
 [
   {
-    "Version": "7.1.0.26319",
-    "Date": "2026-11-15",
-    "Size": 89813032,
-    "Sha256": "25bd8fd61eab72fb6cc755f0f1ee4d59a16e39a0014fa47a524cff38e8c4d331",
-    "Architecture": "x86",
-    "InstallerType": "Admin",
-    "Type": "exe",
-    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_admin_signed.exe"
-  },
-  {
-    "Version": "7.1.0.26319",
-    "Date": "2026-11-15",
-    "Size": 89813456,
-    "Sha256": "5f98862360daadcf728617414816df8406c19080e47847041df62382a2577381",
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 445736,
+    "Sha256": "9dc219552c2449510acb9a84d323325c149d8b7d1f0ed20fb9305f75eb261d97",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_signed.exe"
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyrevit-doctor.exe"
   },
   {
-    "Version": "7.1.0.26319",
-    "Date": "2026-11-15",
-    "Size": 10388640,
-    "Sha256": "2f6f5bf4dc249465684e3478798f97d32dd7ca66dddc4dee1ef70544a493f957",
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 85232520,
+    "Sha256": "e21193c054f41f86a4fa4949fecebd11b4a240e3cdc0be1d7e7d72c2e64c9a7e",
     "Architecture": "x86",
     "InstallerType": "Admin",
     "Type": "exe",
-    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_CLI_7.1.0.26319_admin_signed.exe"
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyRevit_7.2.0.26357_admin_signed.exe"
   },
   {
-    "Version": "7.1.0.26319",
-    "Date": "2026-11-15",
-    "Size": 10389064,
-    "Sha256": "3730080a38beb68e0074de0075d532d70abc40bc5be7569bc5650cab949e8d76",
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 85233000,
+    "Sha256": "8c206aff3f65d1bbbf16d25046106d2a9775afc2b69c90c05f418d59bff0f0fc",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_CLI_7.1.0.26319_signed.exe"
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyRevit_7.2.0.26357_signed.exe"
   },
   {
-    "Version": "7.1.0.26319",
-    "Date": "2026-11-15",
-    "Size": 56213504,
-    "Sha256": "aeb76e18a502dde81fbcf36ba0cff1748cb615ee4373b2b55ac82290e8b94c31",
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 12354552,
+    "Sha256": "09ae5d989ad50ae6b61bfb0b53bc170b9da69890d86f049b2276affc5c05a50d",
+    "Architecture": "x86",
+    "InstallerType": "Admin",
+    "Type": "exe",
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyRevit_CLI_7.2.0.26357_admin_signed.exe"
+  },
+  {
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 12355032,
+    "Sha256": "8f3a8362b882c087e77aa07673861530631f71b97982143f8a6d390880f742f3",
+    "Architecture": "x86",
+    "InstallerType": "Default",
+    "Type": "exe",
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyRevit_CLI_7.2.0.26357_signed.exe"
+  },
+  {
+    "Version": "7.2.0.26357",
+    "Date": "2026-12-23",
+    "Size": 48922624,
+    "Sha256": "9e34ed3ab303bb5afd37b4f9e84dd46c1932b79a71b4c2372e7c318ea0aa944d",
     "Architecture": "x86",
     "InstallerType": "Admin",
     "Type": "msi",
-    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_CLI_7.1.0.26319_admin_signed.msi"
+    "URI": "https://github.com/pyrevitlabs/pyRevit/releases/download/v7.2.0.26357%2B1709/pyRevit_CLI_7.2.0.26357_admin_signed.msi"
   }
 ]

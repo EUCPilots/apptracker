@@ -1,42 +1,42 @@
 [
   {
-    "Version": "7.0.03",
-    "Date": "2026-11-08",
-    "Size": 53109095,
-    "Sha256": "ad1be120271aa5235e067d82dac582a253593e1b28a5a7664645ec9186cbfb75",
+    "Version": "7.0.04",
+    "Date": "2026-12-24",
+    "Size": 53200473,
+    "Sha256": "a4061c057280f9c5577850d3978b79a09f207454eba944fd6d6ba50db3bb0573",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-arm64.zip"
+    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.04/praat7004_win-arm64.zip"
   },
   {
-    "Version": "7.0.03",
-    "Date": "2026-11-08",
-    "Size": 55264818,
-    "Sha256": "30724bf0cb77ca2c8604e5b34b9003442e2654c12f5a7b4cb83d170b016d50ba",
+    "Version": "7.0.04",
+    "Date": "2026-12-24",
+    "Size": 55374976,
+    "Sha256": "ca312dd7940e50b13af049b48a8434811ab73344dd36dcfc09bc0710bb312de4",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-intel32.zip"
+    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.04/praat7004_win-intel32.zip"
   },
   {
-    "Version": "7.0.03",
-    "Date": "2026-11-08",
-    "Size": 54307427,
-    "Sha256": "a8795db140d7544bbf43ee9e9f538311c0de33ad4135f69a3d8560fb78504fae",
+    "Version": "7.0.04",
+    "Date": "2026-12-24",
+    "Size": 54404238,
+    "Sha256": "eac75a10fd5b4425a5d507012d90c6c6e443fb021acab5dca3fe33852f8996d8",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-x64v1.zip"
+    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.04/praat7004_win-x64v1.zip"
   },
   {
-    "Version": "7.0.03",
-    "Date": "2026-11-08",
-    "Size": 54778429,
-    "Sha256": "393622c0e148a660f4dbc69ab7b44e7fa786c53d399c80486dc0f94c829fd657",
+    "Version": "7.0.04",
+    "Date": "2026-12-24",
+    "Size": 54877342,
+    "Sha256": "bbb05e160dcfee3f06a93bcc3cfd11f2b74c460b9d8f78a3315785de7a024bc6",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-x64v3.zip"
+    "URI": "https://github.com/praat/praat.github.io/releases/download/v7.0.04/praat7004_win-x64v3.zip"
   }
 ]

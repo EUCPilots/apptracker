@@ -9829,11 +9829,15 @@
           "name": "pyRevit",
           "publisher": "pyRevitLabs",
           "architectures": [
-            "x64"
+            "x86"
           ]
         }
       ],
-      "wingetByArchitecture": {}
+      "wingetByArchitecture": {
+        "x86": [
+          "pyRevit.pyRevit"
+        ]
+      }
     },
     "Python": {
       "application": "Python Software Foundation Python",
