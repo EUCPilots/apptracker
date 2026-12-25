@@ -1,42 +1,42 @@
 [
   {
-    "Version": "9.3.8",
+    "Version": "9.3.10",
     "Date": "2026-10-29",
-    "Size": 429093200,
-    "Sha256": "271fd128dca2ccb152a255d71811e9940a6edd6523f75f55555a2c09cbf0ee40",
+    "Size": 430118008,
+    "Sha256": "5d724218a364f50a2e682bcc9bd3570e804b81a877c92723fef4ff307f2ed711",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.8/Nextcloud-Office-DesktopEditors-9.3.8-0-windows-arm64.exe"
+    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.10/Nextcloud-Office-DesktopEditors-9.3.10-0-windows-arm64.exe"
   },
   {
-    "Version": "9.3.8",
+    "Version": "9.3.10",
     "Date": "2026-10-29",
-    "Size": 457232112,
-    "Sha256": "ef31274d6f488f55d81994196dfd31d0d42b50ab897f3fa86334eec7bc335c27",
+    "Size": 458341848,
+    "Sha256": "bb37c6e5d48d38834c164bde208788c73dfaf922b628185596303e1353ecb1c8",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.8/Nextcloud-Office-DesktopEditors-9.3.8-0-windows-x64.exe"
+    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.10/Nextcloud-Office-DesktopEditors-9.3.10-0-windows-x64.exe"
   },
   {
-    "Version": "9.3.8",
+    "Version": "9.3.10",
     "Date": "2026-10-29",
-    "Size": 751815801,
-    "Sha256": "05831e8014913e527161d0f125f779ced651fbceb6142bdafad9fa3e9dbd4ad9",
+    "Size": 753128038,
+    "Sha256": "e08c77ce84c5b9e5e3d16afae97743ca90f5863744645198969d814f7ab7947e",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.8/Nextcloud-Office-DesktopEditors-9.3.8-0-windows-arm64.zip"
+    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.10/Nextcloud-Office-DesktopEditors-9.3.10-0-windows-arm64.zip"
   },
   {
-    "Version": "9.3.8",
+    "Version": "9.3.10",
     "Date": "2026-10-29",
-    "Size": 771748596,
-    "Sha256": "e64aa4a14ba1c1c5f3e1b826546d961b39c33268f19c05832cfe7559bce9ce5e",
+    "Size": 773152459,
+    "Sha256": "3fa4f5a98bddef8dc173e1a0741328e954fb702364c9878253af1a1a040d0d0f",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.8/Nextcloud-Office-DesktopEditors-9.3.8-0-windows-x64.zip"
+    "URI": "https://github.com/nextcloud-releases/Office-DesktopEditors/releases/download/v9.3.10/Nextcloud-Office-DesktopEditors-9.3.10-0-windows-x64.zip"
   }
 ]

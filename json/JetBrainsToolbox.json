@@ -1,24 +1,24 @@
 [
   {
-    "Version": "3.10.1",
-    "Build": "3.10.1.90348",
+    "Version": "3.10.2",
+    "Build": "3.10.2.90612",
     "Edition": "Toolbox App",
-    "Date": "2026-12-14",
-    "Sha256": "aa9d740fefac3a7ce5ec66a88799a4504fec170c2845297773cfdd046db6d761",
-    "Size": 256857504,
+    "Date": "2026-12-24",
+    "Sha256": "72fb33cb0e261db9c2d9612a7caf120c077c3dbf59acda5deb5c124dbccd5ad1",
+    "Size": 257957792,
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348-arm64.exe"
+    "URI": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.2.90612-arm64.exe"
   },
   {
-    "Version": "3.10.1",
-    "Build": "3.10.1.90348",
+    "Version": "3.10.2",
+    "Build": "3.10.2.90612",
     "Edition": "Toolbox App",
-    "Date": "2026-12-14",
-    "Sha256": "2170c2a4568ade483521db4cb89f5f2b0d0c53e01e3317a407b17e4935aa2c94",
-    "Size": 217195920,
+    "Date": "2026-12-24",
+    "Sha256": "25bfd629a415f9f135bef314e81cd0cee9b1bb49cf4211d9b6db0437bd701472",
+    "Size": 218640272,
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.exe"
+    "URI": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.2.90612.exe"
   }
 ]
