@@ -1,42 +1,42 @@
 [
   {
-    "Version": "33.4.4",
-    "Date": "2026-12-22",
-    "Size": 13920528,
-    "Sha256": "1cc449466d99cac06ca5429c8e62e557f313af6c77dcefb5aeb7b0f90f622166",
+    "Version": "33.6.1",
+    "Date": "2026-12-26",
+    "Size": 13839632,
+    "Sha256": "f0df4f56be58a8a11722b9a69de4242d70873ed9d54aa0341912431609cb92d8",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.4/posh-windows-arm64.exe"
+    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-arm64.exe"
   },
   {
-    "Version": "33.4.4",
-    "Date": "2026-12-22",
-    "Size": 15195408,
-    "Sha256": "87489528021a703276adb4f36b3c070e74cd6c080daad568f30ec846be49a719",
+    "Version": "33.6.1",
+    "Date": "2026-12-26",
+    "Size": 15110416,
+    "Sha256": "5d464e9f6eecfa1ef8ffc30d3d1673fdb7b5bacacfdf801354e0510dd4c3536f",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.4/posh-windows-amd64.exe"
+    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-amd64.exe"
   },
   {
-    "Version": "33.4.4",
-    "Date": "2026-12-22",
-    "Size": 5530108,
-    "Sha256": "ecdbadc920981c1ee1041296bcd2a88f6fba4535aad5837de653f6c00d152eb2",
+    "Version": "33.6.1",
+    "Date": "2026-12-26",
+    "Size": 5499043,
+    "Sha256": "1e585e2676d98178c58eff2d2595e62de61ea3575acaab98a981e37e99a591ec",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.4/install-arm64.msix"
+    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-arm64.msix"
   },
   {
-    "Version": "33.4.4",
-    "Date": "2026-12-22",
-    "Size": 6191612,
-    "Sha256": "4ff56a9a75916f607d843248e15e44123ce8cbf9bab1297654e9f6d2dbf6f8c2",
+    "Version": "33.6.1",
+    "Date": "2026-12-26",
+    "Size": 6158384,
+    "Sha256": "6310feb958ec26f61e72522e0e0afa87093bbcd64ef725aef93f5bb8ec8c81ed",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.4/install-x64.msix"
+    "URI": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-x64.msix"
   }
 ]

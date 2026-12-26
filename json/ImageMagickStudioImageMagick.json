@@ -1,212 +1,182 @@
 [
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 22917655,
-    "Sha256": "4a64773fdd022e6ee5948c35e7d2cd671bbd777c47f990784591e8e6232055c5",
+    "Date": "2026-12-25",
+    "Size": 22965165,
+    "Sha256": "46162f8f5709e2d8a878d0fe42aab639d665230045a3ad2f6661c55597c86797",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-arm64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-arm64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19807012,
-    "Sha256": "e1b63757cff9476bbb06c14ef6a242964db6ff3977d42c08cfb050f31baacf61",
+    "Date": "2026-12-25",
+    "Size": 19837677,
+    "Sha256": "14bb737f180cbeabcb9b12f22a9964a03db52a81ca5848ece5fd67d3721e8ed3",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-arm64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-arm64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 22931125,
-    "Sha256": "21581ef1761bc9e84be860a3c4aba0645ed4b8da4a73ed56df6aa68141a749c2",
+    "Date": "2026-12-25",
+    "Size": 22977044,
+    "Sha256": "1a207b993ee0d7cc1e3fd63fdaa5cbed51c85d1c3f5db343a867195ac98723cf",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-arm64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-arm64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19824040,
-    "Sha256": "a838dfb7aa5f3394cf5a96f81f8a8f62c9efd092ab9865ee44faf9b1b16030a2",
+    "Date": "2026-12-25",
+    "Size": 19848676,
+    "Sha256": "0afd5e81b9eed53dc6713195a6c2631a7c9863035cba41df4c266ba0bd78d892",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-arm64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-arm64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 22914955,
-    "Sha256": "4437473374261f00ead670115b6d7f669608577b42770126b6e462a1be731115",
+    "Date": "2026-12-25",
+    "Size": 19841266,
+    "Sha256": "7c1c0b0c8329c3906828acc3cbf5c7658c2870566de7607e4f051def42d36f65",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-arm64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-arm64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19808631,
-    "Sha256": "23fd7b05aa286a9d7d38649c62234cc0b250f15a202ac37a7f928026772dd9b7",
+    "Date": "2026-12-25",
+    "Size": 22961922,
+    "Sha256": "9b8d16fde441802198bd01f5cb48e4e00cec34e186dc6673fa911345323babc0",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-arm64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-arm64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 23200332,
-    "Sha256": "5bf7381ed9966ea7d2b130e51137a476943bae8f14c13acbfaf0d91726f47d30",
+    "Date": "2026-12-25",
+    "Size": 19846344,
+    "Sha256": "1e2f330b04a2461ed19ea00c68888a2370644a10f0b9567c51a6dae86dae7c56",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-x64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19827260,
-    "Sha256": "931bd4f2c26a379d258bc4fb6da2d10def0df8577e385c45b6a38088c1802efd",
+    "Date": "2026-12-25",
+    "Size": 23200659,
+    "Sha256": "638bbb91aa1e79cc383bd782153ebd86c393d2bc90f484f80a9148f581520a0e",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-x64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 23186277,
-    "Sha256": "3345f3404b07c557b893c519d76338c55c809d3ec71093a31c053d6d4d1c0ef7",
+    "Date": "2026-12-25",
+    "Size": 19852965,
+    "Sha256": "4c91d26e8a1b6c9b87574b2a888d44b2b2d199db675fbf4d5daee706933e609b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-x64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-x64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19817662,
-    "Sha256": "1503bb74554cbce604cb7b395f03cbec62b6d3e3d077c5d9dbbd90dd3d473482",
+    "Date": "2026-12-25",
+    "Size": 23213764,
+    "Sha256": "d2515fc855c6bbbe573682bc657e4a830d9884e20d5d802209ea3208953d46bd",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-x64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-x64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 19805257,
-    "Sha256": "2bb4863db4967842e7dbb54bf2544e96ade3764aee8301d4bf428ea315c85093",
+    "Date": "2026-12-25",
+    "Size": 19852346,
+    "Sha256": "8feef4b4c22374e33ee0f734f6231c774954405a1533c69b4b03ecfe86ba044a",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-x64-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-x64-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 23172982,
-    "Sha256": "c2aa84421ce138e870a3daf60627319c41603b0c74509b4dcdc476d6847d9d6b",
+    "Date": "2026-12-25",
+    "Size": 23226328,
+    "Sha256": "743375d62af844359e598d700ffff07c75260631d58811a3625a8efd3cc0685a",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-x64-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-x64-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 18035543,
-    "Sha256": "d819aaf863fccb5694683993020cfbf879d161523b6d2f393f7f7f202674591a",
+    "Date": "2026-12-25",
+    "Size": 21200887,
+    "Sha256": "5b131379dd8773f0c8162ce45bdfe2e8bb37e920745a7898bc0a09e7f6db4d9b",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-x86-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-x86-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21145581,
-    "Sha256": "9720b2a5a028366634a319b387e62bf5961a73ec38ef0304815805c6ba53696b",
+    "Date": "2026-12-25",
+    "Size": 18072683,
+    "Sha256": "c9114a0d4c0bf5a3ee1f8018a1a2d52a0edf20253ab82c6eb63cb6d60da5e02c",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q8-x86-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-x86-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21149731,
-    "Sha256": "6d574d329b677e4ea67d42b464ecd5c1fe2a11e5ae947d037053ba1477c44af0",
+    "Date": "2026-12-25",
+    "Size": 18081292,
+    "Sha256": "859eca69b7d3cfdaac5cbfe3e76fd4d8901c9666e98a8858d590f2bb1089e5b9",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-x86-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-x86-static.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 18038748,
-    "Sha256": "252f9c5acd95ebb69a4bb956b6ed8abbfdc58fa95b55428e125fd7fcaa2adc8a",
+    "Date": "2026-12-25",
+    "Size": 21215374,
+    "Sha256": "f890576350f4c60c5c46973b42175ad68b04c1d11b82ab2fe59f4638d02b0c19",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x86-static.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q16-HDRI-x86-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21161849,
-    "Sha256": "db20994157caaaf0cdf9d81d77428c4026384e0db80dc43ff2e35d319897f44e",
+    "Date": "2026-12-25",
+    "Size": 21196594,
+    "Sha256": "c8a20a36a47f8bb9bd38471306fb1f72daf0a8f5cc6509ab221245d8fd57d42b",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x86-dll.exe"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-x86-dll.exe"
   },
   {
     "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 18028262,
-    "Sha256": "c2a7e6613012c35eda8fe2b0688568dfcd1c069d6a3b60c1b90577ecf3b0d1b1",
+    "Date": "2026-12-25",
+    "Size": 18065603,
+    "Sha256": "d8c97d110870d5a1ad9aeb59aa04997687a367a3117e0407194c05c0721143ff",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-x86-static.exe"
-  },
-  {
-    "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21372728,
-    "Sha256": "e712845c0ba3391b832911e89b4e4ddd33b3f30fe8364abf1a3b1703ca66544d",
-    "Architecture": "x86",
-    "InstallerType": "Default",
-    "Type": "msixbundle",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick.Q16.msixbundle"
-  },
-  {
-    "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21367587,
-    "Sha256": "caa86ab40ae3e39844053d8fda86ac3243a61db3c3d0af5ed4b4af7898a79905",
-    "Architecture": "x86",
-    "InstallerType": "Default",
-    "Type": "msixbundle",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick.Q16-HDRI.msixbundle"
-  },
-  {
-    "Version": "7.1.2",
-    "Date": "2026-12-13",
-    "Size": 21337211,
-    "Sha256": "fb854293743a8dcb1600612d15a4d287f87d87c3002d055fbf078ed8b212d220",
-    "Architecture": "x86",
-    "InstallerType": "Default",
-    "Type": "msixbundle",
-    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick.Q8.msixbundle"
+    "URI": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39-Q8-x86-static.exe"
   }
 ]

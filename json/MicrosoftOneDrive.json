@@ -1,30 +1,30 @@
 [
   {
-    "Version": "26.251.1223.0001",
+    "Version": "26.252.1224.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "c8db88dcd654bdca3af593124f9ac7379c62ebeec02d940a4524745b25c27183",
+    "Sha256": "49a63b38473f6d842839eed959a437e910fdec9dcc0f067b2562cec4c1ecf019",
     "Architecture": "arm64",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.251.1223.0001/arm64/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.252.1224.0001/arm64/OneDriveSetup.exe"
   },
   {
-    "Version": "26.251.1223.0001",
+    "Version": "26.252.1224.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "db9732029b715c04261c32a93e55708fc0211740710492daf29a706dc6f97273",
+    "Sha256": "504e3e3d5fb06867ade99fc96d52114fb5bb89f330aca0da22c83532f3409ec1",
     "Architecture": "x64",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.251.1223.0001/amd64/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.252.1224.0001/amd64/OneDriveSetup.exe"
   },
   {
-    "Version": "26.251.1223.0001",
+    "Version": "26.252.1224.0001",
     "Ring": "InternalFast",
     "Throttle": "100",
-    "Sha256": "95045d9b1052c592fa23b110954c2b18f595ee3a20a937290daf5411680bb4c6",
+    "Sha256": "acb163122babcc0789d95ed0a05d1716621821731ce0413cdd1f1b3d251f5b65",
     "Architecture": "x86",
     "Type": "exe",
-    "URI": "https://oneclient.sfx.ms/Win/Installers/26.251.1223.0001/OneDriveSetup.exe"
+    "URI": "https://oneclient.sfx.ms/Win/Installers/26.252.1224.0001/OneDriveSetup.exe"
   },
   {
     "Version": "26.238.1206.0003",

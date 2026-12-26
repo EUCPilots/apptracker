@@ -3,8 +3,8 @@
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
     "applications": 615,
-    "matched": 487,
-    "unmatched": 128
+    "matched": 486,
+    "unmatched": 129
   },
   "applications": {
     "1Password": {
@@ -6377,23 +6377,9 @@
       "architectures": [
         "x86"
       ],
-      "match": "medium",
-      "winget": [
-        {
-          "id": "StefanMalzner.Franz",
-          "name": "Franz",
-          "publisher": "Stefan Malzner",
-          "architectures": [
-            "x64",
-            "x86"
-          ]
-        }
-      ],
-      "wingetByArchitecture": {
-        "x86": [
-          "StefanMalzner.Franz"
-        ]
-      }
+      "match": null,
+      "winget": [],
+      "wingetByArchitecture": {}
     },
     "MeltytechShotcut": {
       "application": "Meltytech Shotcut",

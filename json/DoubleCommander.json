@@ -1,62 +1,62 @@
 [
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 10640068,
-    "Sha256": "6c52e78525fb2acf197dff55875d48eea2d9cc6dbad52e19ea9a01aae9d50c77",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 10643926,
+    "Sha256": "eb14e599204a0c9ad1df1e6bfec18316ad07efd1cea4de9594cde1787c7ff567",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.exe"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.x86_64-win64.exe"
   },
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 10060182,
-    "Sha256": "1087cf164fad24f63748f5d33c65006c4faf999523cbe722e20ca23f59feb65d",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 10060775,
+    "Sha256": "9903e5d655d78555f6d2bf33ccb2ac7d7dc35f5468529f916ba2e5e1a13c1848",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.exe"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.i386-win32.exe"
   },
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 17273600,
-    "Sha256": "10821fac37c7f816dee555286d358fe5aee37e90a91339b067cd9693c947e2be",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 17277680,
+    "Sha256": "a2db6303721874b2189cfd4690f9209ad0696cade57b19e49520ded879db9be2",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.msi"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.x86_64-win64.msi"
   },
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 16261884,
-    "Sha256": "a08bc304a82debbce9ef283dd9fcff29132aa0da1159c2d431b3b07a0a1f23ff",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 16261868,
+    "Sha256": "0dcb261d0d96288625522874ad9c478ccf963fd2eed45a7cfa09ea4beebf6ba0",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.msi"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.i386-win32.msi"
   },
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 16647008,
-    "Sha256": "7fe970e9d40d24bfe447f2bad9cc314155d1212973ecd5a124e920b01e4c4026",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 16648885,
+    "Sha256": "821734f192078c4cb0c65fc08bf2b40d5fa2dfc7d0ae256b6f127f1eada01be1",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.zip"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.x86_64-win64.zip"
   },
   {
-    "Version": "1.2.12",
-    "Date": "2026-12-12",
-    "Size": 15644996,
-    "Sha256": "29c3ee4ba1b60e5a53c2bf1d883af9fab19a3bbed8831bae32ef17d8ddc21308",
+    "Version": "1.2.13",
+    "Date": "2026-12-26",
+    "Size": 15645595,
+    "Sha256": "ce219a89ba1fd378b9d0acd3f762bbcea848eddf3d077e260945a2f1bfd7a349",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.zip"
+    "URI": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.i386-win32.zip"
   }
 ]
