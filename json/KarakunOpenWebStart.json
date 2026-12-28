@@ -1,12 +1,12 @@
 [
   {
-    "Version": "1.14.1",
-    "Date": "2026-11-15",
-    "Size": 72913192,
-    "Sha256": "53cc4b3d100fc0e5a4bb2741e9cf1d8e1ff9fa6e1da4bea055ae0d0ebdd16c4c",
+    "Version": "1.15.0",
+    "Date": "2026-12-22",
+    "Size": 73059624,
+    "Sha256": "ca80455b0e284809c7650f66a5b94c1ae30362c19e794539a883a74ba6aefda7",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/karakun/OpenWebStart/releases/download/v1.14.1/OpenWebStart_windows-x64_1_14_1.exe"
+    "URI": "https://github.com/karakun/OpenWebStart/releases/download/v1.15.0/OpenWebStart_windows-x64_1_15_0.exe"
   }
 ]

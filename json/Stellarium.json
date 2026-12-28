@@ -1,32 +1,12 @@
 [
   {
-    "Version": "26.3",
-    "Date": "2026-09-28",
-    "Size": 457224640,
-    "Sha256": "06deb597dd6e1f6cc6e3bb2399df98369cdc61028eef61862bb3a49045ab75ec",
+    "Version": "26.4",
+    "Date": "2026-12-28",
+    "Size": 543325064,
+    "Sha256": "d14ed9ac94323028148f006ff7cd6ff547ae9a1b75a592a53d686d6e99088821",
     "Architecture": "arm64",
     "InstallerType": "Qt6",
     "Type": "exe",
-    "URI": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-arm64.exe"
-  },
-  {
-    "Version": "26.3",
-    "Date": "2026-09-28",
-    "Size": 501891176,
-    "Sha256": "0373a4abeb768b1dcc684ab29700829503cde29b174029848e60f863703a1930",
-    "Architecture": "x64",
-    "InstallerType": "Qt5",
-    "Type": "exe",
-    "URI": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt5-win64.exe"
-  },
-  {
-    "Version": "26.3",
-    "Date": "2026-09-28",
-    "Size": 489006448,
-    "Sha256": "06d0444e02bca3ad9703e08a641270576c1df581088eb3e7549870887e039cd8",
-    "Architecture": "x64",
-    "InstallerType": "Qt6",
-    "Type": "exe",
-    "URI": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe"
+    "URI": "https://github.com/Stellarium/stellarium/releases/download/v26.4/stellarium-26.4-qt6-arm64.exe"
   }
 ]

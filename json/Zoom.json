@@ -36,6 +36,24 @@
     "URI": "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.msi"
   },
   {
+    "Version": "7.3.0.8998",
+    "Platform": "Rooms",
+    "Installer": "User",
+    "Size": 461228584,
+    "Type": "exe",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.8998/x64/zoomrooms-7.3.0.8998-x64.exe"
+  },
+  {
+    "Version": "7.3.0.8998",
+    "Platform": "Rooms",
+    "Installer": "Admin",
+    "Size": 466272256,
+    "Type": "msi",
+    "Architecture": "x64",
+    "URI": "https://cdn.zoom.us/prod/7.3.0.8998/x64/zoomrooms-7.3.0.8998-x64.msi"
+  },
+  {
     "Version": "7.3.0.1296",
     "Platform": "Outlook",
     "Installer": "User",
@@ -43,24 +61,6 @@
     "Type": "msi",
     "Architecture": "x86",
     "URI": "https://cdn.zoom.us/prod/7.3.0.1296/ZoomOutlookPluginSetup.msi"
-  },
-  {
-    "Version": "7.2.7.8877",
-    "Platform": "Rooms",
-    "Installer": "User",
-    "Size": 459772568,
-    "Type": "exe",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.exe"
-  },
-  {
-    "Version": "7.2.7.8877",
-    "Platform": "Rooms",
-    "Installer": "Admin",
-    "Size": 464788480,
-    "Type": "msi",
-    "Architecture": "x64",
-    "URI": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.msi"
   },
   {
     "Version": "7.1.0.1259",

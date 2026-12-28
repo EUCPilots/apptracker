@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.30.1",
+    "Version": "0.30.2",
     "Date": "2026-12-27",
-    "Size": 33677312,
-    "Sha256": "6cbea8a4b068b3bd983693225dff6be9fb823b3eb5bdd6464390ec5bc6ecc744",
+    "Size": 33742848,
+    "Sha256": "0a1a7a21b606b435b0beddf41c83c4c66bc5e24f5ea04e168d0aa159310c5c9f",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.30.1/NSCP-0.30.1-ARM64.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.30.2/NSCP-0.30.2-ARM64.msi"
   },
   {
-    "Version": "0.30.1",
+    "Version": "0.30.2",
     "Date": "2026-12-27",
-    "Size": 40599552,
-    "Sha256": "d6aba49a9476a0443179e83d7327546e237c6c856c26f94c4249a117f5e3c5b3",
+    "Size": 40673280,
+    "Sha256": "74bc162458df207e31aa15ba06d5021a00f3937d55419b60623294881d8f3595",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.30.1/NSCP-0.30.1-x64.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.30.2/NSCP-0.30.2-x64.msi"
   },
   {
-    "Version": "0.30.1",
+    "Version": "0.30.2",
     "Date": "2026-12-27",
-    "Size": 101801984,
-    "Sha256": "f6fc77c59c4aa1bb289245fe2eeaf56a5a25e7437efa235e96c34636b4189af2",
+    "Size": 101867520,
+    "Sha256": "aaa8b645a6abaee29a707fa693e8a0d71cd49f5ed32b53430c15ab4f654a5c0a",
     "Architecture": "x86",
     "InstallerType": "Legacy",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.30.1/NSCP-0.30.1-Win32-legacy-xp.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.30.2/NSCP-0.30.2-Win32-legacy-xp.msi"
   },
   {
-    "Version": "0.30.1",
+    "Version": "0.30.2",
     "Date": "2026-12-27",
-    "Size": 31772672,
-    "Sha256": "52fad63b1db7715015c4f473471d18a7eeb7670f3ec46681f2ef22219aaf73ef",
+    "Size": 31821824,
+    "Sha256": "f21b1f61e35d4a6179afefe367b03cabad9acdd16be0334c4a00d8e0deec868b",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/mickem/nscp/releases/download/0.30.1/NSCP-0.30.1-Win32.msi"
+    "URI": "https://github.com/mickem/nscp/releases/download/0.30.2/NSCP-0.30.2-Win32.msi"
   }
 ]

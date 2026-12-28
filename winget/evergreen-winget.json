@@ -8279,16 +8279,11 @@
           "publisher": "Obsidian",
           "architectures": [
             "arm64",
-            "x64",
-            "x86"
+            "x64"
           ]
         }
       ],
-      "wingetByArchitecture": {
-        "x86": [
-          "Obsidian.Obsidian"
-        ]
-      }
+      "wingetByArchitecture": {}
     },
     "OBSStudio": {
       "application": "OBS Studio",
@@ -10810,8 +10805,7 @@
     "Stellarium": {
       "application": "Stellarium Team Stellarium",
       "architectures": [
-        "arm64",
-        "x64"
+        "arm64"
       ],
       "match": "high",
       "winget": [
@@ -10827,9 +10821,6 @@
       ],
       "wingetByArchitecture": {
         "arm64": [
-          "Stellarium.Stellarium"
-        ],
-        "x64": [
           "Stellarium.Stellarium"
         ]
       }
