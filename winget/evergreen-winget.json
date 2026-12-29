@@ -3,8 +3,8 @@
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
     "applications": 615,
-    "matched": 486,
-    "unmatched": 129
+    "matched": 487,
+    "unmatched": 128
   },
   "applications": {
     "1Password": {
@@ -8050,9 +8050,26 @@
         "arm64",
         "x64"
       ],
-      "match": null,
-      "winget": [],
-      "wingetByArchitecture": {}
+      "match": "high",
+      "winget": [
+        {
+          "id": "Nextcloud.Office",
+          "name": "Nextcloud Office",
+          "publisher": "Nextcloud GmbH",
+          "architectures": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "arm64": [
+          "Nextcloud.Office"
+        ],
+        "x64": [
+          "Nextcloud.Office"
+        ]
+      }
     },
     "NextcloudTalk": {
       "application": "Nextcloud Talk",
@@ -10805,7 +10822,8 @@
     "Stellarium": {
       "application": "Stellarium Team Stellarium",
       "architectures": [
-        "arm64"
+        "arm64",
+        "x64"
       ],
       "match": "high",
       "winget": [
@@ -10821,6 +10839,9 @@
       ],
       "wingetByArchitecture": {
         "arm64": [
+          "Stellarium.Stellarium"
+        ],
+        "x64": [
           "Stellarium.Stellarium"
         ]
       }

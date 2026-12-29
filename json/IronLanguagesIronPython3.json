@@ -1,11 +1,12 @@
 [
   {
-    "Version": "3.4.2",
-    "Date": "2024-12-19",
-    "Size": 7349162,
+    "Version": "3.4.3",
+    "Date": "2026-12-29",
+    "Size": 7513014,
+    "Sha256": "7c392260b413d949e95fa2a036c07d2dac2353ae567aa5fd6e2041b9b0cc7849",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/IronLanguages/ironpython3/releases/download/v3.4.2/IronPython-3.4.2.msi"
+    "URI": "https://github.com/IronLanguages/ironpython3/releases/download/v3.4.3/IronPython-3.4.3.msi"
   }
 ]

@@ -1,152 +1,152 @@
 [
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 7372800,
-    "Sha256": "c6d99544964bb22480fc82958677c4fce74f426dfdd7ed1697d95e12b5b7e6c2",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 8060928,
+    "Sha256": "c56bcbe74dfb673b988954e0c0b35da574d17f2e4cd522150694ef34632a19d9",
     "Architecture": "arm64",
     "InstallerType": "Light",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Setup.Arm64.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Setup.Arm64.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 70791168,
-    "Sha256": "6e5f16cafdcdb6c83096ad8aec647fae60e53734ebd1884ccf39e7008cdf81df",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 71979008,
+    "Sha256": "162cc1eb184b87cdf6bfc64ea8d6b3e8d94880b33b75819272a4b4f9f74014c2",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Setup.Arm64.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Setup.Arm64.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 7426048,
-    "Sha256": "37aa0a58daeafbb068ed5039d93892399a25568610b63b7d1e6c3f007d10b8cc",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 8101888,
+    "Sha256": "1cbb929834bf783256cf2d4c8e93eeb2af5a8fa86ebcc9a1522ad027548a37b6",
     "Architecture": "x64",
     "InstallerType": "Light",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Setup.x64.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Setup.x64.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 75137024,
-    "Sha256": "b494e929ac250d0e09cf2803cd172cc5580d9c35df179b022b451304a06df4a7",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 76820480,
+    "Sha256": "6fdc54ad452abfe70ef70ea2d87eb69698cdee42ee48669be3027b3eb0871276",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Setup.x64.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Setup.x64.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 7372800,
-    "Sha256": "66075008f8dda74775ed530e7d12af6d47894861fcc9c723965833760f43019a",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 8056832,
+    "Sha256": "b736bd85c81c77ef5dbd5981776dcecf87b05594771e097d0f83b9c05d133d7a",
     "Architecture": "x86",
     "InstallerType": "Light",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Setup.x86.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Setup.x86.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 69849088,
-    "Sha256": "216c90afa47cc6ef91c4c10f7c2d5519797b5172cd0fc3dd93b1901b6dd258fe",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 72454144,
+    "Sha256": "248dc2fdca5d466d49866cadc753bb75815b47fdabebec7cde8c4cf905616fba",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Setup.x86.msi"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Setup.x86.msi"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 69423961,
-    "Sha256": "c189aeb16ec3a4ae474e4b98cbe06799ce4983d8cd3d14526a15051184028403",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 74416522,
+    "Sha256": "faa0d39e2145e5d3b3f411df5e8ed435e8b7327e2c1655f32b97b55b7e17344c",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Package.arm64.msix"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Package.arm64.msix"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 73717762,
-    "Sha256": "8216469d4bc01243da88188f186396001393d13a8d8d9d2804853c6c6c3ab166",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 79304745,
+    "Sha256": "d48a7814bb5b5982f740ba8ecc62c18a1ce85141704521ac665beb5307756399",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Package.x64.msix"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Package.x64.msix"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 67744097,
-    "Sha256": "71fe973b23095fb8220f96b5877b445644561c41c47896006c7326f498c866e0",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 73968173,
+    "Sha256": "a89d1a7162de1ac162a17dc57a289e4944875af8906d3147cf46151bdc640fa7",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msix",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Package.x86.msix"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Package.x86.msix"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 5283363,
-    "Sha256": "3d07dca04ea75200f2e5e9df4532e483c76438d211b6834ee1b7e21d432c0302",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 5973660,
+    "Sha256": "6dca4d619550ed9e4387a394acd0b74c86796cffc6b6959f74e74949545ba3c7",
     "Architecture": "arm64",
     "InstallerType": "Light",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Portable.Arm64.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Portable.Arm64.zip"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 68648455,
-    "Sha256": "ab92de243ebb18a7571cc7d2ae518339bfe022af0d2f09c044c53ccfb9a65cc2",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 69901233,
+    "Sha256": "f47e3dde25e74bbdaa12d570228dea92922ac32a65c1042055739d23d7571ba6",
     "Architecture": "arm64",
     "InstallerType": "Portable",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Portable.Arm64.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.Arm64.zip"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 5296103,
-    "Sha256": "455999ae2672728ee7da6438896207193e7586ad7370000f0e2cdbdc8df822a2",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 5973302,
+    "Sha256": "f3f246fc9c1bf4c9368081c3f290bcc90d412d2a51716e6eaa7632f88bb4ddaf",
     "Architecture": "x64",
     "InstallerType": "Light",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Portable.x64.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Portable.x64.zip"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 73035883,
-    "Sha256": "42a0b53d67ecae22698b4881ffb2c9c7a9049663f5fbdd2edb779e1971000664",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 74759644,
+    "Sha256": "4681fa7c0b6df37c63d663e79b9a83c7661da02ea977d8c63e84b75d42e3b06d",
     "Architecture": "x64",
     "InstallerType": "Portable",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Portable.x64.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 5279766,
-    "Sha256": "ae0357ec4e380b03dd0fd990db3362620365fa46ad6a990ae6c4790b4a1177b6",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 5970106,
+    "Sha256": "81ab7828f71c8cf8428e047b25590391c1a1061f20ffe2c5caa3cab5a709d0cc",
     "Architecture": "x86",
     "InstallerType": "Light",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Portable.x86.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Light.Portable.x86.zip"
   },
   {
-    "Version": "2.43.2",
-    "Date": "2026-07-28",
-    "Size": 67680368,
-    "Sha256": "f378cd84065fa5f24af266213bfb5dad66e661374967586b8374203b970b445e",
+    "Version": "2.43.4",
+    "Date": "2026-12-29",
+    "Size": 70322090,
+    "Sha256": "bb77f8b3eaea1277a6c4cafc06b75c8c9f2cbdce1324dede0b8aff8e94f0ff9b",
     "Architecture": "x86",
     "InstallerType": "Portable",
     "Type": "zip",
-    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Portable.x86.zip"
+    "URI": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x86.zip"
   }
 ]

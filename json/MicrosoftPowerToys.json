@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.103.3551",
-    "Date": "2026-12-21",
-    "Size": 309326536,
-    "Sha256": "445c98bfda4b3196cfc21942bc1c1cbc75a9b265b57df2b044f02e83fd9e155d",
+    "Version": "0.103.3622",
+    "Date": "2026-12-29",
+    "Size": 309389624,
+    "Sha256": "0d55902a84f15bbc375022b8de6170e762b85744fd3b71d2c2f8493b8b86b5fc",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe"
+    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe"
   },
   {
-    "Version": "0.103.3551",
-    "Date": "2026-12-21",
-    "Size": 309280656,
-    "Sha256": "976045de8646a46bb04c61320288c0a6b5097618fe8254f06d480321c822ce6a",
+    "Version": "0.103.3622",
+    "Date": "2026-12-29",
+    "Size": 309351624,
+    "Sha256": "88f250ccc2780e9ad062ad4d1bc37f8ec08d1e550df14f40f0a4fd58102b8ebd",
     "Architecture": "arm64",
     "InstallerType": "User",
     "Type": "exe",
-    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe"
+    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe"
   },
   {
-    "Version": "0.103.3551",
-    "Date": "2026-12-21",
-    "Size": 315738496,
-    "Sha256": "6ec94b191a316722beb02034fb001b7b6e1304cb77ddfceac946708e9336149e",
+    "Version": "0.103.3622",
+    "Date": "2026-12-29",
+    "Size": 315723880,
+    "Sha256": "85fd478a7bfe3aa88106881a099eb59895242035dcba013c0167475cf556b8f7",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe"
+    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe"
   },
   {
-    "Version": "0.103.3551",
-    "Date": "2026-12-21",
-    "Size": 315693640,
-    "Sha256": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60",
+    "Version": "0.103.3622",
+    "Date": "2026-12-29",
+    "Size": 315682184,
+    "Sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
     "Architecture": "x64",
     "InstallerType": "User",
     "Type": "exe",
-    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe"
+    "URI": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe"
   }
 ]

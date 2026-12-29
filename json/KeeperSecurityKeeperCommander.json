@@ -1,12 +1,12 @@
 [
   {
-    "Version": "18.2.1",
-    "Date": "2026-12-22",
-    "Size": 77945560,
-    "Sha256": "b674a5ec05d8e26aee7c8cd513d15a4ecc3baa03e56123b7851f6d67f51397a9",
+    "Version": "18.2.2",
+    "Date": "2026-12-28",
+    "Size": 78030952,
+    "Sha256": "c9e87acb40f4db46984d80b7ca6904a1b8dd3e82b401d057adecf6a292b75d1d",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/Keeper-Security/Commander/releases/download/v18.2.1/keeper-commander-windows-v18.2.1.exe"
+    "URI": "https://github.com/Keeper-Security/Commander/releases/download/v18.2.2/keeper-commander-windows-v18.2.2.exe"
   }
 ]

@@ -1,62 +1,62 @@
 [
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 12185776,
-    "Sha256": "539ea2c3836cead242604a79bd25ba9732909bf8f9cb7a701b999ad9901ab384",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 12169160,
+    "Sha256": "baa51a7ece8b40f98aa19e9c381fe73f3c657561f97e94574099e4c439805df5",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-arm64.exe"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.exe"
   },
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 12480384,
-    "Sha256": "aad9d749e5f37221249d9c69905bc49845469082d7123c8557ce7bdc1b6e8ef1",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 12469488,
+    "Sha256": "66b1c0db8dcc9fa937128499922dbc5e84d598ad67bdb66c9b3624a7df38895e",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x64.exe"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe"
   },
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 12127592,
-    "Sha256": "a0ba83c3f953b83c50185b1ccc563b1ffa817d05bccff983731901b7473d8c89",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 12123760,
+    "Sha256": "a06d56fd422a9591e16ebece61110852d91ee47502cf47057652e43122371fee",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x86.exe"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.exe"
   },
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 15566647,
-    "Sha256": "95f88ad711798a2cbec1584bdea1d19a42c64feabfafbb19900d196961108b6c",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 15799832,
+    "Sha256": "08880b76ea46f11f23efa0bede7e57c8d1f51c80777fcb11d7e533f63d698f0a",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-arm64.zip"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.zip"
   },
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 16165372,
-    "Sha256": "606b55a30bff0bb9fc8092ade1dbbeadbfc309e338e5b7839d7a10070b88a3d6",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 16399053,
+    "Sha256": "0cc61c6b2d266cc901bd6d1fdd54c6ca9dffedae73ea1a22bcc487afd37154aa",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x64.zip"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.zip"
   },
   {
-    "Version": "5.7.2",
-    "Date": "2026-12-07",
-    "Size": 15108031,
-    "Sha256": "1f05a0f2154eea7ad93952d4add16e2f3c31eff894efb6d40c8a434a038121ce",
+    "Version": "5.7.3",
+    "Date": "2026-12-29",
+    "Size": 15338770,
+    "Sha256": "0764c5da70c7228979036f69ed0cb914206cf511fcdb84e4a46e774cf61082d5",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x86.zip"
+    "URI": "https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.zip"
   }
 ]
