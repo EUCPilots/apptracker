@@ -1,52 +1,52 @@
 [
   {
-    "Version": "33.0.3",
-    "Date": "2026-11-22",
-    "Size": 193809816,
-    "Sha256": "700be33c01468c2a1e43820bbcc49ba914f570f0f82250022bb680fba43b2a67",
+    "Version": "33.1.0",
+    "Date": "2026-12-29",
+    "Size": 194166512,
+    "Sha256": "dd4ad6c5de5ed5ed0883d96b7eb537dae3184b99e873c8d705895b7530d1171d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe"
+    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe"
   },
   {
-    "Version": "33.0.3",
-    "Date": "2026-11-22",
-    "Size": 59936488,
-    "Sha256": "899aa95a4bab116e50fe260435cec3dc630db84a7d42289e705fa9e355e5b5f6",
+    "Version": "33.1.0",
+    "Date": "2026-12-29",
+    "Size": 61437892,
+    "Sha256": "26e439e5a27396bf21cb6b68d2b6e0728628c0f836a925656c2ef689ef5e7db0",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64-PDBs.zip"
+    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64-PDBs.zip"
   },
   {
-    "Version": "33.0.3",
-    "Date": "2026-11-22",
-    "Size": 210119591,
-    "Sha256": "be4796536a182f2c04c719b6edd7aa704ea4c083d5e511913d380ccfea00facf",
+    "Version": "33.1.0",
+    "Date": "2026-12-29",
+    "Size": 210385929,
+    "Sha256": "3a026c3446782092f916feedebadbe3304a9615a66f178c57e818085e6854b09",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip"
+    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64.zip"
   },
   {
-    "Version": "33.0.3",
-    "Date": "2026-11-22",
-    "Size": 64725662,
-    "Sha256": "2c1a97efd63c78f5e1b7313bd4700d64242d4a06473945952c2429ebe5136463",
+    "Version": "33.1.0",
+    "Date": "2026-12-29",
+    "Size": 68511944,
+    "Sha256": "3b6b5e29ea552460b12f6db05077b58ea92d1d6700dc71d90d0b0c1cb58cefdf",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip"
+    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-PDBs.zip"
   },
   {
-    "Version": "33.0.3",
-    "Date": "2026-11-22",
-    "Size": 235774237,
-    "Sha256": "18a68c325adbda6f6082d5281021a8d1e35a6432842800618e8690b71925c107",
+    "Version": "33.1.0",
+    "Date": "2026-12-29",
+    "Size": 236405068,
+    "Sha256": "1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "zip",
-    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip"
+    "URI": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip"
   }
 ]

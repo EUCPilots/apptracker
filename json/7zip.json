@@ -1,72 +1,72 @@
 [
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 1662427,
-    "Sha256": "50a38e90c7b92bda0c15c3af32d5f85e0e5c2762ce5d5518b3c0e3ca321c2510",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 1666439,
+    "Sha256": "876ca8c6ca72a0ee9be64874cb9f11e4d7fa964533544b771a80ac18c2eb7a76",
     "Architecture": "arm",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm.exe"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 1589681,
-    "Sha256": "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 1595487,
+    "Sha256": "bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 1659704,
-    "Sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 1662272,
+    "Sha256": "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 1359350,
-    "Sha256": "5e38f80c3752de43887e7a99ad10668c14bf64dcc929a636510b54616ea7dec7",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 1363342,
+    "Sha256": "7c6d5ef34280b52054b140a7879556bb355e409ca78614f5f93069b2bfe73506",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607.exe"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 600064,
-    "Sha256": "e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 601600,
+    "Sha256": "62eaefc9b69b9e9946438f552ba465521988c10611ed5e703e6bbb15747f2beb",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 2003456,
-    "Sha256": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 2006528,
+    "Sha256": "0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi"
   },
   {
-    "Version": "26.06",
-    "Date": "2026-11-07",
-    "Size": 1569792,
-    "Sha256": "1b3694f6f1449fb5ee98cbdae5b3dcce4a86e7f4929e8543dc28b89b55b89187",
+    "Version": "26.07",
+    "Date": "2026-12-30",
+    "Size": 1574912,
+    "Sha256": "003ecddbc16b91045c670c18fd1f1653b9f4e53d9b5eebb10e4c25f41aae8986",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi"
+    "URI": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607.msi"
   }
 ]

@@ -1,42 +1,42 @@
 [
   {
-    "Version": "0.6.0",
-    "Date": "2026-12-26",
-    "Size": 22573056,
-    "Sha256": "e551b08b77a0076412c75e311ef7ed160d05801f91b5b50d3f4518984c88d4d4",
+    "Version": "0.6.1",
+    "Date": "2026-12-29",
+    "Size": 22579712,
+    "Sha256": "4e108961766ad2b7e6f0ab08c670c73bbf94373d9d938688e943cddf18fe363b",
     "Architecture": "arm64",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-aarch64.exe"
+    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.1/rio-portable-aarch64.exe"
   },
   {
-    "Version": "0.6.0",
-    "Date": "2026-12-26",
-    "Size": 25234432,
-    "Sha256": "dfc226878dc1f61ced8f8e4a8d06af51b0f6236ceee23723cf7c8ab0bbfea466",
+    "Version": "0.6.1",
+    "Date": "2026-12-29",
+    "Size": 25241088,
+    "Sha256": "80e5a7f2cf0ec3ef0ca36a4daa4dbedb706fa36726af0385caafd9196461488d",
     "Architecture": "x64",
     "InstallerType": "Portable",
     "Type": "exe",
-    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-x86_64.exe"
+    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.1/rio-portable-x86_64.exe"
   },
   {
-    "Version": "0.6.0",
-    "Date": "2026-12-26",
+    "Version": "0.6.1",
+    "Date": "2026-12-29",
     "Size": 9674752,
-    "Sha256": "526c1d4af015dab191df61414525f61f3a80f7f5db064d66f9387b68dcd36882",
+    "Sha256": "bc9700a756d3c905cd5fac4ec69bf2f2a5ad539afd3de344d60fbb7d88eca763",
     "Architecture": "arm64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-installer-aarch64.msi"
+    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.1/rio-installer-aarch64.msi"
   },
   {
-    "Version": "0.6.0",
-    "Date": "2026-12-26",
-    "Size": 10928128,
-    "Sha256": "d51ccae025b69d5a68db359a9ce4b7ef96b2f7f1ac92e34c2b577fd0538049ab",
+    "Version": "0.6.1",
+    "Date": "2026-12-29",
+    "Size": 10936320,
+    "Sha256": "446ec114b2f2bd1753e7a700dd9bf97c4360c60c0d9c5de651abff1f7b088d4d",
     "Architecture": "x64",
     "InstallerType": "Default",
     "Type": "msi",
-    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-installer-x86_64.msi"
+    "URI": "https://github.com/raphamorim/rio/releases/download/v0.6.1/rio-installer-x86_64.msi"
   }
 ]

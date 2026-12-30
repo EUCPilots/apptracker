@@ -11187,11 +11187,19 @@
           "name": "Tera Term",
           "publisher": "TeraTerm Project",
           "architectures": [
+            "arm64",
+            "x64",
             "x86"
           ]
         }
       ],
       "wingetByArchitecture": {
+        "arm64": [
+          "TeraTermProject.teraterm"
+        ],
+        "x64": [
+          "TeraTermProject.teraterm"
+        ],
         "x86": [
           "TeraTermProject.teraterm"
         ]
