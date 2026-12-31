@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
-    "applications": 615,
-    "matched": 487,
-    "unmatched": 128
+    "applications": 618,
+    "matched": 489,
+    "unmatched": 129
   },
   "applications": {
     "1Password": {
@@ -3595,6 +3595,15 @@
           ]
         }
       ],
+      "wingetByArchitecture": {}
+    },
+    "FileCat": {
+      "application": "FileCat",
+      "architectures": [
+        "x64"
+      ],
+      "match": null,
+      "winget": [],
       "wingetByArchitecture": {}
     },
     "Flameshot": {
@@ -10143,6 +10152,50 @@
       "wingetByArchitecture": {
         "x64": [
           "reMarkable.reMarkableCompanionApp"
+        ]
+      }
+    },
+    "RemioClient": {
+      "application": "Remio Client for Windows",
+      "architectures": [
+        "x64"
+      ],
+      "match": "high",
+      "winget": [
+        {
+          "id": "Remio.RemioClient",
+          "name": "Remio Client",
+          "publisher": "Remio",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "Remio.RemioClient"
+        ]
+      }
+    },
+    "RemioHost": {
+      "application": "Remio Host for Windows",
+      "architectures": [
+        "x64"
+      ],
+      "match": "high",
+      "winget": [
+        {
+          "id": "Remio.RemioHost",
+          "name": "Remio Host",
+          "publisher": "Remio",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "Remio.RemioHost"
         ]
       }
     },
