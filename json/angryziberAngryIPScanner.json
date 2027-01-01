@@ -1,22 +1,22 @@
 [
   {
-    "Version": "3.12.2",
-    "Date": "2026-11-16",
-    "Size": 25130119,
-    "Sha256": "ed6daf48d8648f722900b9eee5d60a73f28715f7b4558050a09e0690aa324c04",
+    "Version": "3.12.3",
+    "Date": "2027-01-01",
+    "Size": 25157820,
+    "Sha256": "c381fca09287a89d428364553c1875847a8f020069a1ffccf84b19d9615f6781",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/angryip/ipscan/releases/download/3.12.2/ipscan-3.12.2-setup.exe"
+    "URI": "https://github.com/angryip/ipscan/releases/download/3.12.3/ipscan-3.12.3-setup.exe"
   },
   {
-    "Version": "3.12.2",
-    "Date": "2026-11-16",
-    "Size": 3123141,
-    "Sha256": "52899a6e16610b3656cb44ed2b5884951d4e08cd77c225570f562a9644ccee71",
+    "Version": "3.12.3",
+    "Date": "2027-01-01",
+    "Size": 3146705,
+    "Sha256": "92e8e1bd844e8da3434bb3401ce1dfe25dcea3a874806db272b27d76480d58b7",
     "Architecture": "x86",
     "InstallerType": "Default",
     "Type": "exe",
-    "URI": "https://github.com/angryip/ipscan/releases/download/3.12.2/ipscan-3.12.2-win.exe"
+    "URI": "https://github.com/angryip/ipscan/releases/download/3.12.3/ipscan-3.12.3-win.exe"
   }
 ]

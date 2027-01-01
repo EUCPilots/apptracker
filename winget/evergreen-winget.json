@@ -3,8 +3,8 @@
   "source": "https://cdn.winget.microsoft.com/cache",
   "summary": {
     "applications": 618,
-    "matched": 489,
-    "unmatched": 129
+    "matched": 490,
+    "unmatched": 128
   },
   "applications": {
     "1Password": {
@@ -3602,9 +3602,22 @@
       "architectures": [
         "x64"
       ],
-      "match": null,
-      "winget": [],
-      "wingetByArchitecture": {}
+      "match": "high",
+      "winget": [
+        {
+          "id": "benny-cz.FileCat",
+          "name": "FileCat",
+          "publisher": "Marek St\\u0159ihavka",
+          "architectures": [
+            "x64"
+          ]
+        }
+      ],
+      "wingetByArchitecture": {
+        "x64": [
+          "benny-cz.FileCat"
+        ]
+      }
     },
     "Flameshot": {
       "application": "Flameshot",
